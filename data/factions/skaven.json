@@ -1,0 +1,950 @@
+{
+  "faction": "Skaven",
+  "grand_alliance": "Chaos",
+  "source": "Battle Profiles April 2026",
+  "heroes": [
+    {
+      "name": "Arch-Warlock",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 140,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Clanrats",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skryre",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Clawlord",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 70,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Skaven Overclaw.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Verminus",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Clawlord on Gnaw-beast",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Skaven Overclaw.",
+      "base_size": "75 × 42mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Verminus",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Deathmaster",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Skaven Overclaw.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Clanrats",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Eshin",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Grey Seer",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Grey Seer on Screaming Bell",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 310,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Krittok Foulblade",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 140,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Lord Skreech Verminking",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 380,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Master Moulder",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 80,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Skaven Overclaw.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Clanrats",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Moulder",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Plague Priest on Plague Furnace",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 350,
+      "points_delta": 10,
+      "changed": true,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Clanrats",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Pestilens",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Thanquol on Boneripper",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 330,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "105 × 70mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Verminlord Corruptor",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 280,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Verminlord Deceiver",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 390,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Verminlord Warbringer",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 280,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Verminlord Warpseer",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 300,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Vizzik Skour, Prophet of the Horned Rat",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 340,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "130mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Warlock Bombardier",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 90,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Skaven Overclaw.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Clanrats",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skryre",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Warlock Engineer",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Skaven Overclaw.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Clanrats",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skryre",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Warlock Galvaneer",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": -20,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Skaven Overclaw.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Clanrats",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skryre",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Scourge of Ghyran Grey Seer on Screaming Bell",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 330,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skaven Overclaw",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Skaven",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    }
+  ],
+  "units": [
+    {
+      "name": "Acolyte Globadiers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 90,
+      "points_delta": null,
+      "changed": false,
+      "notes": "You cannot include more than 1 Skryre Weapon Team in a regiment led by a",
+      "base_size": "28.5mm",
+      "keywords": [
+        "Skryre",
+        "Infantry",
+        "Weapon Team"
+      ]
+    },
+    {
+      "name": "Brood Terror",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 230,
+      "points_delta": null,
+      "changed": false,
+      "notes": "non-Skryre Hero.",
+      "base_size": "90mm",
+      "keywords": [
+        "Moulder",
+        "Monster"
+      ]
+    },
+    {
+      "name": "Clanrats",
+      "kind": "unit",
+      "unit_size": 20,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": "You cannot include more than",
+      "base_size": "25mm",
+      "keywords": [
+        "Verminus",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Doom-Flayers",
+      "kind": "unit",
+      "unit_size": 2,
+      "points": 100,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "1 Skryre War Machine in a regiment led by a non-Skryre Hero.",
+      "base_size": "50mm",
+      "keywords": [
+        "Skryre",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Doomwheel",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": null,
+      "changed": false,
+      "notes": "You cannot include more than 1 Skryre War Machine in a regiment led by a",
+      "base_size": "105 × 70mm",
+      "keywords": [
+        "Skryre",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Hell Pit Abomination",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 200,
+      "points_delta": null,
+      "changed": false,
+      "notes": "non-Skryre Hero.",
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Moulder",
+        "Monster"
+      ]
+    },
+    {
+      "name": "Night Runners",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Eshin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Plague Monks",
+      "kind": "unit",
+      "unit_size": 20,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Pestilens",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Plagueclaw",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Pestilens",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Plaguepack",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit cannot be reinforced.",
+      "base_size": "32mm [1], 28.5mm [1], 25mm [4]",
+      "keywords": [
+        "Pestilens",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Rat Ogors",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": "You cannot include more than",
+      "base_size": "50mm",
+      "keywords": [
+        "Moulder",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Ratling Guns",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 170,
+      "points_delta": null,
+      "changed": false,
+      "notes": "1 Skryre Weapon Team in a regiment led by a non-Skryre Hero.",
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Skryre",
+        "Infantry",
+        "Weapon Team"
+      ]
+    },
+    {
+      "name": "Ratling Warpblaster",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "You cannot include more than 1 Skryre War Machine in a regiment led by a",
+      "base_size": "105 × 70mm",
+      "keywords": [
+        "Skryre",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Stormfiends",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 240,
+      "points_delta": null,
+      "changed": false,
+      "notes": "non-Skryre Hero.",
+      "base_size": "60mm",
+      "keywords": [
+        "Skryre",
+        "Moulder",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Stormvermin",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": "You cannot include more than",
+      "base_size": "28.5mm",
+      "keywords": [
+        "Verminus",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Warp-Grinder",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": "1 Skryre War Machine in a regiment led by a non-Skryre Hero.",
+      "base_size": "90 × 52mm",
+      "keywords": [
+        "Skryre",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Warp Lightning Cannon",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": "You cannot include more than 1 Skryre War Machine in a regiment led by a non-Skryre Hero.",
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Skryre",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Warpfire Throwers",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": "You cannot include more than 1 Skryre Weapon Team in a regiment led by a",
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Skryre",
+        "Infantry",
+        "Weapon Team"
+      ]
+    },
+    {
+      "name": "Warplock Jezzails",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 120,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "non-Skryre Hero. You cannot include more than",
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Skryre",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Warpvolt Scourgers",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 170,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "1 Skryre Weapon Team in a regiment led by a non-Skryre Hero.",
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Skryre",
+        "Infantry",
+        "Weapon Team"
+      ]
+    },
+    {
+      "name": "Scourge of Ghyran Brood Terror",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 240,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "90mm",
+      "keywords": [
+        "Moulder",
+        "Monster"
+      ]
+    }
+  ],
+  "enhancements": [
+    {
+      "type": "Battle Formation",
+      "name": "Warpcog Convocation",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Fleshmeld Menagerie",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Virulent Procession",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Claw-horde",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Envoys of the Deepengnaw",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Gathering of the Clans",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Scurry Away",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Short-tempered",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Skilled Manipulator",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Devious Underling",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Fleshmeddler",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Pit Tinkerer",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Foulhide",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Warpstone Charm",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Skavenbrew",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Spell Lore",
+      "name": "Lore of Ruin",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Prayer Lore",
+      "name": "Noxious Prayers",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Manifestation Lore",
+      "name": "Manifestations of Doom",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    },
+    {
+      "type": "Faction Terrain",
+      "name": "Gnawhole",
+      "points": 0,
+      "source": "Battletome: Skaven"
+    }
+  ]
+}

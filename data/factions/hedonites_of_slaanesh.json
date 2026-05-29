@@ -1,0 +1,678 @@
+{
+  "faction": "Hedonites of Slaanesh",
+  "grand_alliance": "Chaos",
+  "source": "Battle Profiles April 2026",
+  "heroes": [
+    {
+      "name": "Bladebringer, Herald on Exalted Chariot",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Slaaneshi Beguiler",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "War Machine",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Contorted Epitome",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "75 × 42mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Slaaneshi Beguiler",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Daemon",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Dexcessa, the Talon of Slaanesh",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 160,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join Synessa’s regiment.",
+      "base_size": "105 × 70mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Synessa or Slaaneshi Beguiler",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Hedonites of Slaanesh",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Glutos Orscollion, Lord of Gluttony",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 440,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "170 × 105mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Dark Egotist",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Hedonites of Slaanesh",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Infernal Enrapturess, Herald of Slaanesh",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 90,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Slaaneshi Beguiler.",
+      "base_size": "60 × 35mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Daemon",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Keeper of Secrets",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 400,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "100mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Slaaneshi Beguiler",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Hedonites of Slaanesh",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Lord of Hubris",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Dark Egotist.",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Sybarite",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Lord of Pain",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Dark Egotist.",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Sybarite",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Shalaxi Helbane",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 430,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "100mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Slaaneshi Beguiler",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Hedonites of Slaanesh",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Shardspeaker of Slaanesh",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Dark Egotist",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Sybarite",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Sigvald, Prince of Slaanesh",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 190,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Dark Egotist.",
+      "base_size": "60mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Dark Egotist",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Hedonites of Slaanesh",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Syll’Esske, the Vengeful Allegiance",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 180,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "50mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Slaaneshi Beguiler or Dark Egotist",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Hedonites of Slaanesh",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Synessa, the Voice of Slaanesh",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 190,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join Dexcessa’s regiment.",
+      "base_size": "105 × 70mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Dexcessa or Slaaneshi Beguiler",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Hedonites of Slaanesh",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "The Masque",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": -20,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Slaaneshi Beguiler.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Daemon",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Scourge of Ghyran Syll’Esske, the Vengeful Allegiance",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 180,
+      "points_delta": -20,
+      "changed": true,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "50mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Slaaneshi Beguiler or Dark Egotist",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Hedonites of Slaanesh",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    }
+  ],
+  "units": [
+    {
+      "name": "Blissbarb Archers",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "28.5mm [10], 25mm [1]",
+      "keywords": [
+        "Sybarite",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Blissbarb Seekers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 160,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "75 × 42mm",
+      "keywords": [
+        "Sybarite",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Daemonettes",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 100,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Daemon",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Fiends",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "75 × 42mm",
+      "keywords": [
+        "Daemon",
+        "Beast"
+      ]
+    },
+    {
+      "name": "Hellflayer",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Daemon",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Hellstriders",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Sybarite",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Myrmidesh Painbringers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 100,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Sybarite",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Seeker Chariot",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 80,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Daemon",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Seekers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Daemon",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Slaangor Fiendbloods",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 110,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "40mm",
+      "keywords": [
+        "Sybarite",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Slickblade Seekers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 180,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "75 × 42mm",
+      "keywords": [
+        "Sybarite",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Symbaresh Twinsouls",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 130,
+      "points_delta": 10,
+      "changed": true,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Sybarite",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Scourge of Ghyran Slaangor Fiendbloods",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "40mm",
+      "keywords": [
+        "Sybarite",
+        "Infantry"
+      ]
+    }
+  ],
+  "enhancements": [
+    {
+      "type": "Battle Formation",
+      "name": "Depraved Carnival",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Seeker Cavalcade",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Epicurean Revellers",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Supreme Sybarites",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Pretenders",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Invaders",
+      "points": 10,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Glory Hog",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Strongest Alone",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Into the Fray",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Celebrity Warlord",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Master of Temptation",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "The Need for Perfection",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Icon of Infinite Excess",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Threnody Voicebox",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Pendant of Slaanesh",
+      "points": 10,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Spell Lore",
+      "name": "Lore of Extravagance",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Manifestation Lore",
+      "name": "Manifestations of Depravity",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    },
+    {
+      "type": "Faction Terrain",
+      "name": "Fane of Slaanesh",
+      "points": 0,
+      "source": "Faction Pack: Hedonites of Slaanesh"
+    }
+  ]
+}

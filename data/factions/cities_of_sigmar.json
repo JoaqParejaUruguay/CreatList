@@ -1,0 +1,1096 @@
+{
+  "faction": "Cities of Sigmar",
+  "grand_alliance": "Order",
+  "source": "Battle Profiles April 2026",
+  "heroes": [
+    {
+      "name": "Alchemite Warforger",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Assassin",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 90,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Shadow Agent.",
+      "base_size": "25mm",
+      "regiment_options": [],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Battlemage",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Battlemage on Celestial Hurricanum",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 240,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human Cavalry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Battlemage on Griffon",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 240,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Battlemage on Luminark of Hysh",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 260,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human Cavalry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Black Ark Fleetmaster",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 90,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Shadow Agent.",
+      "base_size": "25mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Aelf",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Callis and Toll",
+      "kind": "hero",
+      "unit_size": 2,
+      "points": 240,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit cannot be reinforced.",
+      "base_size": "28.5mm",
+      "regiment_options": [
+        {
+          "min": 1,
+          "max": null,
+          "target": "Toll’s Companions",
+          "required": true,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Cogsmith",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join a Warden King’s regiment.",
+      "base_size": "25mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Duardin",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Dreadlord on Black Dragon",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 260,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "105 × 70mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Shadow Agent",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Aelf",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Freeguild Cavalier-Marshal",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Freeguild Veteran.",
+      "base_size": "75 × 42mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Freeguild Veteran",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Freeguild Marshal and Relic Envoy",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Freeguild Veteran.",
+      "base_size": "32mm [1], 28.5mm [1]",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Freeguild Veteran",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Freeguild Marshal on Griffon",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 210,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Freeguild Veteran",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Fusil-Major on Ogor Warhulk",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Freeguild Veteran.",
+      "base_size": "50mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Galen ven Denst",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 160,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "28.5mm",
+      "regiment_options": [
+        {
+          "min": 1,
+          "max": null,
+          "target": "Doralia ven Denst",
+          "required": true,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Doralia ven Denst",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 0,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit can only be taken in Galen ven Denst’s regiment.",
+      "base_size": "28.5mm",
+      "regiment_options": [],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Pontifex Zenestra, Matriarch of the Great Wheel",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 160,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "90 × 52mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human Cavalry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Runelord",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Duardin",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Sorceress",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Shadow Agent",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Aelf",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Sorceress on Black Dragon",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 280,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "105 × 70mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Shadow Agent",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Aelf",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Steam Tank Commander",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 250,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Freeguild Veteran.",
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Steam Tank",
+          "required": false,
+          "target_kind": "unit"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Tahlia Vedra, Lioness of the Parch",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 260,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "100mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Freeguild Veteran",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Cities of Sigmar",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Warden King",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Cogsmith",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Duardin",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Scourge of Ghyran Pontifex Zenestra, Matriarch of the Great Wheel",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 260,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "90 × 52mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Freeguild Veteran",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Human",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    }
+  ],
+  "units": [
+    {
+      "name": "Black Ark Corsairs",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Black Guard",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Bleakswords",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 100,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Celestial Hurricanum",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 180,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Human",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Dark Riders",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 170,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Aelf",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Darkshards",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Drakespawn Chariot",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Aelf",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Drakespawn Knights",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 190,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Aelf",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Dreadspears",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Executioners",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 160,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Flagellants",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 80,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Human",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Freeguild Cavaliers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 140,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Human",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Freeguild Command Corps",
+      "kind": "unit",
+      "unit_size": 6,
+      "points": 190,
+      "points_delta": 10,
+      "changed": true,
+      "notes": "This unit cannot be reinforced.",
+      "base_size": "40mm [1], 32mm [1], 28.5mm [4]",
+      "keywords": [
+        "Human",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Freeguild Fusiliers",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 100,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "28.5mm",
+      "keywords": [
+        "Human",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Freeguild Steelhelms",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 80,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Human",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Gyrobomber",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "50mm",
+      "keywords": [
+        "Duardin",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Gyrocopter",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "50mm",
+      "keywords": [
+        "Duardin",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Hammerers",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 180,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Ironbreakers",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Irondrakes",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Ironweld Great Cannon",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "90mm",
+      "keywords": [
+        "Human",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Kharibdyss",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Aelf",
+        "Monster"
+      ]
+    },
+    {
+      "name": "Longbeards",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Luminark of Hysh",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 210,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Human",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Scourgerunner Chariot",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Aelf",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Steam Tank",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 240,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Human",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Toll’s Companions",
+      "kind": "unit",
+      "unit_size": 4,
+      "points": 0,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit can only be taken in Callis and Toll’s regiment. This unit cannot be reinforced.",
+      "base_size": "40mm [1], 28.5mm [3]",
+      "keywords": [
+        "Unique",
+        "Human",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "War Hydra",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 160,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Aelf",
+        "Monster"
+      ]
+    },
+    {
+      "name": "Wildercorps Hunters",
+      "kind": "unit",
+      "unit_size": 11,
+      "points": 100,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This unit cannot be reinforced.",
+      "base_size": "40mm [2], 28.5mm [3], 25mm [6]",
+      "keywords": [
+        "Human",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Scourge of Ghyran Freeguild Cavaliers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 150,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Human",
+        "Cavalry"
+      ]
+    }
+  ],
+  "enhancements": [
+    {
+      "type": "Battle Formation",
+      "name": "Dawnbringer Crusade",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Ironweld Guild Army",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Fortress-city Defenders",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Collegiate Arcane Expedition",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Veteran Cannoneers",
+      "points": 30,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Fearless Exemplars",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Master of Ballistics",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Grizzled Veteran",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Fiery Temper",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Draw Steel",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Astute Tactician",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Cosmopolitan Leader",
+      "points": 20,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Sacred Tome",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Glimmering",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Brazier of Holy Flame",
+      "points": 20,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Spell Lore",
+      "name": "Spells of the Collegiate Arcane",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    },
+    {
+      "type": "Prayer Lore",
+      "name": "Scriptures of Sigmar",
+      "points": 0,
+      "source": "Faction Pack: Cities of Sigmar"
+    }
+  ]
+}

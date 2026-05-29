@@ -1,0 +1,745 @@
+{
+  "faction": "Lumineth Realm-lords",
+  "grand_alliance": "Order",
+  "source": "Battle Profiles April 2026",
+  "heroes": [
+    {
+      "name": "Alarith Stonemage",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 0,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Riverblades",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Auralan Wardens",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Archmage Teclis and Celennar, Spirit of Hysh",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 640,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "160mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Paragon",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Realm-lords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Avalenor, the Stoneheart King",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 420,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "100mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Paragon",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Alarith",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Ellania and Ellathor, Eclipsian Warsages",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 290,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Paragon",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Realm-lords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Hurakan Windmage",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 0,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Riverblades",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Auralan Wardens",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Lyrior Uthralle, Warden of Ymetrica",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 250,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "90 × 52mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Paragon",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Realm-lords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Scinari Calligrave",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 0,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Riverblades",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Auralan Wardens",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Bladelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Scinari Cathallar",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 0,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Riverblades",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Auralan Wardens",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Bladelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Scinari Enlightener",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 0,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Riverblades",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Auralan Wardens",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Bladelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Scinari Loreseeker",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 0,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Riverblades",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Auralan Wardens",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Bladelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Sevireth, Lord of the Seventh Wind",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 340,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Paragon",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Hurakan",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "The Light of Eltharion",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 300,
+      "points_delta": 10,
+      "changed": true,
+      "notes": "can join an eligible a Lumineth Paragon.",
+      "base_size": "50mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Paragon",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "This Hero Realm-lords regiment as",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Vanari Bannerblade",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": "can join an eligible a Lumineth Paragon.",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "This Hero regiment as",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Vanari Lord Regent",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": "can join an eligible a Lumineth Paragon.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Riverblades",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "This Hero regiment as",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Vanari Lord Regent on Lightcourser",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 0,
+      "points_delta": null,
+      "changed": false,
+      "notes": "Vanari Lord Regent.",
+      "base_size": "90 × 52mm",
+      "regiment_options": [
+        {
+          "min": null,
+          "max": null,
+          "target": "Paragon",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Riverblades",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": null,
+          "max": null,
+          "target": "Previously",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Scourge of Ghyran The Light of Eltharion",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 280,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Lumineth Paragon. This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "50mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Lumineth Paragon",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Lumineth Realm-lords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Scourge of Ghyran Vanari Bannerblade",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Lumineth Paragon. This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Vanari",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    }
+  ],
+  "units": [
+    {
+      "name": "Alarith Spirit of the Mountain",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 340,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "100mm",
+      "keywords": [
+        "Alarith",
+        "Monster"
+      ]
+    },
+    {
+      "name": "Alarith Stoneguard",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Aelf",
+        "Alarith",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Hurakan Spirit of the Wind",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 270,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60mm",
+      "keywords": [
+        "Hurakan",
+        "Monster"
+      ]
+    },
+    {
+      "name": "Hurakan Windchargers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 160,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Aelf",
+        "Hurakan",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Vanari Auralan Sentinels",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Aelf",
+        "Vanari",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Vanari Auralan Wardens",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Aelf",
+        "Vanari",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Vanari Bladelords",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Aelf",
+        "Vanari",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Vanari Dawnriders",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 180,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Aelf",
+        "Vanari",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Vanari Starshard Ballista",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "80mm",
+      "keywords": [
+        "Vanari",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Ydrilan Riverblades",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit cannot be reinforced.",
+      "base_size": "32mm [5], 28.5mm [5]",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    }
+  ],
+  "enhancements": [
+    {
+      "type": "Battle Formation",
+      "name": "Warhost of Duality",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Aelementor Guardians",
+      "points": 10,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Pilgrims of Haixiah",
+      "points": 20,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Scinari Council",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Masterful Tactician",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Flawless Commander",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Acolyte of the Runes",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Flawless Commander",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Aetherquartz Requisitioner",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Martial Perfectionist",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Phoenix Stone",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Silver Wand",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Waystone",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Spell Lore",
+      "name": "Lore of Hysh",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Spell Lore",
+      "name": "Lore of the Awakened Realms",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Spell Lore",
+      "name": "Lore of Prismatic Resonance",
+      "points": 10,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Manifestation Lore",
+      "name": "Manifestations of Hysh",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    },
+    {
+      "type": "Faction Terrain",
+      "name": "Shrine Luminor",
+      "points": 0,
+      "source": "Battletome: Lumineth Realm-lords"
+    }
+  ]
+}

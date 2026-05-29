@@ -1,0 +1,631 @@
+{
+  "faction": "Daughters of Khaine",
+  "grand_alliance": "Order",
+  "source": "Battle Profiles April 2026",
+  "heroes": [
+    {
+      "name": "Bloodwrack Medusa",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Avatar of Khaine",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Khinerai",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Melusai",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Bloodwrack Shrine",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 200,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Coven Matriarch",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Daughters of Khaine",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Hag Queen",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Coven Matriarch",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Avatar of Khaine",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Aelf",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Hag Queen on Cauldron of Blood",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 330,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Coven Matriarch",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Daughters of Khaine",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "High Gladiatrix",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Coven Matriarch.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Avatar of Khaine",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Aelf",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Krethusa the Croneseer",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 180,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Coven Matriarch",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Aelf",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Melusai Ironscale",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Coven Matriarch.",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Avatar of Khaine",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Khinerai",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Melusai",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Morathi-Khaine",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 760,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 1,
+          "max": null,
+          "target": "The Shadow Queen",
+          "required": true,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Coven Matriarch",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Daughters of Khaine",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "The Shadow Queen",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 0,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit can only be taken in Morathi-Khaine’s regiment.",
+      "base_size": "100mm",
+      "regiment_options": [],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Slaughter Queen",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Coven Matriarch",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Avatar of Khaine",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Aelf",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Slaughter Queen on Cauldron of Blood",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 330,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Coven Matriarch",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Daughters of Khaine",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Scourge of Ghyran Bloodwrack Shrine",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 250,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Coven Matriarch",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Daughters of Khaine",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Scourge of Ghyran Krethusa the Croneseer",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 260,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "60mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Coven Matriarch",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Aelf",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    }
+  ],
+  "units": [
+    {
+      "name": "Avatar of Khaine",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "40mm",
+      "keywords": [
+        "Monster"
+      ]
+    },
+    {
+      "name": "Blood Sisters",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "40mm",
+      "keywords": [
+        "Melusai",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Blood Stalkers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "40mm",
+      "keywords": [
+        "Melusai",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Doomfire Warlocks",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Aelf",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Khainite Shadowstalkers",
+      "kind": "unit",
+      "unit_size": 9,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": "be reinforced.",
+      "base_size": "40mm [1], 28.5mm [8]",
+      "keywords": [
+        "Aelf",
+        "Infantry This unit cannot"
+      ]
+    },
+    {
+      "name": "Khinerai Heartrenders",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 100,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "40mm",
+      "keywords": [
+        "Khinerai",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Khinerai Lifetakers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 100,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "40mm",
+      "keywords": [
+        "Khinerai",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Sisters of Slaughter with Bladed Bucklers",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Sisters of Slaughter with Sacrificial Knives",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Witch Aelves with Bladed Bucklers",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Witch Aelves with Paired Sciansá",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Aelf",
+        "Infantry"
+      ]
+    }
+  ],
+  "enhancements": [
+    {
+      "type": "Battle Formation",
+      "name": "Scáthcoven",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Shadow Patrol",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Cauldron Guard",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Slaughter Troupe",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Coven Zealots",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Arena Veterans",
+      "points": 20,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Master of Poisons",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Bathed in Blood",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Zealous Orator",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Khainite Pendant",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Crown of Woe",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Sevenfold Shadow",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Spell Lore",
+      "name": "Lore of Shadows",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Prayer Lore",
+      "name": "Prayers of the Khainite Cult",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    },
+    {
+      "type": "Prayer Lore",
+      "name": "Bloodshadow Rites",
+      "points": 20,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Manifestation Lore",
+      "name": "Manifestations of Khaine",
+      "points": 0,
+      "source": "Faction Pack: Daughters of Khaine"
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "faction": "Kharadron Overlords",
+  "grand_alliance": "Order",
+  "source": "Battle Profiles April 2026",
+  "heroes": [
+    {
+      "name": "Aether-Khemist",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Guild Officer.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skyvessel",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Aetheric Navigator",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Guild Officer.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skyvessel",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Arkanaut Admiral",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Guild Officer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Kharadron Overlords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Brokk Grungsson, Lord-Magnate of Barak-Nar",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 260,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "50mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Guild Officer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Kharadron Overlords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Codewright",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 90,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Guild Officer.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skyvessel",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Drekki Flynt",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Guild Officer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Arkanaut Frigate",
+          "required": false,
+          "target_kind": "unit"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Endrinmaster with Dirigible Suit",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 150,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Guild Officer.",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skyvessel",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Endrinmaster with Endrinharness",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Guild Officer.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skyvessel",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Null-Khemist",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Guild Officer.",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Guild Officer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skyvessel",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Scourge of Ghyran Codewright",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Guild Officer. This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Skyvessel",
+          "required": false,
+          "target_kind": "keyword"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Infantry",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    }
+  ],
+  "units": [
+    {
+      "name": "Arkanaut Company",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 80,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Arkanaut Frigate",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 300,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "keywords": [
+        "Duardin",
+        "Skyvessel",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Arkanaut Ironclad",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 450,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "170 × 105mm",
+      "keywords": [
+        "Duardin",
+        "Skyvessel",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Endrinriggers",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Grundstok Gunhauler",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 150,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "105 × 70mm",
+      "keywords": [
+        "Duardin",
+        "Skyvessel",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Grundstok Thunderers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 130,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Skywardens",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Vongrim Harpoon Crew",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Vongrim Salvagers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Scourge of Ghyran Grundstok Gunhauler",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 170,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack. This unit can be reinforced even though it has a minimum unit size of 1.",
+      "base_size": "105 × 70mm",
+      "keywords": [
+        "Duardin",
+        "Skyvessel",
+        "War Machine"
+      ]
+    }
+  ],
+  "enhancements": [
+    {
+      "type": "Battle Formation",
+      "name": "Pioneers and Scavengers",
+      "points": 10,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Rapid Redeployment Squadron",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Veteran Ground Troops",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Endrineers Guild Expeditionary Force",
+      "points": 20,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Shrewd Opportunist",
+      "points": 10,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Bold as Brass",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Combat Grafter",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Blazebeard and Sons Bamboozling Flakgun",
+      "points": 10,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Celestium Burst Grenade",
+      "points": 10,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Voidstone Orb",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Spell in a Bottle",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Karst-Bana Aether-powered Combat Rig",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Emberstone Flare",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Skyvessel Upgrade",
+      "name": "Voidstone Repulser Vents",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Skyvessel Upgrade",
+      "name": "Blazebeard and Sons Ejector Pod",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Skyvessel Upgrade",
+      "name": "Zonbarcorp ‘Dealbreaker’ Battle Ram",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Great Endrinworks",
+      "name": "Hegsson Solutions ‘Old Reliable’ Hullplates",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Great Endrinworks",
+      "name": "Gruksson Wide-bore Cylinders",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Great Endrinworks",
+      "name": "Coalbeard’s Collapsible Bombrack",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Great Endrinworks",
+      "name": "Tracer-fire Rounds",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Great Endrinworks",
+      "name": "Grandiose Fuselage",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Great Endrinworks",
+      "name": "Nullstone Galvanisation",
+      "points": 0,
+      "source": "Battletome: Kharadron Overlords"
+    },
+    {
+      "type": "Faction Terrain",
+      "name": "Zontari Endrin Dock",
+      "points": 20,
+      "source": "Battletome: Kharadron Overlords"
+    }
+  ]
+}

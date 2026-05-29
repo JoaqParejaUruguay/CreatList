@@ -1,0 +1,3556 @@
+{
+  "id": "seraphon",
+  "name": "Seraphon",
+  "armiesOfRenown": [],
+  "heroes": [
+    {
+      "id": "ripperdactyl-chief",
+      "name": "Ripperdactyl Chief",
+      "points": 110,
+      "move": "14\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Ripperdactyl’s Tearing Jaws",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)",
+            "Companion"
+          ]
+        },
+        {
+          "name": "Skyblade",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Blot Toad Declare",
+          "effect": "Place a **Blot Toad** next to each target."
+        },
+        {
+          "header": "Once Per Battle, Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Ripperdactyl Assault Effect",
+          "effect": "Add 1 to the Attacks characteristic of **Moonstone Warspears** used by friendly **Ripperdactyl Riders** units wholly within 12\" of this unit for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Toad Rage Effect",
+          "effect": "Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 MONSTER",
+        "0-1 BEAST",
+        "Any SKINK CAVALRY"
+      ],
+      "keywords": [
+        "Hero",
+        "Cavalry",
+        "Fly",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/ripperdactyl-chief.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "saurus-scar-veteran-on-aggradon",
+      "name": "Saurus Scar-Veteran on Aggradon",
+      "points": 140,
+      "move": "10\"",
+      "health": 8,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "90 × 52mm",
+      "meleeWeapons": [
+        {
+          "name": "Celestite Spear or Club",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Aggradon’s Rending Bites and Striking Talons",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Primal Rage Effect",
+          "effect": "This unit must use this ability each turn. If this unit used any FIGHT abilities this turn, place a **rage token** next to it, to a maximum of 3. If this unit did not use any FIGHT abilities this turn, remove all **rage tokens** it has. Add 1 to the Attacks characteristic of this unit’s Companion weapons for each **rage token** it has until the end of the next turn."
+        },
+        {
+          "header": "Once Per Battle (Army), Any Combat Phase.",
+          "phaseColor": "red",
+          "abilityName": "Alpha Roar Declare",
+          "effect": "Add 1 to the Attacks characteristic of the targets’ Companion weapons for the rest of the turn. In addition, place a **rage token** next to each target, to a maximum of 3 per unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Favoured Spawning",
+        "Any SAURUS"
+      ],
+      "keywords": [
+        "Hero",
+        "Cavalry",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/saurus-scar-veteran-on-aggradon.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "terradon-chief",
+      "name": "Terradon Chief",
+      "points": 100,
+      "move": "14\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Terradon’s Razor-sharp Jaws",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Skyblade",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Attack from on High Effect",
+          "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Chief’s Deadly Cargo Declare",
+          "effect": "Roll a dice and add 2 to the roll if this unit is within the combat ranges of any friendly **Terradon Riders** units. On a 5+: Inflict D3 mortal damage on the target. If any damage points are allocated by this ability and the target does not have Fly, the target cannot use RUN abilities until the start of your next turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 MONSTER",
+        "0-1 BEAST",
+        "Any SKINK CAVALRY"
+      ],
+      "keywords": [
+        "Hero",
+        "Cavalry",
+        "Fly",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/terradon-chief.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "saurus-astrolith-bearer",
+      "name": "Saurus Astrolith Bearer",
+      "points": 120,
+      "move": "5\"",
+      "health": 6,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "meleeWeapons": [
+        {
+          "name": "Celestite Warclub",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Reaction: You declared a SPELL ability for a friendly SERAPHON WIZARD wholly within 12\" of this unit",
+          "phaseColor": "navy",
+          "abilityName": "Celestial Conduit Effect",
+          "effect": "If that spell is successfully cast, for the rest of the turn, add 3 to the control scores of friendly SERAPHON units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Revivifying Energies Effect",
+          "effect": "Friendly SERAPHON INFANTRY units have WARD (6+) while they are wholly within 12\" of this unit. If a unit already has WARD (6+), it has WARD (5+) instead."
+        }
+      ],
+      "regimentOptions": [
+        "Any SAURUS"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/saurus-astrolith-bearer.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "saurus-oldblood",
+      "name": "Saurus Oldblood",
+      "points": 90,
+      "move": "5\"",
+      "health": 7,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Relic Celestite Weapon",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle, Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Wrath of the Seraphon Effect",
+          "effect": "For the rest of the turn, add 1 to wound rolls for combat attacks made by friendly SAURUS INFANTRY units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Predatory Exemplar Effect",
+          "effect": "Pick a friendly non-HERO SAURUS INFANTRY unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Favoured Spawning",
+        "Any SERAPHON"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/saurus-oldblood.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "skink-starpriest",
+      "name": "Skink Starpriest",
+      "points": 90,
+      "move": "8\"",
+      "health": 5,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Serpent Staff",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Serpent Staff Declare",
+          "effect": "Roll a dice. On a 2+, the target’s melee weapons have Crit (Auto-wound) until the start of your next turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 MONSTER",
+        "Any BEAST",
+        "Any KROXIGOR",
+        "Any non-MONSTER SKINK"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/skink-starpriest.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "skink-starseer",
+      "name": "Skink Starseer",
+      "points": 160,
+      "move": "5\"",
+      "health": 6,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Astromancer’s Staff",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Scry the Stars Effect",
+          "effect": "Roll a number of dice equal to the current battle round number. For each 3+, pick a friendly SERAPHON unit wholly within 18\" of this unit. That unit has WARD (5+) until the start of your next turn."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Celestial Doom Declare",
+          "effect": "Ward rolls cannot be made for the target for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Celestial Doom Declare",
+          "effect": "Ward rolls cannot be made for the target for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 MONSTER",
+        "Any BEAST",
+        "Any KROXIGOR",
+        "Any non-MONSTER SKINK"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Fly",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/skink-starseer.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "slann-starmaster",
+      "name": "Slann Starmaster",
+      "points": 260,
+      "move": "5\"",
+      "health": 9,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "meleeWeapons": [
+        {
+          "name": "Azure Lightning",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Masters of Order Effect",
+          "effect": "Add 1 to casting rolls for this unit. In addition, this unit can use an UNBIND ability if an enemy WIZARD anywhere on the battlefield uses a SPELL ability instead of an enemy WIZARD within 30\" of this unit, and when using the ‘Banish Manifestation’ ability, this unit can pick a manifestation anywhere on the battlefield instead of within 30\" of it."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Celestial Equilibrium Declare",
+          "effect": "For the rest of the turn, add 1 to casting rolls made for other friendly SERAPHON WIZARDS while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Celestial Equilibrium Declare",
+          "effect": "For the rest of the turn, add 1 to casting rolls made for other friendly SERAPHON WIZARDS while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Once Per Turn, Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Arcane Vassal Declare",
+          "effect": "Measure the range and visibility of the next SPELL ability used by this unit this phase from the target instead of from this unit. The target is treated as the caster for the purpose of other abilities or spell effects, such as ‘Unbind’ or ‘The Earth Trembles’."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Celestial Reinforcements Declare",
+          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of this unit and more than 9\" from all enemy units."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skink Starpriest or Favoured Spawning",
+        "Any SERAPHON"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Hero",
+        "Wizard (3)",
+        "Infantry",
+        "Fly",
+        "Ward (6+)",
+        "Order",
+        "Seraphon",
+        "Slann"
+      ],
+      "art": "/heroes/slann-starmaster.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "sunblood-pack",
+      "name": "Sunblood Pack",
+      "points": 150,
+      "move": "5\"",
+      "health": 3,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 3,
+      "meleeWeapons": [
+        {
+          "name": "Celestite Weapons",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Starspawned Effect",
+          "effect": "Ignore the first damage point that would be allocated to friendly SAURUS and KROXIGOR units each phase while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Scaled Protectors Effect",
+          "effect": "Ignore negative and positive modiers to save rolls for this unit."
+        },
+        {
+          "header": "Once Per Turn(Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Venomite Swarm Declare",
+          "effect": "If this unit’s **Venomites** token is on the battleeld, roll a D3. On a 1, remove this unit’s **Venomites** token from the battleeld. On a 2+, inict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "regimentOptions": [
+        "Any SERAPHON"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/sunblood-pack.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "saurus-oldblood-on-carnosaur",
+      "name": "Saurus Oldblood on Carnosaur",
+      "points": 240,
+      "move": "10\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Sunbolt Gauntlet",
+          "rng": "12\"",
+          "atk": "D6",
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Carnosaur’s Massive Jaws",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Sunstone Spear",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Carnosaur’s Clawed Forelimbs",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 2."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Spearhead of the Charge Effect",
+          "effect": "If this unit charged this turn, add 1 to charge rolls for friendly SAURUS units while they are wholly within 18\" of this unit for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Terror Effect",
+          "effect": "Subtract 2 from the control scores of enemy units while they are in combat with this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Blood Frenzy Effect",
+          "effect": "If this unit is in combat with any damaged enemy MONSTERS, roll a dice. On a 3+, this unit has STRIKE-FIRST for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Blood Frenzy Effect",
+          "effect": "If this unit is in combat with any damaged enemy MONSTERS, roll a dice. On a 3+, this unit has STRIKE-FIRST for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Favoured Spawning",
+        "Any SERAPHON"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/saurus-oldblood-on-carnosaur.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "saurus-scar-veteran-on-carnosaur",
+      "name": "Saurus Scar-Veteran on Carnosaur",
+      "points": 200,
+      "move": "10\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Carnosaur’s Massive Jaws",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "2",
+          "rnd": 3,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Relic Celestite Weapon",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        },
+        {
+          "name": "Carnosaur’s Clawed Forelimbs",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "1",
+          "rnd": 3,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 2."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Maim and Tear Declare",
+          "effect": "Roll a number of dice equal to the number of damage points the target has. For each 5+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Maim and Tear Declare",
+          "effect": "Roll a number of dice equal to the number of damage points the target has. For each 5+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Terror Effect",
+          "effect": "Subtract 2 from the control scores of enemy units while they are in combat with this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Favoured Spawning",
+        "0-1 MONSTER",
+        "Any SAURUS"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/saurus-scar-veteran-on-carnosaur.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "skink-oracle-on-troglodon",
+      "name": "Skink Oracle on Troglodon",
+      "points": 210,
+      "move": "10\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Troglodon’s Noxious Spittle",
+          "rng": "15\"",
+          "atk": "D6",
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Shoot in Combat",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Divining Rod",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
+        },
+        {
+          "name": "Troglodon’s Talons",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Troglodon’s Jaws",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 3,
+          "abilities": [
+            "Crit (Mortal)",
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Troglodon’s Jaws** is 2."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Noxious Roar Declare",
+          "effect": "Roll a dice for each target. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Noxious Roar Declare",
+          "effect": "Roll a dice for each target. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Terror Effect",
+          "effect": "Subtract 2 from the control scores of enemy units while they are in combat with this unit."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Troglodon Regeneration Effect",
+          "effect": "**Heal (D3)** this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 MONSTER",
+        "Any BEAST",
+        "Any KROXIGOR",
+        "Any non-MONSTER SKINK"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Wizard (1)",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/skink-oracle-on-troglodon.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "stegadon-chief",
+      "name": "Stegadon Chief",
+      "points": 160,
+      "move": "8\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Skystreak Bow",
+          "rng": "18\"",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Sunfire Throwers",
+          "rng": "10\"",
+          "atk": "2D6",
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (2 Hits)",
+            "Anti-INFANTRY (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Handlers’ Meteoric Javelins",
+          "rng": "12\"",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Stegadon’s Horns and Jaws",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)",
+            "Companion"
+          ]
+        },
+        {
+          "name": "Meteoric Warspear",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Jaws** is 4."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Crushing Stomps Declare",
+          "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Add 2 to the amount of mortal damage inflicted, if any, if this unit charged this turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Crushing Stomps Declare",
+          "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Add 2 to the amount of mortal damage inflicted, if any, if this unit charged this turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Skink Coordination Effect",
+          "effect": "If a friendly non-MONSTER SKINK unit uses the ‘Redeploy’ command while it is wholly within 18\" of this unit, no command points are spent."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 MONSTER",
+        "Any BEAST",
+        "Any KROXIGOR",
+        "Any non-MONSTER SKINK"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/stegadon-chief.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "scourge-of-ghyran-saurus-oldblood-on-carnosaur",
+      "name": "Scourge of Ghyran Saurus Oldblood on Carnosaur",
+      "points": 320,
+      "move": "10\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Sunstone Spear and Sunbolt Gauntlet",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Carnosaur’s Massive Jaws",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "2",
+          "rnd": 4,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Carnosaur’s Clawed Forelimbs",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "1",
+          "rnd": 3,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 2."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Frenzied by Blood Effect",
+          "effect": "Add 1 to the Damage characteristic of this unit’s Companion weapons while it is within 6\" of any damaged enemy units or while it is within 6\" of any enemy units that had any models slain in the same turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Alpha Predator Effect",
+          "effect": "Friendly **Aggradon Lancers** do not lose **rage tokens** at the end of the turn while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Thunderous Roar Declare",
+          "effect": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Thunderous Roar Declare",
+          "effect": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Favoured Spawning",
+        "Any SERAPHON"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/scourge-of-ghyran-saurus-oldblood-on-carnosaur.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "lord-kroak",
+      "name": "Lord Kroak",
+      "points": 440,
+      "move": "5\"",
+      "health": 18,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "rangeWeapons": [
+        {
+          "name": "Gaze of Kroak",
+          "rng": "12\"",
+          "atk": 1,
+          "hit": "2+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D6",
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Azyrite Force Barrier",
+          "atk": "2D6",
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Supreme Master of Order Effect",
+          "effect": "Add 2 to casting rolls, and add 1 to unbinding rolls and banishment rolls for this unit. In addition, this unit can use an UNBIND ability if an enemy WIZARD anywhere on the battlefield uses a SPELL ability instead of an enemy WIZARD within 30\" of this unit, and when using the ‘Banish Manifestation’ ability, this unit can pick a manifestation anywhere on the battlefield instead of within 30\" of it."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Dead for Innumerable Ages Effect",
+          "effect": "This unit must use this ability each turn while it is damaged. Roll 3D6 and add the number of damage points this unit has to the roll. On a 20+, this unit is destroyed. Otherwise, **Heal (18)** this unit."
+        },
+        {
+          "header": "Once Per Turn, Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Arcane Vassal Declare",
+          "effect": "Measure the range and visibility of the next SPELL ability used by this unit this phase. The target is treated as the caster for the purpose of other abilities or spell effects, such as ‘Unbind’ or ‘The Earth Trembles’."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Celestial Deliverance Declare",
+          "effect": "Inflict D3 mortal damage on each target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Celestial Deliverance Declare",
+          "effect": "Inflict D3 mortal damage on each target."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skink Starpriest or Favoured Spawning",
+        "Any SERAPHON"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Wizard (3)",
+        "Fly",
+        "Ward (4+)",
+        "Order",
+        "Seraphon",
+        "Slann"
+      ],
+      "art": "/heroes/lord-kroak.png",
+      "canBeReinforced": false
+    },
+    {
+      "id": "spawn-of-chotec",
+      "name": "Spawn of Chotec",
+      "points": 100,
+      "move": "5\"",
+      "health": 8,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 1,
+      "rangeWeapons": [
+        {
+          "name": "Glob of Flame Acid",
+          "rng": "16\"",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": "D3+3",
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Stream of Fire",
+          "rng": "10\"",
+          "atk": 5,
+          "hit": "2+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Fiery Maw",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Sun Acolytes Effect",
+          "effect": "This unit has a crew of 3 **Sun Acolytes** that are tokens. Add 1 to this unit’s control score for each **Sun Acolyte** it has. If this unit has no **Sun Acolytes**, it has a maximum control score of 1 for the rest of the battle. Each time you make an unmodified save roll of 1 for this unit, remove 1 of its **Sun Acolytes** from the battlefield after the ATTACK ability has been resolved (the damage point is still inflicted)."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Acid-Fuelled Flame Effect",
+          "effect": "Each time this unit uses a SHOOT ability, you must pick either its **Glob of Flame Acid** or its **Stream of Fire** ranged weapon. In addition, after resolving shooting attacks made with this unit’s **Glob of Flame Acid**, if any damage points were allocated to an enemy unit by those attacks, subtract 1 from save rolls for that enemy unit for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Beast",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/spawn-of-chotec.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "terrawings",
+      "name": "Terrawings",
+      "points": 70,
+      "move": "12\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Snapping Beaks",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Nerve-Shredding Screeches Declare",
+          "effect": "Roll a D3. If the roll exceeds the target’s Control characteristic, the target cannot use commands for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Beast Effect",
+          "effect": "This unit has a maximum control score of 1."
+        }
+      ],
+      "keywords": [
+        "Beast",
+        "Fly",
+        "Order",
+        "Seraphon"
+      ],
+      "art": "/heroes/terrawings.webp",
+      "canBeReinforced": false
+    },
+    {
+      "id": "aggradon-lancers",
+      "name": "Aggradon Lancers",
+      "points": 200,
+      "move": "10\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 3,
+      "baseSize": "75 × 42mm",
+      "meleeWeapons": [
+        {
+          "name": "Celestite Spear and Club",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)",
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Aggradon’s Rending Bites and Striking Talons",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Primal Rage Effect",
+          "effect": "This unit must use this ability each turn. If this unit used any FIGHT abilities this turn, place a **rage token** next to it, to a maximum of 3. If this unit did not use any FIGHT abilities this turn, remove all **rage tokens** it has. Add 1 to the Attacks characteristic of this unit’s Companion weapons for each **rage token** it has until the end of the next turn."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Musician (1/3)",
+        "Standard Bearer (1/3)",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/aggradon-lancers.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "raptadon-chargers",
+      "name": "Raptadon Chargers",
+      "points": 140,
+      "move": "12\"",
+      "health": 3,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "60 × 35mm",
+      "meleeWeapons": [
+        {
+          "name": "Tepok Lance",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Raptadon’s Serrated Fangs",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Cold-Blooded Unity Effect",
+          "effect": "Add 1 to hit rolls for this unit’s combat attacks if they target an enemy unit that was targeted by shooting attacks made by a friendly **Raptadon Hunters** unit in the same turn."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Musician (1/5)",
+        "Standard Bearer (1/5)",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/raptadon-chargers.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "raptadon-hunters",
+      "name": "Raptadon Hunters",
+      "points": 120,
+      "move": "12\"",
+      "health": 3,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "60 × 35mm",
+      "rangeWeapons": [
+        {
+          "name": "Starstone Atlatl",
+          "rng": "12\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 2,
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Weighted Moonstone Club",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        },
+        {
+          "name": "Raptadon’s Serrated Fangs",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Deadly Cohesion Declare",
+          "effect": "This unit can use a SHOOT ability as if it were your shooting phase. It must target a visible enemy unit in combat with the target."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Musician (1/5)",
+        "Standard Bearer (1/5)",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/raptadon-hunters.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "ripperdactyl-riders",
+      "name": "Ripperdactyl Riders",
+      "points": 100,
+      "move": "14\"",
+      "health": 3,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Ripperdactyl’s Tearing Jaws",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)",
+            "Companion"
+          ]
+        },
+        {
+          "name": "Moonstone Warspear",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Anti-CAVALRY (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Blot Toad Declare",
+          "effect": "Place a **Blot Toad** next to each target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Toad Rage Effect",
+          "effect": "Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Dispersed Formation Effect",
+          "effect": "This unit has a coherency range of 2\"."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Fly",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/ripperdactyl-riders.png",
+      "canBeReinforced": true
+    },
+    {
+      "id": "ripperdactyl-riders-2-models",
+      "name": "Ripperdactyl Riders (2 models)",
+      "points": 70,
+      "move": "14\"",
+      "health": 3,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 2,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Moonstone Warspear",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Anti-CAVALRY (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Ripperdactyl’s Tearing Jaws",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)",
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Blot Toad Declare",
+          "effect": "Place a **Blot Toad** next to each target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Toad Rage Effect",
+          "effect": "Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Dispersed Formation Effect",
+          "effect": "This unit has a coherency range of 2\"."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Fly",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/ripperdactyl-riders-2-models.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "terradon-riders",
+      "name": "Terradon Riders",
+      "points": 90,
+      "move": "14\"",
+      "health": 3,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "50mm",
+      "rangeWeapons": [
+        {
+          "name": "Javelins and Bolas",
+          "rng": "10\"",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Terradon’s Razor-sharp Jaws",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Deadly Cargo Declare",
+          "effect": "Roll a dice for each model in this unit, and add 2 to each roll if this unit is within the combat ranges of any friendly **Terradon Chief** units. For each 5+: Inflict 1 mortal damage on the target.If any damage points are allocated by this ability and the target does not have Fly, the target cannot use RUN abilities until the start of your next turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Attack from on High Effect",
+          "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Dispersed Formation Effect",
+          "effect": "This unit has a coherency range of 2\"."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Fly",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/terradon-riders.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "terradon-riders-2-models",
+      "name": "Terradon Riders (2 models)",
+      "points": 70,
+      "move": "14\"",
+      "health": 3,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 2,
+      "baseSize": "50mm",
+      "rangeWeapons": [
+        {
+          "name": "Javelins and Bolas",
+          "rng": "10\"",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Terradon’s Razor-sharp Jaws",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Deadly Cargo Declare",
+          "effect": "Roll a dice for each model in this unit, and add 2 to each roll if this unit is within the combat ranges of any friendly **Terradon Chief** units. For each 5+: Inflict 1 mortal damage on the target.If any damage points are allocated by this ability and the target does not have Fly, the target cannot use RUN abilities until the start of your next turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Attack from on High Effect",
+          "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Dispersed Formation Effect",
+          "effect": "This unit has a coherency range of 2\"."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Fly",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/terradon-riders-2-models.png",
+      "canBeReinforced": false
+    },
+    {
+      "id": "hunters-of-huanchi-with-dartpipes",
+      "name": "Hunters of Huanchi with Dartpipes",
+      "points": 80,
+      "move": "8\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "rangeWeapons": [
+        {
+          "name": "Dartpipe",
+          "rng": "10\"",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Feeble Claws",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Hidden Hunters Declare",
+          "effect": "Set up this unit in reserve **in ambush**. It has now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Hidden Hunters Declare",
+          "effect": "Set up this unit in reserve **in ambush**. It has now been deployed."
+        },
+        {
+          "header": "Any Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Star-Venom Declare",
+          "effect": "Roll a dice. On a 2+, subtract 1 from wound rolls for the target’s combat attacks for the rest of the turn."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Chameleon Ambush Declare",
+          "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion (1/5)",
+        "Musician (1/5)",
+        "Ward (5+)",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/hunters-of-huanchi-with-dartpipes.webp",
+      "canBeReinforced": false
+    },
+    {
+      "id": "hunters-of-huanchi-with-starstone-bolas",
+      "name": "Hunters of Huanchi with Starstone Bolas",
+      "points": 90,
+      "move": "8\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "rangeWeapons": [
+        {
+          "name": "Hunter Javelin",
+          "rng": "10\"",
+          "atk": 1,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Starstone Bolas",
+          "rng": "10\"",
+          "atk": 1,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Hunter Javelin",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Moonstone Club",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Hidden Hunters Declare",
+          "effect": "Set up this unit in reserve **in ambush**. It has now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Hidden Hunters Declare",
+          "effect": "Set up this unit in reserve **in ambush**. It has now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Chameleon Ambush Declare",
+          "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units."
+        },
+        {
+          "header": "Any Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Starstone Bolas Declare",
+          "effect": "Roll a dice. On a 3+, until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion (1/5)",
+        "Musician (1/5)",
+        "Ward (5+)",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/hunters-of-huanchi-with-starstone-bolas.webp",
+      "canBeReinforced": false
+    },
+    {
+      "id": "kroxigor",
+      "name": "Kroxigor",
+      "points": 200,
+      "move": "5\"",
+      "health": 6,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 3,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Drakebite Maul",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Moonstone Hammer",
+          "atk": "3+",
+          "hit": "2+",
+          "wnd": "1",
+          "rnd": 3,
+          "dmg": "",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Brutal Blows Effect",
+          "effect": "Add 1 to the Damage characteristic of this unit’s melee weapons for attacks that target an enemy unit that has 10 or more models."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Order",
+        "Seraphon",
+        "Kroxigor"
+      ],
+      "art": "/heroes/kroxigor.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "kroxigor-warspawned",
+      "name": "Kroxigor Warspawned",
+      "points": 200,
+      "move": "5\"",
+      "health": 6,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 3,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Starfang Warpick",
+          "atk": "3+",
+          "hit": "2+",
+          "wnd": "1",
+          "rnd": 3,
+          "dmg": "",
+          "abilities": [
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Drakefang Warpick",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Spawn of Sotek Effect",
+          "effect": "Add 1 to the Damage characteristic of this unit’s melee weapons while this unit is wholly within 12\" of any friendly SKINK INFANTRY or SKINK CAVALRY units in combat."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Heavy-Scaled Skin Effect",
+          "effect": "Subtract 1 from the Rend characteristic of ranged weapons used for shooting attacks that target this unit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Order",
+        "Seraphon",
+        "Kroxigor"
+      ],
+      "art": "/heroes/kroxigor-warspawned.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "saurus-guard",
+      "name": "Saurus Guard",
+      "points": 110,
+      "move": "5\"",
+      "health": 2,
+      "save": "3+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Celestite Polearm",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Selfless Protectors Effect",
+          "effect": "While any friendly SLANN units are within this unit’s combat range, both this unit and those SLANN units have WARD (5+)."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Musician (1/5)",
+        "Standard Bearer (1/5)",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/saurus-guard.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "saurus-warriors",
+      "name": "Saurus Warriors",
+      "points": 140,
+      "move": "5\"",
+      "health": 2,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Celestite Weapon",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ordered Cohorts Effect",
+          "effect": "Add 1 to save rolls for this unit while each model in this unit is contesting an objective you control."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Musician (1/10)",
+        "Standard Bearer (1/10)",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/saurus-warriors.webp",
+      "canBeReinforced": true
+    },
+    {
+      "id": "skinks",
+      "name": "Skinks",
+      "points": 80,
+      "move": "8\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "25mm",
+      "rangeWeapons": [
+        {
+          "name": "Javelins and Boltspitters",
+          "rng": "12\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Celestite Daggers and Moonstone Clubs",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Swift and Nimble Effect",
+          "effect": "When this unit uses the ‘Redeploy’ command, when determining the distance this unit can move, you can roll 2 dice instead of 1 and pick either result."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/skinks.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "the-jaws-of-itzl",
+      "name": "The Jaws of Itzl",
+      "points": 120,
+      "move": "5\"",
+      "health": 3,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 3,
+      "meleeWeapons": [
+        {
+          "name": "Celestite Weapon",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": ""
+        },
+        {
+          "name": "Relic Celestite Warmace",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 3,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Scaled Protectors Effect",
+          "effect": "While this unit’s **Kro-Jax** is on the battlefield, ignore the first damage point that would be allocated to this unit in each phase."
+        },
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Venomite Swarm Declare",
+          "effect": "This unit’s **Sotek’s Venomites** is a token. If this unit’s **Sotek’s Venomites** is on the battlefield, roll a D3. On a 1, remove this unit’s **Sotek’s Venomites** from the battlefield. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Order",
+        "Seraphon",
+        "Saurus"
+      ],
+      "art": "/heroes/the-jaws-of-itzl.jpg",
+      "legends": true,
+      "canBeReinforced": false
+    },
+    {
+      "id": "the-starblood-stalkers",
+      "name": "The Starblood Stalkers",
+      "points": 110,
+      "move": "8\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 6,
+      "meleeWeapons": [
+        {
+          "name": "Starblood Weapons",
+          "atk": "4+",
+          "hit": "5+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": ""
+        },
+        {
+          "name": "Relic Celestite Weapon",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Klaq-Trok Effect",
+          "effect": "While this unit’s **Klaq-Trok** is on the battlefield, ignore the first damage point that would be allocated to this unit each phase."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Kixi-Taka the Diviner Effect",
+          "effect": "While this unit’s **Kixi-Taka, the Diviner**, is on the battlefield, it has WIZARD (1)."
+        },
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Otapatl’s Dartpipe Declare",
+          "effect": "Roll a dice. On a 4+, inflict 1 mortal damage on the target."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Champion",
+        "Order",
+        "Seraphon",
+        "Skink",
+        "Saurus"
+      ],
+      "art": "/heroes/the-starblood-stalkers.webp",
+      "legends": true,
+      "canBeReinforced": false
+    },
+    {
+      "id": "bastiladon-with-ark-of-sotek",
+      "name": "Bastiladon with Ark of Sotek",
+      "points": 230,
+      "move": "5\"",
+      "health": 12,
+      "save": "2+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Handlers’ Meteoric Javelins",
+          "rng": "12\"",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Ark of Sotek",
+          "atk": 20,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)",
+            "Companion"
+          ]
+        },
+        {
+          "name": "Bludgeoning Tail",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Ark of Sotek Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Ark of Sotek Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/bastiladon-with-ark-of-sotek.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "bastiladon-with-solar-engine",
+      "name": "Bastiladon with Solar Engine",
+      "points": 200,
+      "move": "5\"",
+      "health": 12,
+      "save": "2+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Solar Engine",
+          "rng": "18\"",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        },
+        {
+          "name": "Handlers’ Meteoric Javelins",
+          "rng": "12\"",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Bludgeoning Tail",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Tail Swipe Declare",
+          "effect": "Roll a dice for each model in the target unit, to a maximum of 8. For each 5+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Tail Swipe Declare",
+          "effect": "Roll a dice for each model in the target unit, to a maximum of 8. For each 5+, inflict 1 mortal damage on the target."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/bastiladon-with-solar-engine.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "engine-of-the-gods",
+      "name": "Engine of the Gods",
+      "points": 150,
+      "move": "8\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Handlers’ Meteoric Javelins",
+          "rng": "12\"",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Stegadon’s Horns and Jaws",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)",
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Jaws** is 4."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Crest of Horns Declare",
+          "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll.Add 1 to save rolls for attacks made by that enemy unit that target this unit for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Crest of Horns Declare",
+          "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll.Add 1 to save rolls for attacks made by that enemy unit that target this unit for the rest of the turn."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Cosmic Engine Declare",
+          "effect": "If it will reserve the power, place a **cosmic power token** next to this unit. If it will harness the power, roll a dice and add the number of **cosmic power tokens** this unit has to the roll. Then, remove all **cosmic power tokens** this unit has and pick 1 of the following effects (if possible). **Healing Light**: On a 3+, you can **Heal (D3)** all friendly SERAPHON units wholly within 12\" of this unit. **Starlight Summons:** On a 5+, you can pick up to 3 friendly SERAPHON units wholly within 12\" of this unit. Return 1 slain model to each unit. **Time Slows:** On a 6+, you can pick up to 3 friendly SERAPHON units wholly within 12\" of this unit. Those units have STRIKE-FIRST for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/engine-of-the-gods.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "stegadon",
+      "name": "Stegadon",
+      "points": 150,
+      "move": "8\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Skystreak Bow",
+          "rng": "18\"",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Sunfire Throwers",
+          "rng": "10\"",
+          "atk": "2D6",
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (2 Hits)",
+            "Anti-INFANTRY (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Handlers’ Meteoric Javelins",
+          "rng": "12\"",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Stegadon’s Horns and Jaws",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)",
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Unstoppable Stampede Declare",
+          "effect": "Inflict D3 mortal damage on the target. Then, this unit can move 2D6\". This unit can pass through models in the target unit but must end that move in combat."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Unstoppable Stampede Declare",
+          "effect": "Inflict D3 mortal damage on the target. Then, this unit can move 2D6\". This unit can pass through models in the target unit but must end that move in combat."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Jaws** is 4."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Order",
+        "Seraphon",
+        "Skink"
+      ],
+      "art": "/heroes/stegadon.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "realmshaper-engine",
+      "name": "Realmshaper Engine",
+      "points": 0,
+      "move": "-",
+      "health": 15,
+      "save": "4+",
+      "control": 0,
+      "unitSize": 1,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Fierce Guardians Effect",
+          "effect": "Add 1 to hit rolls for combat attacks made by friendly SAURUS or KROXIGOR units that target an enemy unit while that enemy unit is within 9\" of this terrain feature."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Power Unleashed Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If that terrain feature has a Health characteristic, inflict D3 mortal damage on it."
+        }
+      ],
+      "keywords": [
+        "Faction Terrain",
+        "Order",
+        "Seraphon"
+      ],
+      "art": "/heroes/realmshaper-engine.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "bloodthirsty-shiver",
+      "name": "Bloodthirsty Shiver",
+      "points": 300,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Hunt of the Bloodthirsty Shiver Effect",
+          "effect": "If both units in this Regiment of Renown are within each other’s combat range, pick 1 of the following effects to apply until the start of your next turn: **Evasive Approach:** While both units in this Regiment of Renown are within each other’s combat range, subtract 1 from hit rolls for attacks that target them. **Ferocious Attack:** While both units in this Regiment of Renown are within each other’s combat range, their **Allopex’s Ferocious Bites** have Crit (2 Hits)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/bloodthirsty-shiver.jpg"
+    },
+    {
+      "id": "bundo-whalebiter",
+      "name": "Bundo Whalebiter",
+      "points": 450,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**timberrrrr!** Effect",
+          "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/bundo-whalebiter.jpg"
+    },
+    {
+      "id": "dawnrider-lance",
+      "name": "Dawnrider Lance",
+      "points": 260,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Blinding Charge Declare",
+          "effect": "For the rest of the turn, ignore positive modifiers to save rolls for the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Masters of All Terrain Effect",
+          "effect": "Ignore negative modifiers to run rolls and charge rolls for units in this Regiment of Renown and to their Move characteristic."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/dawnrider-lance.jpg"
+    },
+    {
+      "id": "drekkis-privateers",
+      "name": "Drekki’s Privateers",
+      "points": 500,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Cruising Into Position Declare",
+          "effect": "Set up all of those units in reserve plying the winds. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Cruising Into Position Declare",
+          "effect": "Set up all of those units in reserve plying the winds. They have now been deployed."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "You Call It Yours, I Call It Mine Effect",
+          "effect": "Add 1 to hit rolls and wound rolls for shooting attacks made by units in this Regiment of Renown that target an enemy unit that is within 6\" of an enemy unit that has an enhancement."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Daredevil Deployment Declare",
+          "effect": "Set up the **Arkanaut Frigate** anywhere on the battlefield more than 9\" from all enemy units. Then, set up all other units in this Regiment of Renown wholly within 6\" of the **Arkanaut Frigate** and more than 9\" from all enemy units."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "The Good Ship Aelsling Effect",
+          "effect": "The Aelsling in this Regiment of Renown has a Health characteristic of 17 instead of 14."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/drekkis-privateers.jpg"
+    },
+    {
+      "id": "drychas-talons",
+      "name": "Drycha’s Talons",
+      "points": 360,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Bitter Roots Effect",
+          "effect": "If they do not otherwise have one, terrain features have a friendly **overgrown token** while they are contested by a **Spite-Revenants** unit in this Regiment of Renown."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Concealed in the Shadows Effect",
+          "effect": "While they are wholly within 3\" of a terrain feature, the **Spite-Revenants** units in this Regiment of Renown are not visible to enemy units more than 12\" away from them."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/drychas-talons.jpg"
+    },
+    {
+      "id": "elthwins-thorns",
+      "name": "Elthwin’s Thorns",
+      "points": 220,
+      "abilities": [
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Gossamid Champion Declare",
+          "effect": "Until the start of your next turn, subtract X from charge rolls for the target, where X is the number of damage points allocated to the target this phase by shooting attacks made by the **Gossamid Archers** unit in the Regiment of Renown, to a maximum of 6."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Flight of the Zephyrspites Effect",
+          "effect": "If both units in this Regiment of Renown are within each other’s combat range and neither unit is in combat, roll a dice. On a 3+, remove both units from the battlefield, then set them up again within each other’s combat range, wholly within 3\" of a terrain feature and more than 9\" from all enemy units."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/elthwins-thorns.jpg"
+    },
+    {
+      "id": "exile-scavengers",
+      "name": "Exile Scavengers",
+      "points": 410,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "An Eye for Loot Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "An Eye for Loot Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Swoop in Declare",
+          "effect": "Set up the **Grundstok Gunhauler** on the battlefield more than 6\" from all enemy units that have an artefact of power and more than 9\" from all other enemy units. Then, set up all other units in this Regiment of Renown wholly within 3\" of the **Grundstok Gunhauler** and more than 6\" from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "What’s Yours Is Mine Declare",
+          "effect": "Roll a dice. Add 1 to the roll for each unit in this Regiment of Renown that is in combat with the target. On a 6+, the target no longer has that artefact of power."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/exile-scavengers.jpg"
+    },
+    {
+      "id": "heroes-of-the-jade-abbey",
+      "name": "Heroes of The Jade Abbey",
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Stronger Together Effect",
+          "effect": "While each unit in this Regiment of Renown is wholly within 6\" of each other unit in this Regiment of Renown, add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Waters of the Everspring Effect",
+          "effect": "**Heal (1)** each unit in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/heroes-of-the-jade-abbey.jpg"
+    },
+    {
+      "id": "khinerai-death-flight",
+      "name": "Khinerai Death Flight",
+      "points": 240,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Fierce Competition Effect",
+          "effect": "Each time a unit in this Regiment of Renown uses an ability and any enemy models were slain by that ability, after that ability has been resolved, the unit that used that ability is **pre-eminent** and the other unit in this Regiment of Renown is **overlooked**. Weapons used by an **overlooked** unit in this Regiment of Renown have **Crit**** (Auto-wound)**."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/khinerai-death-flight.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of the Deceiver",
+      "points": 170,
+      "keywords": [],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of The Deceiver",
+      "move": "5\"",
+      "health": 6,
+      "save": "5+",
+      "control": 2,
+      "meleeWeapons": [
+        {
+          "name": "The Trickster’s Staff",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Masked in Plain Sight Declare",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Masked in Plain Sight Declare",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Bait and Switch Declare",
+          "effect": "Set up the **incognito** target wholly within 6\" of the other target and not in combat. Then, remove the other target from the battlefield and set it up in reserve **incognito**. If this unit is destroyed, before removing it from play, set up the friendly **incognito** unit wholly within 6\" of a battlefield edge and not in combat."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Forceful Command Declare",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Forceful Command Declare",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (5+)",
+        "Chaos",
+        "Disciples Of Tzeentch",
+        "Daemon"
+      ],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "namarti-shore-raid",
+      "name": "Namarti Shore Raid",
+      "points": 270,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "In the Shadow of the Ethersea Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **in the ethersea**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "In the Shadow of the Ethersea Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **in the ethersea**. They have now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Launch the Attack Declare",
+          "effect": "Set up each unit on the battlefield wholly within 7\" of a battlefield edge, more than 9\" from all enemy units and within the combat range of another unit in this Regiment of Renown. Then, each unit can immediately move D3\". The units cannot move into combat during any part of that move."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/namarti-shore-raid.jpg"
+    },
+    {
+      "id": "sigil-convocation",
+      "name": "Sigil Convocation",
+      "points": 130,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Cycle Manifestation Declare",
+          "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Sanctum of Amyntok**, it must instead be set up wholly within 12\" of the caster, more than 3\" from all enemy units, and with its 3 parts touching each other so that they form a ring."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Cycle Manifestation Declare",
+          "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Sanctum of Amyntok**, it must instead be set up wholly within 12\" of the caster, more than 3\" from all enemy units, and with its 3 parts touching each other so that they form a ring."
+        },
+        {
+          "header": "Reaction: Opponent declared a SPELL ability",
+          "phaseColor": "navy",
+          "abilityName": "Swift Erasure Effect",
+          "effect": "Roll a dice for each friendly unit that was picked to be a target of that SPELL ability and that is wholly within 12\" of the **Scinari Calligrave** in this Regiment of Renown. On a 4+, that SPELL ability has no effect on that unit."
+        },
+        {
+          "header": "Once Per Turn, Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Arcane Taxonomy Effect",
+          "effect": "Remove the **Scinari Calligrave** in this Regiment of Renown from the battlefield and set it up again on the battlefield wholly within 3\" of a friendly MANIFESTATION and more than 7\" from all enemy units."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/sigil-convocation.jpg"
+    },
+    {
+      "id": "sky-port-profiteers",
+      "name": "Sky-Port Profiteers",
+      "points": 350,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Supplies Dont Come Cheap Declare",
+          "effect": "Roll a D3 for each target. On a 2+, **Heal (X)** the target, where X is an amount equal to the roll."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "No One Rides for Free Declare",
+          "effect": "Remove the target from the battlefield, then set it up again on the battlefield more than 9\" from all enemy units."
+        },
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Long-Range Support Declare",
+          "effect": "Roll a dice for each target. If the roll exceeds the target’s Health characteristic, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/sky-port-profiteers.jpg"
+    },
+    {
+      "id": "the-crimson-lash",
+      "name": "The Crimson Lash",
+      "points": 220,
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Site of Slaughter Effect",
+          "effect": "Pick an objective wholly outside friendly territory. That objective is considered by you to be the **amphitheatre**."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Finishing Moves Effect",
+          "effect": "While each model in a unit in this Regiment of Renown is contesting the **amphitheatre**: That unit’s melee weapons have **Crit**** (Mortal)**.If you control the **amphitheatre**, if the unmodified hit roll or wound roll for an attack that targets that unit is a 1-4, the attack fails and the attack sequence ends."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-crimson-lash.jpg"
+    },
+    {
+      "id": "the-horizon-seekers",
+      "name": "The Horizon Seekers",
+      "points": 500,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Hunter’s Cohesion Effect",
+          "effect": "Each time this Regiment of Renown’s **Lord-Aquilor** uses its ’Ride the Winds Aetheric’ ability, you can pick all units in this Regiment of Renown that are not in combat to be the targets. In addition, add 1 to hit rolls for attacks made by this Regiment of Renown’s **Lord-Aquilor** and VANGUARD-PALLADORS units that target a HUNTED enemy unit. **Designer’s Note:** See the ’Astral Compass’ ability on the Vanguard-Hunters warscroll to see how an enemy unit can become Hunted."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-horizon-seekers.jpg"
+    },
+    {
+      "id": "the-twisted-branch",
+      "name": "The Twisted Branch",
+      "points": 210,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Searching for Remedies Effect",
+          "effect": "Remove each unit in this Regiment of Renown from the battlefield and set them up again wholly within 6\" of a terrain feature and more than 9\" from all enemy units."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Soothing Pulse Declare",
+          "effect": "**Heal (3)** the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Soothing Pulse Declare",
+          "effect": "**Heal (3)** the target."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-twisted-branch.jpg"
+    },
+    {
+      "id": "valnirs-stormwing",
+      "name": "Valnir’s Stormwing",
+      "points": 350,
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Hour of Retribution Effect",
+          "effect": "For the rest of the turn: Add 1 to wound rolls for attacks made by units in this Regiment of Renown.Add 1 to save rolls for units in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/valnirs-stormwing.jpg"
+    },
+    {
+      "id": "fjoris-flamebearers",
+      "name": "Fjori’s Flamebearers",
+      "points": 420,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Toe to Toe Effect",
+          "effect": "Subtract 10 from the control scores of enemy MONSTERS while they are in combat with any units in this Regiment of Renown."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Grimnir’s Defiance Effect",
+          "effect": "Units in this Regiment of Renown cannot be picked to be the target of RAMPAGE abilities used by enemy units."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/fjoris-flamebearers.jpg"
+    },
+    {
+      "id": "gotrek-gurnisson",
+      "name": "Gotrek Gurnisson",
+      "points": 320,
+      "keywords": [],
+      "art": "/heroes/gotrek-gurnisson.jpg"
+    },
+    {
+      "id": "gotrek-gurnisson",
+      "name": "Gotrek Gurnisson",
+      "move": "4\"",
+      "health": 8,
+      "save": "5+",
+      "control": 2,
+      "meleeWeapons": [
+        {
+          "name": "Zangrom-az",
+          "atk": "2+",
+          "hit": "2+",
+          "wnd": "2",
+          "rnd": 3,
+          "dmg": "",
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Unstoppable Battle Fury Effect",
+          "effect": "is unit can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**‘i’ll Get There Myself!’** Effect",
+          "effect": "This unit cannot be set up in reserve and cannot be targeted by abilities that would remove it from the battleeld."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Hero",
+        "Ward (3+)",
+        "Order",
+        "Duardin"
+      ],
+      "art": "/heroes/gotrek-gurnisson.jpg"
+    },
+    {
+      "id": "norgrimms-rune-throng",
+      "name": "Norgrimm’s Rune Throng",
+      "points": 320,
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Rune of Restored Hearth Effect",
+          "effect": "If the **Runelord** in the Regiment of Renown is contesting an objective, for the rest of the battle, units in this Regiment of Renown have WARD (5+) while they are contesting that objective."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Wrath and Ruin Declare",
+          "effect": "Roll 6 dice. If the chanting roll was 8+, roll 9 dice instead. For each 5+, inflict 1 mortal damage on the target. If 3 or more damage points are allocated to the target as a result of those dice rolls, ignore positive modifiers to save rolls for the target until the start of your next turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Wrath and Ruin Declare",
+          "effect": "Roll 6 dice. If the chanting roll was 8+, roll 9 dice instead. For each 5+, inflict 1 mortal damage on the target. If 3 or more damage points are allocated to the target as a result of those dice rolls, ignore positive modifiers to save rolls for the target until the start of your next turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/norgrimms-rune-throng.jpg"
+    },
+    {
+      "id": "saviours-of-cinderfall",
+      "name": "Saviours of Cinderfall",
+      "points": 290,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Duty Bound Effect",
+          "effect": "While every model in the same unit in the Regiment of Renown is contesting the same objective, add 1 to save rolls and ward rolls for that unit."
+        },
+        {
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Sigmar’s Justice Declare",
+          "effect": "For the rest of the battle, add 1 to wound rolls for combat attacks made by units in this Regiment of Renown that target a unit that is **marked for justice**."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/saviours-of-cinderfall.webp"
+    },
+    {
+      "id": "snerks-trogg-fer-hire",
+      "name": "Snerk’s Trogg-Fer-Hire",
+      "points": 220,
+      "abilities": [
+        {
+          "header": "Your Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "**go Dat Way!** Declare",
+          "effect": "For the rest of the turn, the target can still use CHARGE abilities even if it used a RETREAT ability in the same turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Taktikal Cowering Effect",
+          "effect": "While the **Loonboss** in this Regiment of Renown is within the combat range of the **Dankhold Troggoth** in this Regiment of Renown: That **Loonboss** has WARD (4+).Each time you make a successful ward roll for that **Loonboss**, allocate 1 damage point to that **Dankhold Troggoth** after the damage sequence for that **Loonboss** has been resolved (ward rolls cannot be made for those damage points)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/snerks-trogg-fer-hire.jpg"
+    },
+    {
+      "id": "stumblefoot-gargant",
+      "name": "Stumblefoot Gargant",
+      "points": 140,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Projectile Vomit Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Projectile Vomit Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Bellowing Mockery Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Bellowing Mockery Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/stumblefoot-gargant.jpg"
+    },
+    {
+      "id": "the-blacktalons",
+      "name": "The Blacktalons",
+      "points": 320,
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Justice Will Be Served Declare",
+          "effect": "The target can use 2 FIGHT abilities this phase. Each time it does so, if it is in combat with an enemy HERO, all of its attacks must target an enemy HERO. In addition, after the first FIGHT ability is used, the target has STRIKE-LAST for the rest of the turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-blacktalons.jpg"
+    }
+  ],
+  "battleTraits": [
+    {
+      "name": "The Great Plan Declare",
+      "header": "Once Per Battle, Deployment Phase",
+      "phaseColor": "green",
+      "effect": "That ASTERISM ability can be used for the rest of the battle, but the others cannot, unless allowed by the ‘Further the Great Plan’ ability."
+    },
+    {
+      "name": "Further the Great Plan Declare",
+      "header": "Once Per Battle, Start of the Third Battle Round",
+      "phaseColor": "navy",
+      "effect": "Pick a different ASTERISM ability. It can be used in addition to the one you picked in the deployment phase."
+    },
+    {
+      "name": "Itzl the Tamer Effect",
+      "header": "Passive",
+      "phaseColor": "navy",
+      "effect": "Companion weapons used by friendly SERAPHON units have Crit (2 Hits)."
+    },
+    {
+      "name": "Quetzl the Preserver Effect",
+      "header": "Passive",
+      "phaseColor": "navy",
+      "effect": "Subtract 1 from the Rend characteristic of melee weapons for attacks that target friendly SERAPHON units that are wholly within friendly territory."
+    },
+    {
+      "name": "Sotek the Deliverer Effect",
+      "header": "Passive",
+      "phaseColor": "navy",
+      "effect": "Add 2 to the Move characteristic of friendly SERAPHON units."
+    },
+    {
+      "name": "Tepok the Seer Effect",
+      "header": "Passive",
+      "phaseColor": "navy",
+      "effect": "Add 1 to casting rolls for friendly SERAPHON units."
+    }
+  ],
+  "heroicTraits": [
+    {
+      "name": "Celestial Disciplines",
+      "items": [
+        {
+          "name": "Being of the Stars Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Ignore modifiers to save rolls for this unit (positive and negative)."
+        },
+        {
+          "name": "Reptilian Cunning Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "If this unit charged this turn, if a friendly unit wholly within 12\" of this unit uses the ‘All-out Attack’ command in the combat phase, no command points are spent."
+        },
+        {
+          "name": "Beastmaster Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Add 2\" to the Move characteristic of friendly SERAPHON CAVALRY and SERAPHON MONSTER units for the rest of the phase if they are wholly within 12\" of this unit at the start of the move."
+        }
+      ]
+    },
+    {
+      "name": "Servants of the Cosmic Order",
+      "items": [
+        {
+          "name": "Keeper of the Old Ways Effect",
+          "header": "Once Per Turn, Reaction: You declared the ‘Further the Great Plan’ ability",
+          "phaseColor": "navy",
+          "effect": "You can pick 2 different ASTERISM abilities instead of 1. They are both used in addition to the one you picked in the deployment phase."
+        },
+        {
+          "name": "Child of the Stars Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "If this unit would be destroyed, before removing it from play, roll a dice. On a 3+, this unit is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (D3)** this unit. This unit cannot use this ability again for the rest of the battle."
+        },
+        {
+          "name": "Chosen of Quetzl Declare",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Roll a dice. On a 3+, the target can move up to 8\". It can move through the combat ranges of enemy units but cannot end that move in combat."
+        }
+      ]
+    }
+  ],
+  "artefactsOfPower": [
+    {
+      "name": "Treasures of the Old Ones",
+      "items": [
+        {
+          "name": "Coatl Familiar Effect",
+          "header": "Once Per Battle, Reaction: You declared a SPELL ability for a friendly Seraphon Wizard within this unit’s combat range",
+          "phaseColor": "navy",
+          "effect": "Add D6 to the casting roll for that spell."
+        },
+        {
+          "name": "Incandescent Rectrices Effect",
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "effect": "**Heal (D3)** this unit."
+        },
+        {
+          "name": "Bloodrage Pendant Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Add 1 to the Attacks characteristic of this unit’s melee weapons. Add 2 instead if the number of damage points allocated to this unit is equal to or greater than half of this unit’s Health characteristic (rounding up)."
+        },
+        {
+          "name": "Titan of the Land Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "This unit counts as a terrain piece for the purpose of picking targets for the friendly **Realmshaper Engine**’s ‘Power Unleashed’ ability. Do not inflict any mortal damage on this unit as part of that ability."
+        },
+        {
+          "name": "Ancient Defender Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Add 1 to hit rolls for attacks made by this unit’s Companion weapons."
+        },
+        {
+          "name": "Armour Cruncher Declare",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Roll a dice. If the roll equals or exceeds the target’s Save characteristic, subtract 1 from save rolls for the target for the rest of the turn."
+        }
+      ]
+    }
+  ],
+  "spellLore": [
+    {
+      "name": "Lore of Celestial Manipulation",
+      "points": 20,
+      "items": [
+        {
+          "name": "Mystical Unforging Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Subtract 1 from the Rend characteristic of the target’s weapons until the start of your next turn.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Comet’s Call Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.",
+          "spellPoints": 7
+        },
+        {
+          "name": "Speed of Huanchi Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Until the start of your next turn, the target can use a RUN ability and still use SHOOT and/or CHARGE abilities later in the turn.",
+          "spellPoints": 6
+        }
+      ]
+    },
+    {
+      "name": "Lore of Primal Jungles",
+      "points": 0,
+      "items": [
+        {
+          "name": "Light of Chotec Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Roll a number of dice equal to the number of damage points the target has. For each 4+, **Heal (1)** the target.",
+          "spellPoints": 6
+        },
+        {
+          "name": "The Earth Trembles Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Draw a straight line between the target point and the closest part on the caster’s base. Roll a D3 for each unit (friendly and enemy) that has models passed across by this line. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.",
+          "spellPoints": 8
+        },
+        {
+          "name": "Empowered Celestite Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn.",
+          "spellPoints": 7
+        },
+        {
+          "name": "Chameleon Ambush Effect",
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Set up this unit anywhere on the battlefield more than 6\" from all enemy units."
+        },
+        {
+          "name": "Vengeance of Azyr Declare",
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "effect": "Roll a dice for each target. On a 4+, inflict 1 mortal damage on the target."
+        },
+        {
+          "name": "Scaled Aegis Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Roll a dice. On a 3+, that unit has WARD (6+) until the start of your next turn."
+        },
+        {
+          "name": "Followers of Huanchi Declare",
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "effect": "Roll a dice. On a 3+, the target’s ranged weapons have Crit (Auto-wound) for the rest of the turn, including Companion weapons."
+        },
+        {
+          "name": "Instinctive Commander Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Roll a dice. On a 3+, the target can immediately use the 'Normal Move' ability as if it were your movement phase."
+        },
+        {
+          "name": "Venomite Swarm Declare",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "If your general’s **Venomites** token is on the battlefield, roll a D3. On a 1, remove that token from the battlefield. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "name": "Savage Mauling Declare",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Ward rolls cannot be made for the target for the rest of the turn."
+        },
+        {
+          "name": "Blessed by the Old Ones Declare",
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "effect": "On a 2+, you can set up a replacement unit with 1 Sunblood model anywhere on the battlefield more than 6\" from all enemy units."
+        },
+        {
+          "name": "Scaled Protectors Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "While this unit includes a **Sunblood**, ignore the first damage point that would be allocated to this unit each phase and add 1 to this unit’s control score."
+        },
+        {
+          "name": "Savage Bellow Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "On a 3+, the target’s weapons have **Crit**** (2 Hits)** for the rest of the turn, including **Companion** weapons."
+        },
+        {
+          "name": "Sun Acolytes Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "This unit has a crew of 3 **Sun Acolytes** that are tokens. Add 1 to this unit’s control score for each **Sun Acolyte** it has. If this unit has no **Sun Acolytes**, it has a maximum control score of 1. Each time you make an unmodified save roll of 1 for this unit, remove 1 of its **Sun Acolytes** from the battlefield after the Attack ability has been resolved (the damage point is still inflicted)."
+        },
+        {
+          "name": "Ordered Cohorts Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Add 1 to save rolls for this unit while it is contesting an objective you control."
+        },
+        {
+          "name": "Nerve-Shredding Screeches Declare",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Roll a dice. On a 4+, subtract 1 from hit rolls for the target’s combat attacks for the rest of the turn."
+        },
+        {
+          "name": "Star-Venom Declare",
+          "header": "Any Shooting Phase",
+          "phaseColor": "blue",
+          "effect": "Roll a dice. On a 2+, subtract 1 from wound rolls for the target’s combat attacks for the rest of the turn."
+        },
+        {
+          "name": "Beast of the Dark Jungles Declare",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Pick 1 of the following: **Gargantuan Jaws:** Pick an enemy unit in combat with your general and roll a dice. If the roll exceeds that unit’s Health characteristic, 1 model in that unit is slain. **Roar:** Pick an enemy unit in combat with your general. Subtract D6 from that unit’s control score this turn."
+        },
+        {
+          "name": "Predatory Fighters Declare",
+          "header": "Once Per Phase, End of Any Turn",
+          "phaseColor": "purple",
+          "effect": "On a 3+, inflict 1 mortal damage on the unit being rolled for."
+        },
+        {
+          "name": "Temple-City Guardians Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Friendly units have WARD (6+) while they are wholly within friendly territory."
+        },
+        {
+          "name": "Sotek's Gaze Effect",
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "effect": "Roll a dice. Add the roll to your general’s control score this turn."
+        },
+        {
+          "name": "Blade of Realities Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Add 1 to the Rend characteristic of your general’s **Relic Celestite Weapon**."
+        },
+        {
+          "name": "Ancient Strategist Declare",
+          "header": "Once Per Battle, Enemy Movement Phase",
+          "phaseColor": "gray",
+          "effect": "That unit can use the ‘Normal Move’ ability as if it were your movement phase."
+        },
+        {
+          "name": "The Wrath of Chotec Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "The Attacks characteristic of your general’s **Sunbolt Gauntlet** is 6 instead of D6."
+        },
+        {
+          "name": "Battle Damaged Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 1."
+        },
+        {
+          "name": "Ancient Warlord Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Until the start of your next turn, add 1 to charge rolls for the target."
+        },
+        {
+          "name": "Ordered Cohorts Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Add 1 to save rolls for this unit while it is contesting an objective you control."
+        },
+        {
+          "name": "Brutal Blows Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "This unit’s melee weapons have **Crit**** (2 Hits)** if the target unit has 5 or more models."
+        },
+        {
+          "name": "Ward Save Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "In step 1 of the damage sequence (see 18.0), make a **ward roll** of D6 for each **damage point** in this unit’s **damage pool**. If the roll equals or exceeds this unit’s **ward value**, remove that damage point from the damage pool."
+        },
+        {
+          "name": "Mystic Shield Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "The target has WARD (6+) this turn.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Charge Declare",
+          "header": "Your Charge Phase",
+          "phaseColor": "orange",
+          "effect": "That unit can move a distance up to the value of the **charge roll**. That unit **can** move through the combat ranges of any enemy units and **must** end that move within 1/2\" of a visible enemy unit. If it does so, the unit using this ability has **charged**."
+        },
+        {
+          "name": "All-Out Attack **used by",
+          "header": "Reaction: You declared an ATTACK ability",
+          "phaseColor": "navy",
+          "effect": "Add 1 to **hit**** rolls** for attacks made as part of that ATTACK ability. This also affects weapons that have the **Companion** weapon ability. For the rest of the turn, subtract 1 from save rolls for the unit using this ability."
+        },
+        {
+          "name": "Further the Great Plan Declare",
+          "header": "Once Per Battle, Start of the Third Battle Round",
+          "phaseColor": "navy",
+          "effect": "Pick a different ASTERISM ability. It can be used in addition to the one you picked in the deployment phase."
+        },
+        {
+          "name": "Normal Move Declare",
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "That unit can move a distance up to its **Move** characteristic. That unit **cannot** move into combat during any part of that move."
+        },
+        {
+          "name": "Run Declare",
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Make a **run roll** of D6. That unit can move a distance up to its **Move** characteristic added to the **run roll**. That unit **cannot** move into combat during any part of that move."
+        },
+        {
+          "name": "Retreat Declare",
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Inflict **D3 mortal damage** on that unit. That unit can move a distance up to its **Move** characteristic. That unit **can** move through the combat ranges of any enemy units but **cannot** end that move within an enemy unit’s combat range."
+        },
+        {
+          "name": "Charge Declare",
+          "header": "Your Charge Phase",
+          "phaseColor": "orange",
+          "effect": "That unit can move a distance up to the value of the **charge roll**. That unit **can** move through the combat ranges of any enemy units and **must** end that move within 1/2\" of a visible enemy unit. If it does so, the unit using this ability has **charged**."
+        }
+      ]
+    }
+  ],
+  "prayerLore": [],
+  "manifestationLore": []
+}

@@ -1,0 +1,2289 @@
+{
+  "id": "fyreslayers",
+  "name": "Fyreslayers",
+  "armiesOfRenown": [
+    {
+      "name": "Lofnir Drothkeepers",
+      "battleTraits": [
+        {
+          "name": "Awaken the Runes Declare",
+          "header": "Once Per Battle Round, Start of Your Turn",
+          "phaseColor": "gray",
+          "effect": "On a 1-5, the rune’s **standard effect** applies. On a 6, the rune’s **enhanced effect** applies as well. The effects last until the start of your next turn."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Tireless Purpose Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Each time a friendly DUARDIN ASCENDANT INFANTRY unit wholly within 12\" of this unit uses the 'Normal Move' ability, add 2\" to the distance that unit can move as part of that ability."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Valayan Hearth-Banner Declare",
+              "header": "Once Per Battle, Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "**Heal (D3)** each target."
+            }
+          ]
+        }
+      ],
+      "spellLore": [],
+      "prayerLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Spirit of the White Dwarf Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "The target is unified until the start of your next turn. If the chanting roll was 8+, you can pick 2 targets instead of 1."
+            },
+            {
+              "name": "Oath of Restoration Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Until the start of your next turn, friendly DUARDIN ASCENDANT units have WARD (6+) while they have any models contesting the target. If the chanting roll was 7+, friendly DUARDIN ASCENDANT units have WARD (5+) while they have any models contesting the target instead."
+            }
+          ]
+        }
+      ],
+      "manifestationLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Summon Molten Infernoth Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Set up a **Molten Infernoth** wholly within 12\" of the chanter, visible to them and more than 9\" from all enemy units."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "heroes": [
+    {
+      "id": "auric-flamekeeper",
+      "name": "Auric Flamekeeper",
+      "points": 80,
+      "move": "4\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Brazier Axe",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Masterflame Rune Declare",
+          "effect": "Roll a dice. If the roll is equal to or less than the number of FYRESLAYERS units that have been destroyed during the battle, pick 1 of the following effects to apply until the start of your next turn: **Grimnir’s Grit:** The target has WARD (5+). **Grimnir’s Resolve:** Add 2 to charge rolls for the target. **Grimnir’s Vengeance:** Add 1 to the Damage characteristic of the target’s melee weapons."
+        }
+      ],
+      "regimentOptions": [
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/auric-flamekeeper.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "auric-runefather",
+      "name": "Auric Runefather",
+      "points": 130,
+      "move": "4\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Latchkey Grandaxe",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": 3,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Royal Retinue Declare",
+          "effect": "For the rest of the battle, while the royal retinue is wholly within 6\" of this unit, add 1 to hit rolls for attacks made by the royal retinue and this unit has WARD (4+)."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Commanding Presence Effect",
+          "effect": "Add the current battle round number to the control scores of friendly FYRESLAYERS INFANTRY units wholly within 12\" of this unit for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Grimnir’s Chosen",
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/auric-runefather.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "auric-runemaster",
+      "name": "Auric Runemaster",
+      "points": 180,
+      "move": "4\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Brazier Staff",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "High Priest of the Zharrgrim Effect",
+          "effect": "Each time a PRAYER chanted by this unit is answered, this unit gains a **magmic power token**."
+        },
+        {
+          "header": "Reaction: You declared an Ur-gold Rune ability",
+          "phaseColor": "navy",
+          "abilityName": "Master of the Runes Effect",
+          "effect": "Remove 3 of this unit’s **magmic power tokens**. If you do so, apply the effect below that corresponds to the UR-GOLD RUNE ability that was used: **Rune of Fury**: For the rest of the battle round, add 1 to wound rolls for combat attacks made by friendly FYRESLAYERS units while they have STRIKE-FIRST. **Rune of Fiery Determination**: Add 1 to save rolls for friendly FYRESLAYERS units for the rest of the battle round. **Rune of Relentless Zeal**: Add 1 to run rolls and charge rolls for friendly FYRESLAYERS units for the rest of the battle round. **Rune of Searing Heat**: Add 1 to the Rend characteristic of melee weapons used by friendly Fyreslayers units for the rest of the battle round. **Rune of Farsight**: Increase the range of the ‘Rune of Farsight’ ability to 16\"."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Grimnir’s Chosen",
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Priest (2)",
+        "Infantry",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/auric-runemaster.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "auric-runesmiter",
+      "name": "Auric Runesmiter",
+      "points": 100,
+      "move": "4\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Latch-axe",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Magmic Tunnelling Declare",
+          "effect": "Set up those units in reserve **underground**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Magmic Tunnelling Declare",
+          "effect": "Set up those units in reserve **underground**. They have now been deployed."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Emergence Declare",
+          "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units. Then, set up the other unit that was set up **underground** with it (if any) wholly within 6\" of this unit and more than 9\" from all enemy units."
+        }
+      ],
+      "regimentOptions": [
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Priest (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/auric-runesmiter.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "auric-runeson",
+      "name": "Auric Runeson",
+      "points": 90,
+      "move": "4\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Ancestral Weapons",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Dauntless Assault Effect",
+          "effect": "Pick a friendly non-HERO FYRESLAYERS INFANTRY unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Fearless Charge Effect",
+          "effect": "If this unit charged this turn, for the rest of the turn, add 1 to charge rolls for friendly FYRESLAYERS INFANTRY units while they are wholly within 18\" of this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Grimnir’s Chosen",
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/auric-runeson.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "battlesmith",
+      "name": "Battlesmith",
+      "points": 100,
+      "move": "4\"",
+      "health": 5,
+      "save": "5+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Ancestral Battle-axe",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Icon of Grimnir Effect",
+          "effect": "Ignore negative modifiers to the control scores of friendly FYRESLAYERS units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Bard of the Lodge Effect",
+          "effect": "If a friendly unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6."
+        }
+      ],
+      "regimentOptions": [
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/battlesmith.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "doomseeker",
+      "name": "Doomseeker",
+      "points": 80,
+      "move": "4\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Doomseeker Weapons",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Oathbound Declare",
+          "effect": "Add 1 to hit rolls and wound rolls for attacks made by this unit that target its quarry. If this unit is destroyed while it is in combat with its quarry, inflict 3 mortal damage on this unit’s quarry immediately after the ability that destroyed this unit has been resolved."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Runic Power Effect",
+          "effect": "Add 1 to the Damage characteristic of this unit’s melee weapons while this unit has 1 damage point. Add 2 to the Damage characteristic of this unit’s melee weapons instead while this unit has 2 or more damage points."
+        }
+      ],
+      "regimentOptions": [
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/doomseeker.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "grimhold-exile",
+      "name": "Grimhold Exile",
+      "points": 90,
+      "move": "4\"",
+      "health": 6,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Fyre-rune Hammers",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle, Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Last of the Lodge-Fire Declare",
+          "effect": "Roll a number of dice equal to the target’s Health characteristic. For each 4+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Last of the Lodge-Fire Declare",
+          "effect": "Roll a number of dice equal to the target’s Health characteristic. For each 4+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Once Per Battle, Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "**honour to Grimnir!** Declare",
+          "effect": "You can re-roll charge rolls for the targets for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/grimhold-exile.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "grimwrath-berzerker",
+      "name": "Grimwrath Berzerker",
+      "points": 120,
+      "move": "4\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Fyrestorm Greataxe",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Grimwrath Oaths Effect",
+          "effect": "Pick 1 of the following oaths for this unit to swear: **‘I will guard them with my life!’:** While this unit is wholly within 6\" of another friendly FYRESLAYERS HERO: Add 1 to hit rolls for this unit’s attacks. Add 1 to ward rolls for this unit. If a friendly FYRESLAYERS HERO wholly within 6\" of this unit is destroyed, this effect no longer applies. **‘I will not be stopped!’:** Add 1 to charge rolls for this unit, and add 1 to save rolls for this unit while it is in combat. If this unit uses the ‘Retreat’ or ‘Rally’ abilities, this effect no longer applies."
+        },
+        {
+          "header": "Once Per Battle, Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Battle-Fury Effect",
+          "effect": "If this unit is in combat, it can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the phase."
+        }
+      ],
+      "regimentOptions": [
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/grimwrath-berzerker.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "grombrindal-the-white-dwarf",
+      "name": "Grombrindal, The White Dwarf",
+      "points": 360,
+      "move": "4\"",
+      "health": 8,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "meleeWeapons": [
+        {
+          "name": "Rune Axe of Grimnir",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": 3,
+          "dmg": "",
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Armour of Glimril Scales Effect",
+          "effect": "If this unit would be automatically destroyed, it is not automatically destroyed. Instead, allocate D3 damage points to it (ward rolls cannot be made for those damage points)."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Rune Axe of Grimnir Effect",
+          "effect": "The Attacks characteristic of this unit’s **Rune Axe of Grimnir** is 7 if this unit charged this turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "As Stern As Stone Effect",
+          "effect": "Friendly DUARDIN INFANTRY units have WARD (5+) while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Living Legend Effect",
+          "effect": "Add 2 to the control scores of friendly DUARDIN INFANTRY units while they are wholly within 12\" of this unit."
+        }
+      ],
+      "regimentOptions": [
+        "Any ORDER DUARDIN units"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Infantry",
+        "Ward (3+)",
+        "Order",
+        "Duardin"
+      ],
+      "art": "/heroes/grombrindal-the-white-dwarf.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "auric-runefather-on-magmadroth",
+      "name": "Auric Runefather on Magmadroth",
+      "points": 330,
+      "move": "10\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "rng": "10\"",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Latchkey Grandaxe",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3
+        },
+        {
+          "name": "Magmadroth’s Claws and Horns",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Magmadroth’s Blazing Maw",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Magmadroth’s Claws and Horns** is 4."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Raging Inferno Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from save rolls for the target for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Raging Inferno Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from save rolls for the target for the rest of the turn."
+        },
+        {
+          "header": "Once Per Battle (Army), Your Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Warrior-Kings Effect",
+          "effect": "For the rest of the turn, add 1 to the Attacks characteristic of melee weapons used by friendly FYRESLAYERS units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Volcanic Blood Effect",
+          "effect": "If you make an unmodified save roll of 1 for a combat attack that targets this unit, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Grimnir’s Chosen",
+        "0-1 Vulcatrix’s Chosen",
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Hero",
+        "Monster",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin",
+        "Magmadroth"
+      ],
+      "art": "/heroes/auric-runefather-on-magmadroth.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "auric-runesmiter-on-magmadroth",
+      "name": "Auric Runesmiter on Magmadroth",
+      "points": 300,
+      "move": "10\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "rng": "10\"",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Latch-axe",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Magmadroth’s Blazing Maw",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Magmadroth’s Claws and Horns",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Magmadroth’s Claws and Horns** is 4."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Runic Empowerment Declare",
+          "effect": "Roll a dice. On a 3+, add 1 to wound rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Lashing Tail Declare",
+          "effect": "Roll 2D6. If the roll is equal to or less than the number of models in the target unit, inflict D3+3 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Lashing Tail Declare",
+          "effect": "Roll 2D6. If the roll is equal to or less than the number of models in the target unit, inflict D3+3 mortal damage on the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Volcanic Blood Effect",
+          "effect": "If you make an unmodified save roll of 1 for a combat attack that targets this unit, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+        }
+      ],
+      "regimentOptions": [
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Priest (1)",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin",
+        "Magmadroth"
+      ],
+      "art": "/heroes/auric-runesmiter-on-magmadroth.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "auric-runeson-on-magmadroth",
+      "name": "Auric Runeson on Magmadroth",
+      "points": 250,
+      "move": "10\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "rng": "10\"",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Magmadroth’s Blazing Maw",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Magmadroth’s Claws and Horns",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Ancestral Weapons",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Magmadroth’s Claws and Horns** is 4."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Vying for Glory Effect",
+          "effect": "Each time this unit destroys a MONSTER, add 1 to the Attacks characteristic of this unit’s **Ancestral Weapons** for the rest of the battle. This unit can be affected by this ability multiple times and the effects are cumulative."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Dominating Roar Declare",
+          "effect": "If this unit has fewer damage points than the target, subtract 10 from the target’s control score for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Dominating Roar Declare",
+          "effect": "If this unit has fewer damage points than the target, subtract 10 from the target’s control score for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Volcanic Blood Effect",
+          "effect": "If you make an unmodified save roll of 1 for a combat attack that targets this unit, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Grimnir’s Chosen",
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin",
+        "Magmadroth"
+      ],
+      "art": "/heroes/auric-runeson-on-magmadroth.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "scourge-of-ghyran-auric-runeson-on-magmadroth",
+      "name": "Scourge of Ghyran Auric Runeson on Magmadroth",
+      "points": 340,
+      "move": "10\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Roaring Fyrestream",
+          "rng": "10\"",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Ancestral Weapons",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Magmadroth’s Claws and Horns",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Magmadroth’s Blazing Maw",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Magmadroth’s Claws and Horns** is 4."
+        },
+        {
+          "header": "Once Per Battle, Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Fire, Blood and Vengeance Declare",
+          "effect": "Add 1 to the Damage characteristic of this unit’s melee weapons, including Companion weapons, while the target is in combat, damaged or destroyed."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Volcanic Blood Effect",
+          "effect": "If you make an unmodified save roll of 1 for a combat attack that targets this unit, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Calamitous Crash Declare",
+          "effect": "Roll a dice. On a 3+, roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Calamitous Crash Declare",
+          "effect": "Roll a dice. On a 3+, roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Grimnir’s Chosen",
+        "Any FYRESLAYERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin",
+        "Magmadroth"
+      ],
+      "art": "/heroes/scourge-of-ghyran-auric-runeson-on-magmadroth.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "auric-hearthguard",
+      "name": "Auric Hearthguard",
+      "points": 110,
+      "move": "4\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "rangeWeapons": [
+        {
+          "name": "Magmapike",
+          "rng": "12\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Magmapike",
+          "atk": 1,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Molten Rockbolts Effect",
+          "effect": "Each time a shooting attack made by this unit scores a critical hit, subtract 1\" from the target unit’s Move characteristic until the start of your next turn. This ability cannot reduce the target unit’s unmodified Move characteristic below half."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/auric-hearthguard.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "hearthguard-berzerker-with-berzerker-broadaxes",
+      "name": "Hearthguard Berzerker with Berzerker Broadaxes",
+      "points": 110,
+      "move": "4\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Berzerker Broadaxe",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Duty Unto Death Effect",
+          "effect": "While any friendly FYRESLAYERS INFANTRY HEROes are wholly within this unit’s combat range, both this unit and those friendly units have WARD (5+)."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Fires of Vengeance Effect",
+          "effect": "While this unit is within the combat ranges of any damaged friendly FYRESLAYERS HEROES, add 1 to the Attacks characteristic of this unit’s melee weapons."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/hearthguard-berzerker-with-berzerker-broadaxes.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "hearthguard-berzerkers-with-flamestrike-poleaxes",
+      "name": "Hearthguard Berzerkers with Flamestrike Poleaxes",
+      "points": 110,
+      "move": "4\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Flamestrike Poleaxe",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Duty Unto Death Effect",
+          "effect": "While any friendly FYRESLAYERS INFANTRY HEROES are wholly within this unit’s combat range, both this unit and those friendly units have WARD (5+)."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Smouldering Braziers Declare",
+          "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/hearthguard-berzerkers-with-flamestrike-poleaxes.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "vulkite-berzerkers-with-bladed-slingshields",
+      "name": "Vulkite Berzerkers with Bladed Slingshields",
+      "points": 140,
+      "move": "4\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Fyresteel Weapons",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Berserk Fury Effect",
+          "effect": "Each time a model in this unit is slain by a combat attack and that model was in combat with the attacking unit, roll a dice. On a 5+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Musician (1/10)",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/vulkite-berzerkers-with-bladed-slingshields.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "vulkite-berzerkers-with-fyresteel-weapons",
+      "name": "Vulkite Berzerkers with Fyresteel Weapons",
+      "points": 120,
+      "move": "4\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Fyresteel Weapons",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Whirlwind of Destruction Effect",
+          "effect": "Add 1 to the Attacks characteristic of this unit’s melee weapons if this unit charged this turn."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Musician (1/10)",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/vulkite-berzerkers-with-fyresteel-weapons.webp",
+      "canBeReinforced": true
+    },
+    {
+      "id": "vulkyn-flameseekers",
+      "name": "Vulkyn Flameseekers",
+      "points": 160,
+      "move": "4\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 9,
+      "meleeWeapons": [
+        {
+          "name": "Vulkyn Weapons",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Emberteeth",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "-",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Crit (Mortal)",
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Drothmasters Declare",
+          "effect": "Roll a dice. On a 3+, subtract D3 from the Damage characteristic of the target’s Companion melee weapons for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion (1/9)",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/vulkyn-flameseekers.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "the-chosen-axes",
+      "name": "The Chosen Axes",
+      "points": 120,
+      "move": "4\"",
+      "health": 3,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 4,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Fyresteel Weapons",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": ""
+        },
+        {
+          "name": "Latchkey Grandaxe",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": 3,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Berserk Fury Effect",
+          "effect": "Each time a model in this unit is slain by a combat attack and that model was in combat with the attacking unit, roll a dice. On a 5+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Fjul’s Retinue Effect",
+          "effect": "While this unit’s **Fjul-Grimnir** is on the battlefield, ignore the first damage point that would be allocated to this unit each phase."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers",
+        "Duardin"
+      ],
+      "art": "/heroes/the-chosen-axes.webp",
+      "legends": true,
+      "canBeReinforced": false
+    },
+    {
+      "id": "magmic-battleforge",
+      "name": "Magmic Battleforge",
+      "points": 0,
+      "move": "-",
+      "health": 8,
+      "save": "3+",
+      "control": 0,
+      "unitSize": 1,
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Spending the Forge Declare",
+          "effect": "**Heal (D3)** each friendly FYRESLAYERS unit on the battlefield. Once this ability has been used, this terrain feature cannot use the ‘Molten Blessing’ ability for the rest of the battle."
+        },
+        {
+          "header": "Start of Any Turn",
+          "phaseColor": "gray",
+          "abilityName": "Molten Blessing Declare",
+          "effect": "Add 1 to chanting rolls for the target for the rest of the turn. In addition, the target can use the ‘Unbind’ ability this turn as if it had WIZARD (1)."
+        }
+      ],
+      "keywords": [
+        "Faction Terrain",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers"
+      ],
+      "art": "/heroes/magmic-battleforge.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "molten-infernoth",
+      "name": "Molten Infernoth",
+      "move": "8\"",
+      "health": 10,
+      "save": "5+",
+      "control": 7,
+      "rangeWeapons": [
+        {
+          "name": "Raging Torrents of Lava",
+          "rng": "8\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D3",
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Molten Claws",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Flamescarred Declare",
+          "effect": "Subtract 1 from wound rolls for the target’s combat attacks until the end of your next turn."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Invocation",
+        "Fly",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers"
+      ],
+      "art": "/heroes/molten-infernoth.jpg"
+    },
+    {
+      "id": "runic-fyrewall",
+      "name": "Runic Fyrewall",
+      "move": "-",
+      "health": 8,
+      "save": "3+",
+      "control": 7,
+      "abilities": [
+        {
+          "header": "Enemy Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Roaring Rune-Fire Declare",
+          "effect": "Roll a D3 for each target. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. Subtract 3 from the target’s control score for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Invocation",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers"
+      ],
+      "art": "/heroes/runic-fyrewall.webp"
+    },
+    {
+      "id": "zharrgron-flame-spitter",
+      "name": "Zharrgron Flame-spitter",
+      "move": "-",
+      "health": 5,
+      "save": "6+",
+      "control": 7,
+      "rangeWeapons": [
+        {
+          "name": "Magma Blast",
+          "rng": "18\"",
+          "atk": 8,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Magma Blast Effect",
+          "effect": "Add 1 to hit rolls for this MANIFESTATION’s shooting attacks if the target unit has 10 or more models. Add 1 to hit rolls and wound rolls instead if the target unit has 15 or more models."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Invocation",
+        "Ward (6+)",
+        "Order",
+        "Fyreslayers"
+      ],
+      "art": "/heroes/zharrgron-flame-spitter.jpg"
+    },
+    {
+      "id": "bloodthirsty-shiver",
+      "name": "Bloodthirsty Shiver",
+      "points": 300,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Hunt of the Bloodthirsty Shiver Effect",
+          "effect": "If both units in this Regiment of Renown are within each other’s combat range, pick 1 of the following effects to apply until the start of your next turn: **Evasive Approach:** While both units in this Regiment of Renown are within each other’s combat range, subtract 1 from hit rolls for attacks that target them. **Ferocious Attack:** While both units in this Regiment of Renown are within each other’s combat range, their **Allopex’s Ferocious Bites** have Crit (2 Hits)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/bloodthirsty-shiver.jpg"
+    },
+    {
+      "id": "bundo-whalebiter",
+      "name": "Bundo Whalebiter",
+      "points": 450,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**timberrrrr!** Effect",
+          "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/bundo-whalebiter.jpg"
+    },
+    {
+      "id": "dawnrider-lance",
+      "name": "Dawnrider Lance",
+      "points": 260,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Blinding Charge Declare",
+          "effect": "For the rest of the turn, ignore positive modifiers to save rolls for the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Masters of All Terrain Effect",
+          "effect": "Ignore negative modifiers to run rolls and charge rolls for units in this Regiment of Renown and to their Move characteristic."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/dawnrider-lance.jpg"
+    },
+    {
+      "id": "drekkis-privateers",
+      "name": "Drekki’s Privateers",
+      "points": 500,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Cruising Into Position Declare",
+          "effect": "Set up all of those units in reserve plying the winds. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Cruising Into Position Declare",
+          "effect": "Set up all of those units in reserve plying the winds. They have now been deployed."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "You Call It Yours, I Call It Mine Effect",
+          "effect": "Add 1 to hit rolls and wound rolls for shooting attacks made by units in this Regiment of Renown that target an enemy unit that is within 6\" of an enemy unit that has an enhancement."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Daredevil Deployment Declare",
+          "effect": "Set up the **Arkanaut Frigate** anywhere on the battlefield more than 9\" from all enemy units. Then, set up all other units in this Regiment of Renown wholly within 6\" of the **Arkanaut Frigate** and more than 9\" from all enemy units."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "The Good Ship Aelsling Effect",
+          "effect": "The Aelsling in this Regiment of Renown has a Health characteristic of 17 instead of 14."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/drekkis-privateers.jpg"
+    },
+    {
+      "id": "elthwins-thorns",
+      "name": "Elthwin’s Thorns",
+      "points": 220,
+      "abilities": [
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Gossamid Champion Declare",
+          "effect": "Until the start of your next turn, subtract X from charge rolls for the target, where X is the number of damage points allocated to the target this phase by shooting attacks made by the **Gossamid Archers** unit in the Regiment of Renown, to a maximum of 6."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Flight of the Zephyrspites Effect",
+          "effect": "If both units in this Regiment of Renown are within each other’s combat range and neither unit is in combat, roll a dice. On a 3+, remove both units from the battlefield, then set them up again within each other’s combat range, wholly within 3\" of a terrain feature and more than 9\" from all enemy units."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/elthwins-thorns.jpg"
+    },
+    {
+      "id": "enforcers-of-the-tithe",
+      "name": "Enforcers of the Tithe",
+      "points": 470,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Collect the Tithe Declare",
+          "effect": "Roll a dice. If the roll equals or exceeds the target’s Health characteristic, 1 model in the target unit is slain, then give the unit using this ability 1 **bone-tithe point**."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Soul Tax Declare",
+          "effect": "Until the start of your next turn: The target has a maximum control score of 1.Add 1 to hit rolls and wound rolls for the **recipient**’s combat attacks."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Soul Tax Declare",
+          "effect": "Until the start of your next turn: The target has a maximum control score of 1.Add 1 to hit rolls and wound rolls for the **recipient**’s combat attacks."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Rebuild on the March Declare",
+          "effect": "Reset the **Gothizzar Harvester**’s **bone-tithe points** to 0. Then, set up a replacement of the target unit with half the number of models (rounding up) wholly within 9\" of the **Gothizzar Harvester** and more than 9\" from all enemy units."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/enforcers-of-the-tithe.jpg"
+    },
+    {
+      "id": "exile-scavengers",
+      "name": "Exile Scavengers",
+      "points": 410,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "An Eye for Loot Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "An Eye for Loot Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Swoop in Declare",
+          "effect": "Set up the **Grundstok Gunhauler** on the battlefield more than 6\" from all enemy units that have an artefact of power and more than 9\" from all other enemy units. Then, set up all other units in this Regiment of Renown wholly within 3\" of the **Grundstok Gunhauler** and more than 6\" from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "What’s Yours Is Mine Declare",
+          "effect": "Roll a dice. Add 1 to the roll for each unit in this Regiment of Renown that is in combat with the target. On a 6+, the target no longer has that artefact of power."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/exile-scavengers.jpg"
+    },
+    {
+      "id": "heroes-of-the-jade-abbey",
+      "name": "Heroes of The Jade Abbey",
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Stronger Together Effect",
+          "effect": "While each unit in this Regiment of Renown is wholly within 6\" of each other unit in this Regiment of Renown, add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Waters of the Everspring Effect",
+          "effect": "**Heal (1)** each unit in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/heroes-of-the-jade-abbey.jpg"
+    },
+    {
+      "id": "khinerai-death-flight",
+      "name": "Khinerai Death Flight",
+      "points": 240,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Fierce Competition Effect",
+          "effect": "Each time a unit in this Regiment of Renown uses an ability and any enemy models were slain by that ability, after that ability has been resolved, the unit that used that ability is **pre-eminent** and the other unit in this Regiment of Renown is **overlooked**. Weapons used by an **overlooked** unit in this Regiment of Renown have **Crit**** (Auto-wound)**."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/khinerai-death-flight.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of the Deceiver",
+      "points": 170,
+      "keywords": [],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of The Deceiver",
+      "move": "5\"",
+      "health": 6,
+      "save": "5+",
+      "control": 2,
+      "meleeWeapons": [
+        {
+          "name": "The Trickster’s Staff",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Masked in Plain Sight Declare",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Masked in Plain Sight Declare",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Bait and Switch Declare",
+          "effect": "Set up the **incognito** target wholly within 6\" of the other target and not in combat. Then, remove the other target from the battlefield and set it up in reserve **incognito**. If this unit is destroyed, before removing it from play, set up the friendly **incognito** unit wholly within 6\" of a battlefield edge and not in combat."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Forceful Command Declare",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Forceful Command Declare",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (5+)",
+        "Chaos",
+        "Disciples Of Tzeentch",
+        "Daemon"
+      ],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "namarti-shore-raid",
+      "name": "Namarti Shore Raid",
+      "points": 270,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "In the Shadow of the Ethersea Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **in the ethersea**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "In the Shadow of the Ethersea Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **in the ethersea**. They have now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Launch the Attack Declare",
+          "effect": "Set up each unit on the battlefield wholly within 7\" of a battlefield edge, more than 9\" from all enemy units and within the combat range of another unit in this Regiment of Renown. Then, each unit can immediately move D3\". The units cannot move into combat during any part of that move."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/namarti-shore-raid.jpg"
+    },
+    {
+      "id": "sigil-convocation",
+      "name": "Sigil Convocation",
+      "points": 130,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Cycle Manifestation Declare",
+          "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Sanctum of Amyntok**, it must instead be set up wholly within 12\" of the caster, more than 3\" from all enemy units, and with its 3 parts touching each other so that they form a ring."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Cycle Manifestation Declare",
+          "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Sanctum of Amyntok**, it must instead be set up wholly within 12\" of the caster, more than 3\" from all enemy units, and with its 3 parts touching each other so that they form a ring."
+        },
+        {
+          "header": "Reaction: Opponent declared a SPELL ability",
+          "phaseColor": "navy",
+          "abilityName": "Swift Erasure Effect",
+          "effect": "Roll a dice for each friendly unit that was picked to be a target of that SPELL ability and that is wholly within 12\" of the **Scinari Calligrave** in this Regiment of Renown. On a 4+, that SPELL ability has no effect on that unit."
+        },
+        {
+          "header": "Once Per Turn, Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Arcane Taxonomy Effect",
+          "effect": "Remove the **Scinari Calligrave** in this Regiment of Renown from the battlefield and set it up again on the battlefield wholly within 3\" of a friendly MANIFESTATION and more than 7\" from all enemy units."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/sigil-convocation.jpg"
+    },
+    {
+      "id": "sky-port-profiteers",
+      "name": "Sky-Port Profiteers",
+      "points": 350,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Supplies Dont Come Cheap Declare",
+          "effect": "Roll a D3 for each target. On a 2+, **Heal (X)** the target, where X is an amount equal to the roll."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "No One Rides for Free Declare",
+          "effect": "Remove the target from the battlefield, then set it up again on the battlefield more than 9\" from all enemy units."
+        },
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Long-Range Support Declare",
+          "effect": "Roll a dice for each target. If the roll exceeds the target’s Health characteristic, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/sky-port-profiteers.jpg"
+    },
+    {
+      "id": "the-crimson-lash",
+      "name": "The Crimson Lash",
+      "points": 220,
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Site of Slaughter Effect",
+          "effect": "Pick an objective wholly outside friendly territory. That objective is considered by you to be the **amphitheatre**."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Finishing Moves Effect",
+          "effect": "While each model in a unit in this Regiment of Renown is contesting the **amphitheatre**: That unit’s melee weapons have **Crit**** (Mortal)**.If you control the **amphitheatre**, if the unmodified hit roll or wound roll for an attack that targets that unit is a 1-4, the attack fails and the attack sequence ends."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-crimson-lash.jpg"
+    },
+    {
+      "id": "the-horizon-seekers",
+      "name": "The Horizon Seekers",
+      "points": 500,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Hunter’s Cohesion Effect",
+          "effect": "Each time this Regiment of Renown’s **Lord-Aquilor** uses its ’Ride the Winds Aetheric’ ability, you can pick all units in this Regiment of Renown that are not in combat to be the targets. In addition, add 1 to hit rolls for attacks made by this Regiment of Renown’s **Lord-Aquilor** and VANGUARD-PALLADORS units that target a HUNTED enemy unit. **Designer’s Note:** See the ’Astral Compass’ ability on the Vanguard-Hunters warscroll to see how an enemy unit can become Hunted."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-horizon-seekers.jpg"
+    },
+    {
+      "id": "valnirs-stormwing",
+      "name": "Valnir’s Stormwing",
+      "points": 350,
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Hour of Retribution Effect",
+          "effect": "For the rest of the turn: Add 1 to wound rolls for attacks made by units in this Regiment of Renown.Add 1 to save rolls for units in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/valnirs-stormwing.jpg"
+    },
+    {
+      "id": "gotrek-gurnisson",
+      "name": "Gotrek Gurnisson",
+      "points": 320,
+      "keywords": [],
+      "art": "/heroes/gotrek-gurnisson.jpg"
+    },
+    {
+      "id": "gotrek-gurnisson",
+      "name": "Gotrek Gurnisson",
+      "move": "4\"",
+      "health": 8,
+      "save": "5+",
+      "control": 2,
+      "meleeWeapons": [
+        {
+          "name": "Zangrom-az",
+          "atk": "2+",
+          "hit": "2+",
+          "wnd": "2",
+          "rnd": 3,
+          "dmg": "",
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Unstoppable Battle Fury Effect",
+          "effect": "is unit can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**‘i’ll Get There Myself!’** Effect",
+          "effect": "This unit cannot be set up in reserve and cannot be targeted by abilities that would remove it from the battleeld."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Hero",
+        "Ward (3+)",
+        "Order",
+        "Duardin"
+      ],
+      "art": "/heroes/gotrek-gurnisson.jpg"
+    },
+    {
+      "id": "norgrimms-rune-throng",
+      "name": "Norgrimm’s Rune Throng",
+      "points": 320,
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Rune of Restored Hearth Effect",
+          "effect": "If the **Runelord** in the Regiment of Renown is contesting an objective, for the rest of the battle, units in this Regiment of Renown have WARD (5+) while they are contesting that objective."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Wrath and Ruin Declare",
+          "effect": "Roll 6 dice. If the chanting roll was 8+, roll 9 dice instead. For each 5+, inflict 1 mortal damage on the target. If 3 or more damage points are allocated to the target as a result of those dice rolls, ignore positive modifiers to save rolls for the target until the start of your next turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Wrath and Ruin Declare",
+          "effect": "Roll 6 dice. If the chanting roll was 8+, roll 9 dice instead. For each 5+, inflict 1 mortal damage on the target. If 3 or more damage points are allocated to the target as a result of those dice rolls, ignore positive modifiers to save rolls for the target until the start of your next turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/norgrimms-rune-throng.jpg"
+    },
+    {
+      "id": "nurgles-gift",
+      "name": "Nurgle’s Gift",
+      "points": 180,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Incubation Period Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Incubation Period Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Bursting with Life Effect",
+          "effect": "If a friendly non-NURGLE’S GIFT unit would be destroyed, before the last model is removed from play, roll a dice. Add 1 to the roll for each other friendly non-NURGLE’S GIFT unit that has been destroyed this battle. On a 5+, pick a friendly unit that is festering within and set it up wholly within 6\" of that model. It can be set up in combat."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/nurgles-gift.jpg"
+    },
+    {
+      "id": "saviours-of-cinderfall",
+      "name": "Saviours of Cinderfall",
+      "points": 290,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Duty Bound Effect",
+          "effect": "While every model in the same unit in the Regiment of Renown is contesting the same objective, add 1 to save rolls and ward rolls for that unit."
+        },
+        {
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Sigmar’s Justice Declare",
+          "effect": "For the rest of the battle, add 1 to wound rolls for combat attacks made by units in this Regiment of Renown that target a unit that is **marked for justice**."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/saviours-of-cinderfall.webp"
+    },
+    {
+      "id": "stumblefoot-gargant",
+      "name": "Stumblefoot Gargant",
+      "points": 140,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Projectile Vomit Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Projectile Vomit Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Bellowing Mockery Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Bellowing Mockery Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/stumblefoot-gargant.jpg"
+    },
+    {
+      "id": "the-blacktalons",
+      "name": "The Blacktalons",
+      "points": 320,
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Justice Will Be Served Declare",
+          "effect": "The target can use 2 FIGHT abilities this phase. Each time it does so, if it is in combat with an enemy HERO, all of its attacks must target an enemy HERO. In addition, after the first FIGHT ability is used, the target has STRIKE-LAST for the rest of the turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-blacktalons.jpg"
+    }
+  ],
+  "battleTraits": [
+    {
+      "name": "Rune of Fury Effect",
+      "header": "Once Per Battle (Army), Start of Any Turn",
+      "phaseColor": "gray",
+      "effect": "You can only use this ability if you have not used any UR-GOLD RUNE abilities this battle round. For the rest of the battle round, friendly FYRESLAYERS units have STRIKE-FIRST while they are in combat with an enemy unit that charged in the same turn."
+    },
+    {
+      "name": "Rune of Farsight Declare",
+      "header": "Once Per Battle (Army), Your Shooting Phase",
+      "phaseColor": "blue",
+      "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+    },
+    {
+      "name": "Rune of Fiery Determination Effect",
+      "header": "Once Per Battle (Army), Any Hero Phase",
+      "phaseColor": "amber",
+      "effect": "You can only use this ability if you have not used any UR-GOLD RUNE abilities this battle round. Friendly FYRESLAYERS units have WARD (5+) for the rest of the battle round."
+    },
+    {
+      "name": "Rune of Relentless Zeal Effect",
+      "header": "Once Per Battle (Army), Your Movement Phase",
+      "phaseColor": "gray",
+      "effect": "You can only use this ability if you have not used any UR-GOLD RUNE abilities this battle round. For the rest of the battle round, friendly FYRESLAYERS units can use CHARGE abilities even if they used a RUN ability in the same turn."
+    },
+    {
+      "name": "Rune of Searing Heat Effect",
+      "header": "Once Per Battle (Army), Any Combat Phase",
+      "phaseColor": "red",
+      "effect": "You can only use this ability if you have not used any UR-GOLD RUNE abilities this battle round. Melee weapons used by friendly FYRESLAYERS units have Crit (Mortal) for the rest of the battle round."
+    }
+  ],
+  "heroicTraits": [
+    {
+      "name": "Inheritance of Grimnir",
+      "items": [
+        {
+          "name": "Blood of the Berzerker Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Add 1 to charge rolls for friendly FYRESLAYERS units while they are wholly within 12\" of this unit."
+        },
+        {
+          "name": "Ash-Beard Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "If this unit is not a PRIEST, they have PRIEST (1). If this unit was already a PRIEST, add 1 to this unit’s chanting rolls."
+        },
+        {
+          "name": "Fiercely Competitive Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "If this unit is in combat with an enemy unit that has STRIKE-FIRST, this unit has STRIKE-FIRST. If this unit is in combat with an enemy unit that uses the ‘All-out Attack’ command, add 1 to hit rolls for this unit’s attacks for the rest of the turn."
+        }
+      ]
+    }
+  ],
+  "artefactsOfPower": [
+    {
+      "name": "Heirlooms of the Lodge",
+      "items": [
+        {
+          "name": "Ash-Cloud Rune Effect",
+          "header": "Once Per Battle, Enemy Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Until the start of your next turn, friendly INFANTRY units cannot be targeted by shooting attacks while they are wholly within 12\" of this unit."
+        },
+        {
+          "name": "Draught of the Finest Magmalt Effect",
+          "header": "Once Per Battle, Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Add 3 to the Attacks characteristic of this unit’s melee weapons for the rest of the turn."
+        },
+        {
+          "name": "Droth-Helm Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Add 1 to hit rolls for Companion weapons used by friendly FYRESLAYERS units while they are wholly within 12\" of this unit."
+        },
+        {
+          "name": "Incandescent Blaze Effect",
+          "header": "Once Per Battle, Your Shooting Phase",
+          "phaseColor": "blue",
+          "effect": "For the rest of the turn: Double the Attacks characteristic of this unit’s **Roaring Fyrestream**.This unit’s **Roaring Fyrestream** has a Damage characteristic of 3."
+        },
+        {
+          "name": "Thickened Scales Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Subtract 1 from the Rend characteristic of weapons used for attacks that target this unit."
+        },
+        {
+          "name": "Peerless Lineage Effect",
+          "header": "Reaction: You declared a RAMPAGE ability for this unit",
+          "phaseColor": "navy",
+          "effect": "You can pick another eligible unit to be a second target of that RAMPAGE ability. If the ability requires a roll, you must roll for each target."
+        }
+      ]
+    }
+  ],
+  "spellLore": [],
+  "prayerLore": [
+    {
+      "name": "Zharrgrim Blessings",
+      "points": 0,
+      "items": [
+        {
+          "name": "Prayer of Ash Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Subtract 1 from wound rolls for attacks that target that friendly unit until the start of your next turn. If the chanting roll was 8+, also subtract 1 from the Rend characteristic of attacks that target that friendly unit until the start of your next turn."
+        },
+        {
+          "name": "Prayer of Grimnir’s Fury Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "The target can use 2 FIGHT abilities this turn. After the first is used, however, the target has STRIKE-LAST for the rest of the turn. If the chanting roll was 8+, also add 1 to wound rolls for the target’s combat attacks for the rest of the turn."
+        },
+        {
+          "name": "Wrath of Vulcatrix Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "For the rest of the turn, the ‘Battle Damaged’ ability has no effect on the target and add 1 to the Attacks characteristic of the target’s Companion weapons. If the chanting roll was 8+, for the rest of the turn, add 1 to the Attacks characteristic of the target’s Companion weapons for every 4 damage points the target has instead."
+        }
+      ]
+    },
+    {
+      "name": "Vulkyn Gifts",
+      "points": 0,
+      "items": [
+        {
+          "name": "Ichor of the Ur-Salamander Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Until the start of your next turn, if any damage points were inflicted on an enemy unit by the target’s ‘Volcanic Blood’ ability, after the damage sequence has been resolved, inflict 3 mortal damage on that enemy unit. If the chanting roll was 6+, inflict D3+3 mortal damage instead."
+        },
+        {
+          "name": "Fury of Vulcatrix Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Add 1 to hit rolls for the target’s combat attacks, including those made with Companion weapons, until the start of your next turn. In addition, if the chanting roll was 8+, add 2 to the Attacks characteristic of the target’s Companion weapons until the start of your next turn."
+        },
+        {
+          "name": "Blazing Impetus Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "The target can use the ‘Normal Move’ ability as if it were your movement phase. If the chanting roll was 10+, you can pick another eligible unit to be a second target."
+        }
+      ]
+    }
+  ],
+  "manifestationLore": [
+    {
+      "name": "Magmic Invocations",
+      "points": 0,
+      "items": [
+        {
+          "name": "Summon Runic Fyrewall Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Runic Fyrewall** wholly within 12\" of the chanter and visible to them."
+        },
+        {
+          "name": "Summon Zharrgron Flame-Spitter Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Zharrgron Flame-spitter** wholly within 12\" of the chanter and visible to them."
+        },
+        {
+          "name": "Summon Molten Infernoth Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Molten Infernoth** wholly within 12\" of the chanter, visible to them and more than 9\" from all enemy units."
+        }
+      ]
+    }
+  ]
+}

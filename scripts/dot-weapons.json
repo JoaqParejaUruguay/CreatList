@@ -1,0 +1,1077 @@
+{
+  "Gaunt Summoner on Disc of Tzeentch": {
+    "melee": [
+      {
+        "name": "Warptongue Blade",
+        "abilities": [],
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "2"
+      },
+      {
+        "name": "Disc’s Teeth and Horns",
+        "abilities": [
+          "Companion"
+        ],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Changestaff",
+        "abilities": [
+          "Crit",
+          "(Mortal)"
+        ],
+        "rng": "12\"",
+        "atk": "3",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "Magister on Disc of Tzeentch": {
+    "melee": [
+      {
+        "name": "Warpsteel Sword",
+        "abilities": [],
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "2"
+      },
+      {
+        "name": "Disc’s Teeth and Horns",
+        "abilities": [
+          "Companion"
+        ],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Tzeentchian Runestaff",
+        "abilities": [],
+        "rng": "18\"",
+        "atk": "1",
+        "hit": "3+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "Tzaangor Shaman": {
+    "melee": [
+      {
+        "name": "Staff of Change and Ritual Dagger",
+        "abilities": [],
+        "atk": "3",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      },
+      {
+        "name": "Disc’s Teeth and Horns",
+        "abilities": [
+          "Companion"
+        ],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ],
+    "ranged": []
+  },
+  "Fatemaster on Disc of Tzeentch": {
+    "melee": [
+      {
+        "name": "Fireglaive of Tzeentch",
+        "abilities": [],
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      },
+      {
+        "name": "Disc’s Teeth and Horns",
+        "abilities": [
+          "Companion"
+        ],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ],
+    "ranged": []
+  },
+  "Fluxmaster Herald of Tzeentch on Disc": {
+    "melee": [
+      {
+        "name": "Staff of Change and Ritual Dagger",
+        "abilities": [],
+        "atk": "3",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      },
+      {
+        "name": "Disc’s Teeth and Horns",
+        "abilities": [
+          "Companion"
+        ],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Iridescent Flames",
+        "abilities": [],
+        "rng": "12\"",
+        "atk": "3",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "The Blue Scribes": {
+    "melee": [
+      {
+        "name": "Sharpened Quills",
+        "abilities": [],
+        "atk": "2",
+        "hit": "5+",
+        "wnd": "5+",
+        "rnd": "-",
+        "dmg": "1"
+      },
+      {
+        "name": "Disc’s Teeth and Horns",
+        "abilities": [
+          "Companion"
+        ],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ],
+    "ranged": []
+  },
+  "Changecaster Herald of Tzeentch": {
+    "melee": [
+      {
+        "name": "Staff of Change and Ritual Dagger",
+        "abilities": [],
+        "atk": "3",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ],
+    "ranged": []
+  },
+  "Curseling Eye of Tzeentch": {
+    "melee": [
+      {
+        "name": "Staff of Tzeentch and Blazing Sword",
+        "abilities": [],
+        "atk": "5",
+        "hit": "3+",
+        "wnd": "4+",
+        "rnd": "1",
+        "dmg": "2"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Hurled Arcane Energy",
+        "abilities": [],
+        "rng": "18\"",
+        "atk": "D6",
+        "hit": "3+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "1"
+      }
+    ]
+  },
+  "Fatemaster": {
+    "melee": [
+      {
+        "name": "Cursewrought Glaive",
+        "abilities": [],
+        "atk": "4",
+        "hit": "3+",
+        "wnd": "4+",
+        "rnd": "2",
+        "dmg": "2"
+      }
+    ],
+    "ranged": []
+  },
+  "Gaunt Summoner": {
+    "melee": [
+      {
+        "name": "Warptongue Blade",
+        "abilities": [],
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "2"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Changestaff",
+        "abilities": [
+          "Crit",
+          "(Mortal)"
+        ],
+        "rng": "12\"",
+        "atk": "3",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "Magister": {
+    "melee": [
+      {
+        "name": "Warpsteel Sword",
+        "abilities": [],
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "2"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Tzeentchian Runestaff",
+        "abilities": [],
+        "rng": "18\"",
+        "atk": "1",
+        "hit": "3+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "Ogroid Thaumaturge": {
+    "melee": [
+      {
+        "name": "Great Horns and Cloven Hooves",
+        "abilities": [
+          "Charge",
+          "(+1",
+          "Damage)"
+        ],
+        "atk": "6",
+        "hit": "4+",
+        "wnd": "2+",
+        "rnd": "1",
+        "dmg": "2"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Thaumaturge Staff",
+        "abilities": [
+          "Shoot",
+          "in",
+          "Combat"
+        ],
+        "rng": "12\"",
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "The Changeling": {
+    "melee": [
+      {
+        "name": "The Trickster’s Staff",
+        "abilities": [],
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ],
+    "ranged": []
+  },
+  "Pyrofane Fusil-Major on Ogor Warhulk": {
+    "melee": [
+      {
+        "name": "Warhulk's Mace",
+        "abilities": [],
+        "atk": "4",
+        "hit": "4+",
+        "wnd": "2+",
+        "rnd": "2",
+        "dmg": "2"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Long Fusil",
+        "abilities": [
+          "Crit",
+          "(Auto-wound)"
+        ],
+        "rng": "24\"",
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "2"
+      }
+    ]
+  },
+  "Scourge of Ghyran Ogroid Thaumaturge": {
+    "melee": [
+      {
+        "name": "Great Horns and Cloven Hooves",
+        "abilities": [
+          "Charge",
+          "(+1",
+          "Damage)"
+        ],
+        "atk": "6",
+        "hit": "4+",
+        "wnd": "2+",
+        "rnd": "1",
+        "dmg": "2"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Thaumaturge Staff",
+        "abilities": [],
+        "rng": "12\"",
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "Kairos Fateweaver": {
+    "melee": [
+      {
+        "name": "Staff of Tomorrow",
+        "abilities": [],
+        "atk": "4",
+        "hit": "3+",
+        "wnd": "2+",
+        "rnd": "1",
+        "dmg": "D3"
+      },
+      {
+        "name": "Curved Beaks",
+        "abilities": [],
+        "atk": "5",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "2"
+      }
+    ],
+    "ranged": []
+  },
+  "Lord of Change": {
+    "melee": [
+      {
+        "name": "Eldritch Weapons",
+        "abilities": [],
+        "atk": "6",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "3"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Storm of Wyrdfire",
+        "abilities": [
+          "Crit",
+          "(Auto-wound)"
+        ],
+        "rng": "18\"",
+        "atk": "5",
+        "hit": "3+",
+        "wnd": "3+",
+        "rnd": "-",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "Fateskimmer Herald of Tzeentch on Burning Chariot": {
+    "melee": [
+      {
+        "name": "Staff of Change and Ritual Dagger",
+        "abilities": [],
+        "atk": "3",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      },
+      {
+        "name": "Screamers’ Lamprey Bites",
+        "abilities": [
+          "Charge",
+          "(+1",
+          "Damage)",
+          "Companion"
+        ],
+        "atk": "6",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "1",
+        "dmg": "1"
+      }
+    ],
+    "ranged": []
+  },
+  "Chaos Spawn of Tzeentch": {
+    "melee": [
+      {
+        "name": "Freakish Mutations",
+        "abilities": [
+          "Crit",
+          "(2",
+          "Hits)",
+          "Companion"
+        ],
+        "atk": "2D6",
+        "hit": "5+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": []
+  },
+  "Screamers of Tzeentch": {
+    "melee": [
+      {
+        "name": "Lamprey Bite",
+        "abilities": [
+          "Charge",
+          "(+1",
+          "Damage)",
+          "Companion"
+        ],
+        "atk": "3",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "1",
+        "dmg": "1"
+      }
+    ],
+    "ranged": []
+  },
+  "Tzaangor Enlightened": {
+    "melee": [
+      {
+        "name": "Tzeentchian Spear and Vicious Beak",
+        "abilities": [
+          "Charge",
+          "(+1",
+          "Damage)"
+        ],
+        "atk": "3",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "2"
+      },
+      {
+        "name": "Disc’s Teeth and Horns",
+        "abilities": [
+          "Companion"
+        ],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ],
+    "ranged": []
+  },
+  "Tzaangor Skyfires": {
+    "melee": [
+      {
+        "name": "Bow Stave and Vicious Beak",
+        "abilities": [],
+        "atk": "1",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "-",
+        "dmg": "1"
+      },
+      {
+        "name": "Disc’s Teeth and Horns",
+        "abilities": [
+          "Companion"
+        ],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "D3"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Arrow of Fate",
+        "abilities": [],
+        "rng": "18\"",
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "2"
+      }
+    ]
+  },
+  "Blue Horrors and Brimstone Horrors": {
+    "melee": [
+      {
+        "name": "Spiteful Talons",
+        "abilities": [],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Arcane Flames",
+        "abilities": [
+          "Crit",
+          "(Auto-wound)"
+        ],
+        "rng": "12\"",
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ]
+  },
+  "Exalted Flamer of Tzeentch": {
+    "melee": [
+      {
+        "name": "Flaming Maws",
+        "abilities": [],
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Wyrdflame Blast",
+        "abilities": [
+          "Anti-INFANTRY",
+          "(+1",
+          "Rend)",
+          "Shoot",
+          "in",
+          "Combat"
+        ],
+        "rng": "16\"",
+        "atk": "4",
+        "hit": "2+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "Flamers of Tzeentch": {
+    "melee": [
+      {
+        "name": "Flaming Maws",
+        "abilities": [],
+        "atk": "3",
+        "hit": "3+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Warping Flames",
+        "abilities": [
+          "Anti-INFANTRY",
+          "(+1",
+          "Rend)",
+          "Shoot",
+          "in",
+          "Combat"
+        ],
+        "rng": "12\"",
+        "atk": "3",
+        "hit": "2+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "Jade Obelisk": {
+    "melee": [
+      {
+        "name": "Mason’s Tools",
+        "abilities": [
+          "Anti-FACTION",
+          "TERRAIN",
+          "(+1",
+          "Rend)"
+        ],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "1"
+      }
+    ],
+    "ranged": []
+  },
+  "Kairic Acolytes": {
+    "melee": [
+      {
+        "name": "Kairic Blades",
+        "abilities": [],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "1"
+      }
+    ],
+    "ranged": []
+  },
+  "Pink Horrors": {
+    "melee": [
+      {
+        "name": "Taloned Hands",
+        "abilities": [],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Arcane Flames",
+        "abilities": [
+          "Crit",
+          "(Auto-wound)"
+        ],
+        "rng": "12\"",
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ]
+  },
+  "Tzaangor Enlightened on Foot": {
+    "melee": [
+      {
+        "name": "Tzeentchian Spear and Vicious Beak",
+        "abilities": [],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "2"
+      }
+    ],
+    "ranged": []
+  },
+  "Tzaangors": {
+    "melee": [
+      {
+        "name": "Savage Blades and Vicious Beak",
+        "abilities": [
+          "Crit",
+          "(2",
+          "Hits)"
+        ],
+        "atk": "3",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "1"
+      }
+    ],
+    "ranged": []
+  },
+  "Pyrofane Fusiliers": {
+    "melee": [
+      {
+        "name": "Bayonet",
+        "abilities": [],
+        "atk": "1",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Fusil-cannon: Mobile",
+        "abilities": [
+          "Shoot",
+          "in",
+          "Combat"
+        ],
+        "rng": "12\"",
+        "atk": "1",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "1",
+        "dmg": "1"
+      },
+      {
+        "name": "Fusil-cannon: Fortified Position",
+        "abilities": [],
+        "rng": "18\"",
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "1",
+        "dmg": "1"
+      }
+    ]
+  },
+  "Pyrofane Steelhelms": {
+    "melee": [
+      {
+        "name": "Bayonet",
+        "abilities": [],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": []
+  },
+  "Scourge of Ghyran Kairic Acolytes": {
+    "melee": [
+      {
+        "name": "Cursed Blades and Glaives",
+        "abilities": [],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": []
+  },
+  "Ephilim’s Pandaemonium": {
+    "melee": [
+      {
+        "name": "Daemonic Talons",
+        "abilities": [],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "5+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Warping Wyrdfire",
+        "abilities": [
+          "Anti-UNIQUE",
+          "(+1",
+          "Rend)"
+        ],
+        "rng": "12\"",
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ]
+  },
+  "Eyes of the Nine": {
+    "melee": [
+      {
+        "name": "Arcanite Weapons",
+        "abilities": [],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Mighty Sorcerous Bolt",
+        "abilities": [],
+        "rng": "18\"",
+        "atk": "1",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "1"
+      }
+    ]
+  },
+  "Burning Chariot of Tzeentch": {
+    "melee": [
+      {
+        "name": "Flaming Maws and Blue Horrors’ Jabs",
+        "abilities": [],
+        "atk": "6",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "-",
+        "dmg": "1"
+      },
+      {
+        "name": "Screamers’ Lamprey Bites",
+        "abilities": [
+          "Charge",
+          "(+1",
+          "Damage)",
+          "Companion"
+        ],
+        "atk": "6",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "1",
+        "dmg": "1"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Wyrdflame Blast",
+        "abilities": [
+          "Anti-INFANTRY",
+          "(+1",
+          "Rend)",
+          "Shoot",
+          "in",
+          "Combat"
+        ],
+        "rng": "16\"",
+        "atk": "4",
+        "hit": "2+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "D3"
+      }
+    ]
+  },
+  "Pyrofane Great Cannon": {
+    "melee": [
+      {
+        "name": "Crew's Tools and Sidearms",
+        "abilities": [],
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": [
+      {
+        "name": "Great Cannon: Grapeshot",
+        "abilities": [],
+        "rng": "12\"",
+        "atk": "5",
+        "hit": "3+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "2"
+      },
+      {
+        "name": "Great Cannon: Cannonball",
+        "abilities": [],
+        "rng": "24\"",
+        "atk": "2",
+        "hit": "4+",
+        "wnd": "2+",
+        "rnd": "2",
+        "dmg": "D3+2"
+      }
+    ]
+  },
+  "Argent Shard": {
+    "melee": [],
+    "ranged": []
+  },
+  "Burning Sigil of Tzeentch": {
+    "melee": [],
+    "ranged": []
+  },
+  "Daemonic Simulacrum": {
+    "melee": [
+      {
+        "name": "Snapping Jaws",
+        "abilities": [
+          "Anti-WIZARD",
+          "(+1",
+          "Rend)",
+          "Crit",
+          "(Mortal)"
+        ],
+        "atk": "2D6",
+        "hit": "4+",
+        "wnd": "3+",
+        "rnd": "1",
+        "dmg": "1"
+      }
+    ],
+    "ranged": []
+  },
+  "Tome of Eyes": {
+    "melee": [
+      {
+        "name": "Incinerating Gaze",
+        "abilities": [],
+        "atk": "2D6",
+        "hit": "4+",
+        "wnd": "4+",
+        "rnd": "-",
+        "dmg": "1"
+      }
+    ],
+    "ranged": []
+  },
+  "Diseased RevellersBounding along to the joyously discordant tunes of Fetorlux the Bilepiper, these Beasts of Nurgle frolic through the enemy’s lines in unbridled happiness, leaving devastation in their wake. These rampant and rambunctious children of the Plague God are filled with unfettered abandon. Spreading filth and contamination with their antics, they are the Grandfather’s grotesque hunting hounds.•REGIMENT OF RENOWN•Diseased RevellersINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Godmarked AscendantThose rare few that achieve apotheosis stand upon the apex of the Path to Glory as Daemon Princes, each seeking to engrave their names upon the annals of history. Alongside worshippers and daemons of their chosen patron, they will wreak paths of catastrophic violence across the realms to further their legend. Those accompanying these Daemon Princes are branded with a mark of favour from their god.•REGIMENT OF RENOWN•Godmarked AscendantINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Krittok’s ClawpackKrittok Foulblade has achieved what few other Skaven can boast: a warlike reputation even amongst fellow forces of Chaos, who are typically eager to scorn the craven ratmen. Alongside his most vicious, claw-picked warriors and flesh-mangling war engines, he has fought across the realms to cement his legend. Of course, Krittok remains one of the Horned Rat's brood, and his stunning list of successes is in part due to his discerning eye for when a battle is turning against him...•REGIMENT OF RENOWN•Krittok’s ClawpackINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Lord Skaldior’s ChosenLegends hold that Chaos Lord Skaldior rose to serve Archaon centuries ago. His host travels the realms in complete silence, their arrival to battle heralded only by the warping and bending of the lands around them. Lord Skaldior carries out the Everchosen’s bidding wherever he is sent, appearing amongst the Dark Pantheon’s faithful and fighting alongside them to further Archaon’s unknowable designs.•REGIMENT OF RENOWN•Lord Skaldior’s ChosenINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "One-eyed GrunnockIt does not matter to the Warstompers who is fighting or why; all they care about is finding a vicious scrap to lose themselves in. The charge of a Warstomper is akin to being hit by a roaring Chamonic steam-engine, and then the titan begins swinging their huge club, ploughing through enemy ranks with howls of battle‑joy. One-eyed Grunnock is truly infamous. Gargants far and wide tell of how he terrorised Ghurish Necrosia, battling the Ossiarch Bonereapers. To the Warstomper, the undead are perfect enemies that constantly attract new foes. He has violently thwarted the Bonereapers’ negotiations with other races on several occasions, most notably interrupting the signing of a treaty with a duardin fleet. Being pitched off the side of a mountain and forever burdened with a splitting headache was, admittedly, not part of Grunnock’s plan, but the chance to ensure that the fighting between the two forces would never end was worth it. For a time, Grunnock relentlessly hunted Kragnos, fearing that the Drogrukh deity would drive his undead prey from Ghur. Yet now Kragnos rampages in Ghyran, leaving Grunnock free to crush his favoured enemies once more.•REGIMENT OF RENOWN•One-eyed GrunnockINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Phulgoth’s ShudderhoodWhere despair and misery wax strong, there roams the Harbinger Phulgoth and his Shudderhood. Shrouded by droning flies and thick fogs of hopelessness, they spread their cyclical omens of disaster and bring down doom on the Plaguefather’s enemies.•REGIMENT OF RENOWN•Phulgoth’s ShudderhoodINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Seeker of the Dread DirgeNone are more dedicated to recovering Hashut’s relics than Thorzbuul the Seeker. This fanatical priest has travelled far, hunting scraps of a Zharralid dirge said to be able to break the realms in twain. Accompanied by a hulking daemon-engine guardian – a gift from Sharnok of Ur-Zorn, following some mysterious service – Thorzbuul pursues his prize by ripping open ley lines and listening for fractious notes of dissonance in their echo. More than once has his quest seen him fight alongside other marauding hosts of Chaos.•REGIMENT OF RENOWN•Seeker of the Dread DirgeINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "The Curse-Steel BatteryMany Daemonsmiths detest walking the muck of the realms, leaving underlings to handle direct trade. Yet Gurok the Leveller prefers the personal touch, as he believes only his magics can coax out the full devastating potential of his glorious engines. Even the dreaded Korghos Khul once sought the service of Gurok’s artillery, for it can break an enemy army’s spine in moments. Of course, Gurok is no fool. Once his weapons’ power has been aptly demonstrated, negotiations can begin in earnest…•REGIMENT OF RENOWN•The Curse-Steel BatteryINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "The Exiled OneWhere Skarbrand walks, death follows. When a massacre beckons, he arrives bellowing his hatred, crashing into the fray to butcher anything before him. He will do so even when it is the hosts of Khorne's brother-gods who take the field, for his sole purpose is to ensure that the Lord of Battles receives his due.•REGIMENT OF RENOWN•The Exiled OneINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "The PustulesLed by the Spoilpox Scrivener Ortholax Noxiblight, the Pustules are an infamous tallyband of Plaguebearers charged with spreading the most virulent diseases across every land yet to feel the Grandfather’s beneficent touch. Accompanied by a looming Gnarlmaw, they seed the earth with abundant contagion all while cataloguing the many poxes unleashed by their diligent efforts.•REGIMENT OF RENOWN•The PustulesINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "The Red RevelationA lifetime of carnage has left Zarxor Hell-Eye with only one goal: to experience battle in every form and glimpse the true face of the Red God. He is followed by those who share his apocalyptic desires, mortal devotees thrown into fits of heedless battle-madness by the force of the preacher's oratory and drive.•REGIMENT OF RENOWN•The Red RevelationINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Volt-Klaw’s EnginecovenNot all Warlocks stay with their clan. Some chafe under authority; others flee after some contraption goes awry. It is not clear which category Grisk Volt-Klaw falls under, but the Galvaneer avoids wider Skavendom, hiring out his arsenal in exchange for exorbitant warpstone tithes - in part because of greed and in part because he has modified his creations to such extremes that they consume arcane fuel at an astonishing rate. With warpstone deposits forming across the realms in the Hour of Ruin, business is booming.•REGIMENT OF RENOWN•Volt-Klaw’s EnginecovenINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Brand’s OathboundGunnar Brand is a legend amongst the Darkoath tribes of the Great Parch in Aqshy. He is a champion of the gods, however unwillingly, and though often found leading his tribe to war, there are times when he must roam far from his homeland. With him come his keen-eyed daughter Singri, the muscular huscarl Dendrel, the twisted shaman Nadja, and Tanari of the Takblood, both a rival and a staunch ally.•REGIMENT OF RENOWN•Brand’s OathboundINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Hargax’s Pit-BeastsHargax once ruled the gladiatorial Pit of Shattered Spines with a fist of iron. Eventually overthrown by a younger rival, the ogroid was not slain. Determined to reclaim his position, Hargax roams the lands searching for fearsome monsters to break into submission and add to his growing war menagerie.•REGIMENT OF RENOWN•Hargax’s Pit-BeastsINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Snerk’s Trogg-Fer-HireHaving learned the Great Secret of mercenary work from a local Mega-Gargant, Snerk Mooneata decided to give it a go. Finding little success, the bossgrot took the next best option: periodically waking a surly troggoth and acting as the go-between for the beast. Snerk, of course, holds onto the troggoth’s half of the pay. For safekeeping.•REGIMENT OF RENOWN•Snerk’s Trogg-Fer-HireINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Squires of the EverchosenUtgar Harrowhand was once a Varanguard, one of the Everchosen’s executioners, until he had a run-in with a nest of Flesh-eaters. Though he has since transformed into a monstrous Varghulf, flashes of loyalty to his old master occasionally surface – so potent that they also seize the ghoulish ‘knights’ who still serve him.•REGIMENT OF RENOWN•Squires of the EverchosenINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  },
+  "Stumblefoot GargantThe rise of the Mega-Gargants has focused many of their smaller mates, but there are always some who loot great kegs of ale and get a bit carried away. Staggering across the land in a drunken stupor, these gargants just turn up on one side of the battlefield and canny commanders simply move their troops out of the way…•REGIMENT OF RENOWN•Stumblefoot GargantINCLUSION This Regiment of Renown can be included in armies from the following factions:": {
+    "melee": [],
+    "ranged": []
+  }
+}

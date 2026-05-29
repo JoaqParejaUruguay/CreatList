@@ -1,0 +1,4122 @@
+{
+  "id": "gg",
+  "name": "Gloomspite Gitz",
+  "armiesOfRenown": [
+    {
+      "name": "Da King’s Gitz",
+      "battleTraits": [
+        {
+          "name": "The Moon and the Loon Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "While a friendly unit is wholly within 9\" of a friendly **Skragrott**, a friendly **Malevolent Moon** or a friendly **Bad Moon Loonshrine**: Add 5 to the control scores of friendly non-SQUIG MOONCLAN units.Instead of rolling the dice to determine the Move characteristic of a friendly SQUIG unit, you can use a value of 4."
+        },
+        {
+          "name": "Da King’s Guards Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "While a friendly TROGGOTH unit is within the combat range of a friendly HERO: That HERO has WARD (4+).Each time you make a successful ward roll for that HERO, allocate 1 damage point to a friendly TROGGOTH unit within that HERO’s combat range after the damage sequence for that HERO has been resolved (ward rolls cannot be made for those damage points)."
+        },
+        {
+          "name": "Da Loonking’s Court Declare",
+          "header": "Once Per Battle, Deployment Phase",
+          "phaseColor": "green",
+          "effect": "Give each HERO 1 enhancement from the ‘Da King’s Gitz’ Army of Renown rules. **Designer’s Note:** These enhancements are given to the HEROES during the deployment phase, not during army composition."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Da King’s Adjutant Declare",
+              "header": "Once Per Battle (Army), End of Your Turn",
+              "phaseColor": "purple",
+              "effect": "Set up a replacement unit wholly within 12\" of a friendly **Bad Moon Loonshrine** and more than 3\" from all enemy units."
+            },
+            {
+              "name": "Glarejester Declare",
+              "header": "Your Movement Phase",
+              "phaseColor": "gray",
+              "effect": "Roll a D3. Add the roll to the distance the target can move when using MOVE abilities this phase. If the target ends a move in this phase within 3\" of this HERO, inflict an amount of mortal damage on this HERO equal to the roll."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Moonhoned Shiv Effect",
+              "header": "Deployment Phase",
+              "phaseColor": "green",
+              "effect": "Pick 1 of this unit’s non-**Companion** melee weapons. Add 1 to the Attacks characteristic of that weapon for the rest of the battle. In addition, each time this unit uses a RETREAT ability, add 1 to the Attacks characteristic of that weapon for the rest of the battle. This unit can be affected by this ability multiple times and the effects are cumulative."
+            },
+            {
+              "name": "Loonstone Medallion Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "This unit has WARD (6+). While this unit is contesting an objective that is not being contested by any other friendly units, it has WARD (5+)."
+            },
+            {
+              "name": "Wotnot of Prestige Declare",
+              "header": "End of Any Turn",
+              "phaseColor": "purple",
+              "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+            }
+          ]
+        }
+      ],
+      "spellLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Da Loonking’s Command Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Until the start of your next turn: Add 1 to the Attacks characteristic of melee weapons used by champions in the target unit.If the target uses the ‘Rally’ command, you can make 1 additional rally roll of D6.Add 1 to the target’s control score.",
+              "spellPoints": 5
+            },
+            {
+              "name": "Right Gitz in Da Right Place Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "The target’s weapons have **Anti-HERO**** (+1 Rend)** until the start of your next turn.",
+              "spellPoints": 5
+            }
+          ]
+        }
+      ],
+      "prayerLore": [],
+      "manifestationLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Summon Malevolent Moon Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Set up a **Malevolent Moon** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+              "spellPoints": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Droggz’s Gitmob",
+      "battleTraits": [
+        {
+          "name": "Get Around ’em Declare",
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "effect": "Set up that unit in reserve **outflanking the enemy**. It has now been deployed."
+        },
+        {
+          "name": "Glowering Light Declare",
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Roll a dice. On a 3+, for the rest of the turn, the target cannot make a pile-in move when it is picked to use a FIGHT ability."
+        },
+        {
+          "name": "**surprise, Ya Gitz!** Declare",
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Set up that unit on the battlefield wholly within 6\" of a battlefield edge and more than 9\" from all enemy units."
+        },
+        {
+          "name": "Dis Fight’s Not Fer Me Declare",
+          "header": "Once Per Turn (Army), Enemy Combat Phase",
+          "phaseColor": "red",
+          "effect": "Roll a dice. On a 4+, the target can immediately use the ‘Retreat’ ability as if it were your movement phase."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Stick ’em and Run Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Each time this unit uses a RETREAT ability or the ‘Frazzlegit’s Flame Stream’ ability, before moving this unit, pick an enemy unit in combat with it and roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+            },
+            {
+              "name": "Plucky Git Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "While this unit has no damage points, friendly DROGGZ’S GITMOB units have WARD (6+) while they are wholly within 9\" of this unit."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Glareface’s Grin Declare",
+              "header": "Once Per Battle (Army), Your Shooting Phase",
+              "phaseColor": "blue",
+              "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+            }
+          ]
+        }
+      ],
+      "spellLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Frazzleblast Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Until the start of your next turn, the target’s melee weapons have **Crit**** (2 Hits)**.",
+              "spellPoints": 5
+            }
+          ]
+        }
+      ],
+      "prayerLore": [],
+      "manifestationLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Summon Mork’s Mighty Mushroom Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Set up a **Mork’s Mighty Mushroom** wholly within 12\" of the caster and visible to them.",
+              "spellPoints": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trugg’s Troggherd",
+      "battleTraits": [
+        {
+          "name": "Squigalanche Effect",
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Set up this unit wholly within your territory, wholly within 3\" of a battlefield edge and more than 6\" from all enemy units."
+        },
+        {
+          "name": "Under the Light of the Bad Moon Declare",
+          "header": "Once Per Battle, Start of the First Battle Round",
+          "phaseColor": "navy",
+          "effect": "While a friendly unit is wholly within the territory that is under the Light of the Bad Moon, the appropriate effect below applies to it: **Frothing Zealots:** If the unit is a **Moonclan Stabbas** unit, add 3 to its control score. **Lunar Squigs:** If the unit is a **Squig Hoppers** unit, no mortal damage is inflicted on it when it uses Retreat abilities. **Moonlit Hide:** If the unit is a **Rockgut Troggoths** unit, add 1 to save rolls for it."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Loonstone Teef Effect",
+              "header": "Once Per Battle, Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "This unit can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "The Anvil of Apotheosis",
+          "items": []
+        },
+        {
+          "name": "Step 1 - Grot or Trogg?",
+          "items": []
+        },
+        {
+          "name": "Grot",
+          "items": []
+        },
+        {
+          "name": "Troggoth",
+          "items": []
+        },
+        {
+          "name": "Step 2 - Set a Destiny Point Limit",
+          "items": []
+        },
+        {
+          "name": "Step 3 - Fill Out The Starting Warscroll",
+          "items": [
+            {
+              "name": "Greater Regeneration Effect",
+              "header": "Start of Any Turn",
+              "phaseColor": "gray",
+              "effect": "**Heal (D6)** this unit."
+            }
+          ]
+        },
+        {
+          "name": "Step 4 - Pick Your Hero's Origin And/Or Flaw",
+          "items": []
+        },
+        {
+          "name": "Origins",
+          "items": [
+            {
+              "name": "Sneaky Git Effect",
+              "header": "Passive -4DP",
+              "phaseColor": "navy",
+              "effect": "If this unit is not a MONSTER, while it is wholly on a terrain feature, it is not visible to enemy units that are not in combat with it. lf this unit is a MONSTER, subtract 1 from hit rolls for attacks that target this unit while it is wholly on a terrain feature."
+            },
+            {
+              "name": "**seen That Before!** Effect",
+              "header": "Passive -2DP",
+              "phaseColor": "navy",
+              "effect": "Other than the Companion weapon ability, weapon abilities for attacks that target this unit have no effect."
+            },
+            {
+              "name": "The Bad Moonbeam Effect",
+              "header": "Once Per Battle, Your Hero Phase -2DP",
+              "phaseColor": "amber",
+              "effect": "For the rest of the battle round, this unit is affected by all of the faces of the Bad Moon."
+            }
+          ]
+        },
+        {
+          "name": "Flaws",
+          "items": [
+            {
+              "name": "Last to the Fight Effect",
+              "header": "Passive +2DP",
+              "phaseColor": "navy",
+              "effect": "This unit has STRIKE-LAST."
+            },
+            {
+              "name": "Shroomist Effect",
+              "header": "Reaction: This unit must use this ability if you declared a MOVE ability for it +4DP",
+              "phaseColor": "navy",
+              "effect": "Roll 2D6. If the total is equal to or lower than this unit’s Control characteristic, it cannot use MOVE abilities this phase."
+            },
+            {
+              "name": "Gittishly Overconfident Effect",
+              "header": "Passive +2DP",
+              "phaseColor": "navy",
+              "effect": "In your charge phase, if this unit is not in combat and there is an enemy HERO within 12\" of this unit, this unit must use the 'Charge' ability, and if the charge roll would allow it to finish within ½\" of that enemy HERO, it must do so."
+            }
+          ]
+        },
+        {
+          "name": "Step 5 - Choose a Battle Mount",
+          "items": []
+        },
+        {
+          "name": "Step 6 - Pick Any Battle Mount Upgrades",
+          "items": [
+            {
+              "name": "Vicious Until the End Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "If this unit is destroyed, before removing it from play, pick an enemy unit in combat with it and roll a number of dice equal to this unit’s Health characteristic. For each 5+, inflict 1 mortal damage on that enemy unit."
+            },
+            {
+              "name": "**boinging Ker-Splat!** Declare",
+              "header": "Once Per Turn (Army), Any Charge Phase",
+              "phaseColor": "orange",
+              "effect": "Roll a dice and add the number of targets to the roll. If the result is less than 6, inflict 1 mortal damage on each target and repeat the sequence, but add another dice to the roll each time you do so."
+            },
+            {
+              "name": "**webbed!** Declare",
+              "header": "Once Per Turn (Army), Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "Roll 2D6. If the roll exceeds the target’s Move characteristic, until the start of your next turn, the target cannot pile in and cannot use RETREAT abilities."
+            }
+          ]
+        },
+        {
+          "name": "Step 7 - Pick Any Other Upgrades",
+          "items": [
+            {
+              "name": "Incredibly Annoying Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "While your hero is contesting an objective, subtract 1 from the control scores of enemy units while they are in combat with your hero."
+            },
+            {
+              "name": "Slippery Git Effect",
+              "header": "Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "If this unit is in combat, roll a dice. On a 4+, this unit can immediately use the ’Retreat’ ability as if it were your movement phase without any mortal damage being inflicted on it."
+            },
+            {
+              "name": "Squig-Fang Stikka Declare",
+              "header": "Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "Roll a dice for each target. On a 4+, inflict D3 mortal damage on that target"
+            },
+            {
+              "name": "Cunning Git Declare",
+              "header": "Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "Roll a dice. On a 3+, ward rolls cannot be made for damage points inflicted on the target by this unit’s attacks this phase."
+            }
+          ]
+        }
+      ],
+      "spellLore": [],
+      "prayerLore": [],
+      "manifestationLore": []
+    }
+  ],
+  "heroes": [
+    {
+      "id": "droggz-da-sunchompa",
+      "name": "Droggz Da Sunchompa",
+      "points": 150,
+      "move": "12\"",
+      "health": 7,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "60mm",
+      "meleeWeapons": [
+        {
+          "name": "Da Metal Toof",
+          "atk": "3+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        },
+        {
+          "name": "Jaggedsnarl’s Jaws",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Da Frazzlefangz Effect",
+          "effect": "While an enemy unit is within 6\" of this unit: Subtract 1 from hit rolls for that enemy unit’s attacks.That enemy unit cannot use the ‘All-out Attack’ command."
+        },
+        {
+          "header": "Once Per Turn (Army), Reaction: You declared a FIGHT ability for a unit wholly within 9\" of this unit",
+          "phaseColor": "navy",
+          "abilityName": "Time Ta Scarper Effect",
+          "effect": "Roll a dice. On a 4+, the unit using that FIGHT ability can move 2D6\" after that FIGHT ability has been resolved. It can move through the combat ranges of any enemy units but cannot end that move in combat."
+        },
+        {
+          "header": "Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Rip ’em Ta Bits Effect",
+          "effect": "Pick a friendly GITMOB unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Top Dog",
+        "0-1 MOONCLAN",
+        "0-1 TROGGOTH",
+        "Any GITMOB"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Cavalry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Gitmob"
+      ],
+      "art": "/heroes/droggz-da-sunchompa.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "loonboss-on-giant-cave-squig",
+      "name": "Loonboss on Giant Cave Squig",
+      "points": 80,
+      "move": "D6+6\"",
+      "health": 6,
+      "save": "5+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "meleeWeapons": [
+        {
+          "name": "Moon-cutta or Loonboss Stabba",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Massive Fang-filled Gob",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": "D3",
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "**let’s Get Bouncin’!** Effect",
+          "effect": "Pick a friendly non-HERO MOONCLAN CAVALRY unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Moonclan Agitator",
+        "Any MOONCLAN"
+      ],
+      "keywords": [
+        "Hero",
+        "Cavalry",
+        "Fly",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Squig",
+        "Moonclan"
+      ],
+      "art": "/heroes/loonboss-on-giant-cave-squig.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "snarlboss",
+      "name": "Snarlboss",
+      "points": 100,
+      "move": "12\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "meleeWeapons": [
+        {
+          "name": "Boss Loppa",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        },
+        {
+          "name": "Snarlfang’s Slavering Jaws",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "-",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Boss Snarlfang Effect",
+          "effect": "Add 2 to charge rolls for friendly GITMOB CAVALRY units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Vicious Snarls and Great Howls Declare",
+          "effect": "For the rest of the turn, add 1 to the Attacks characteristic of the targets’ Companion melee weapons."
+        }
+      ],
+      "regimentOptions": [
+        "Any GITMOB"
+      ],
+      "keywords": [
+        "Hero",
+        "Cavalry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Gitmob"
+      ],
+      "art": "/heroes/snarlboss.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "scuttleboss-on-gigantic-spider",
+      "name": "Scuttleboss on Gigantic Spider",
+      "points": 160,
+      "move": "10\"",
+      "health": 7,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "60mm",
+      "meleeWeapons": [
+        {
+          "name": "Envenomed Spear",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        },
+        {
+          "name": "Gigantic Fangs",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Crit (Mortal)",
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "**scuttle Away!** Declare",
+          "effect": "The targets can immediately use the ‘Retreat’ ability as if it were your movement phase without any mortal damage being inflicted on them."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Wall Crawler Effect",
+          "effect": "This unit can pass across terrain features as if it had FLY."
+        }
+      ],
+      "regimentOptions": [
+        "Any SPIDERFANG"
+      ],
+      "keywords": [
+        "Hero",
+        "Cavalry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Spiderfang"
+      ],
+      "legends": true,
+      "art": "/heroes/scuttleboss-on-gigantic-spider.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "fungoid-cave-shaman",
+      "name": "Fungoid Cave-Shaman",
+      "points": 100,
+      "move": "5\"",
+      "health": 5,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Moon-sickle",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        },
+        {
+          "name": "Spore Squig’s Vicious Teeth",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle, Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Deffcap Mushroom Effect",
+          "effect": "Add 1 to this unit’s power level for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Moonclan Agitator",
+        "Any MOONCLAN"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/fungoid-cave-shaman.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "loonboss",
+      "name": "Loonboss",
+      "points": 80,
+      "move": "5\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Moon-slicer",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "**let’s Get Stabbin’!** Effect",
+          "effect": "Pick a friendly non-HERO MOONCLAN INFANTRY unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "I’m Da Boss Declare",
+          "effect": "Roll a dice. On a 2+, pick 1 of the following effects: **Get Back ’Ere!:** If the target is not in combat, you can return D6 slain models to it. **Stab ’Em Good!:** Add 1 to wound rolls for the target’s attacks until the start of your next turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any MOONCLAN",
+        "0-1 Doom Diver Catapult"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/loonboss.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "rabble-rowza",
+      "name": "Rabble-Rowza",
+      "points": 100,
+      "move": "5\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "rangeWeapons": [
+        {
+          "name": "Bat Squigs",
+          "rng": "12\"",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": "D3",
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Moon-sickle and Basha",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Secret Tunnels Declare",
+          "effect": "Set up this unit in reserve **in a secret tunnel**. It has now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Secret Tunnels Declare",
+          "effect": "Set up this unit in reserve **in a secret tunnel**. It has now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Emerge from the Depths Declare",
+          "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "**’neh Neh Na-Neh Neh! Can’t Catch Me!’** Declare",
+          "effect": "For the rest of the turn, the target can use CHARGE abilities even if it used a RUN ability in the same turn, but each time it uses a MOVE ability, it must end the move closer to this unit. In addition, for the rest of the turn, the first time the target ends a move within this unit’s combat range, inflict D6 mortal damage on this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 MONSTER",
+        "Any MOONCLAN INFANTRY"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/rabble-rowza.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "skragrott-the-loonking",
+      "name": "Skragrott the Loonking",
+      "points": 200,
+      "move": "5\"",
+      "health": 6,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "60 × 35mm",
+      "meleeWeapons": [
+        {
+          "name": "Da Moon Onna Stikk",
+          "atk": "3+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Reaction: You declared the ‘The Faces of the Bad Moon’ ability",
+          "phaseColor": "navy",
+          "abilityName": "The Loonking’s Entreaty Effect",
+          "effect": "The face of the Bad Moon stays in its current position this battle round instead of moving to the next face in the sequence."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Fangz of Da Bad Moon Declare",
+          "effect": "Roll a number of dice equal to the unmodified casting roll. For each 3+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Fangz of Da Bad Moon Declare",
+          "effect": "Roll a number of dice equal to the unmodified casting roll. For each 3+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Reaction: You declared the ‘Redeploy’ command for a friendly MOONCLAN unit wholly within 12\" of this unit",
+          "phaseColor": "navy",
+          "abilityName": "Babbling Wand Effect",
+          "effect": "Each time a friendly MOONCLAN unit wholly within 12\" of this unit uses the ‘Redeploy’ command, no command points are spent."
+        }
+      ],
+      "regimentOptions": [
+        "Any GLOOMSPITE GITZ",
+        "0-1 Moonclan Agitator",
+        "0-1 Top Dog"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (4+)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/skragrott-the-loonking.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "squigboss-with-gnasha-squig",
+      "name": "Squigboss with Gnasha-Squig",
+      "points": 120,
+      "move": "5\"",
+      "health": 4,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Squig-krook",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": 2,
+          "dmg": ""
+        },
+        {
+          "name": "Fang-filled Gob",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Feedin’ Time Declare",
+          "effect": "Roll a dice. On a 2+, pick 1 of the following effects to apply for the rest of the turn: **Crimson Deffcap:** Add 3\" to the target’s Move characteristic. **Yellow Lurka:** The target’s **Fang-filled Gobs**, **Huge Fang-filled Gobs** or **Massive Fang-filled Gobs** have Crit (Mortal)."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Moonclan Agitator",
+        "Any MOONCLAN"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Squig",
+        "Moonclan"
+      ],
+      "art": "/heroes/squigboss-with-gnasha-squig.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "webspinner-shaman",
+      "name": "Webspinner Shaman",
+      "points": 100,
+      "move": "6\"",
+      "health": 4,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Spider God Staff",
+          "atk": "4+",
+          "hit": "5+",
+          "wnd": "-",
+          "rnd": "D3",
+          "dmg": "",
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Speed of the Spider God Declare",
+          "effect": "The target can use a RUN ability this turn and still use SHOOT and/or CHARGE abilities later in the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Speed of the Spider God Declare",
+          "effect": "The target can use a RUN ability this turn and still use SHOOT and/or CHARGE abilities later in the turn."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Web Slingshot Declare",
+          "effect": "Roll a dice. On a 2+, remove this unit from the battlefield and set it up again wholly within 3\" of the target and more than 9\" from all enemy units."
+        }
+      ],
+      "regimentOptions": [
+        "Any SPIDERFANG"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Spiderfang"
+      ],
+      "art": "/heroes/webspinner-shaman.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "loonboss-with-giant-cave-squig",
+      "name": "Loonboss with Giant Cave Squig",
+      "points": 120,
+      "move": "5\"",
+      "health": 6,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "75 × 42mm",
+      "meleeWeapons": [
+        {
+          "name": "Massive Fang-filled Gob",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": "D3",
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Moon-prodder",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Gobbled Up Declare",
+          "effect": "Roll a dice. If the roll equals or exceeds the target’s Health characteristic, 1 model in the target unit is slain."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**goin’ Somewhere?** Effect",
+          "effect": "If a friendly MOONCLAN INFANTRY unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6. However, friendly MOONCLAN INFANTRY units cannot use RETREAT abilities while they are within 12\" of this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Moonclan Agitator",
+        "Any MOONCLAN"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Squig",
+        "Moonclan"
+      ],
+      "legends": true,
+      "art": "/heroes/loonboss-with-giant-cave-squig.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "madcap-shaman",
+      "name": "Madcap Shaman",
+      "points": 80,
+      "move": "5\"",
+      "health": 4,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Moon Staff",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle, Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Madcap Mushroom Effect",
+          "effect": "For the rest of the turn: Add 1 to this unit’s power level.If 2 or more dice in a casting roll for this unit have the same value, inflict D3 mortal damage on this unit after the SPELL ability has been resolved."
+        }
+      ],
+      "regimentOptions": [
+        "Any MOONCLAN"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "legends": true,
+      "art": "/heroes/madcap-shaman.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "mollog",
+      "name": "Mollog",
+      "points": 210,
+      "move": "6\"",
+      "health": 8,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "rangeWeapons": [
+        {
+          "name": "Jabbertoad",
+          "rng": "8\"",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": "D3",
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Puff-fungus Club",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Start of Any Turn",
+          "phaseColor": "gray",
+          "abilityName": "Regeneration Effect",
+          "effect": "**Heal (D3)** this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Mollog’s Mob Effect",
+          "effect": "This unit’s **Bat Squig**, **Spiteshroom** and **Stalagsquig** are tokens. After setting up this unit on the battlefield for the first time, place its tokens next to it."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Bitey Distractions Effect",
+          "effect": "This unit has WARD (5+) while any of its tokens are on the battlefield."
+        },
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "**unleash the Critters!** Effect",
+          "effect": "Pick 1 of the following effects: **Spore Cloud:** Remove this unit’s **Spiteshroom**. For the rest of the turn, subtract 1 from hit rolls for attacks made by enemy units while they are in combat with this unit. **Bat Squig Attack!:** Remove this unit’s **Bat Squig**. Pick an enemy unit in combat with this unit to be the target and roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. **Rock-hard Skin:** Remove this unit’s **Stalagsquig**. Ignore all modifiers to save rolls for this unit (positive and negative) for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any TROGGOTH"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Troggoth"
+      ],
+      "legends": true,
+      "art": "/heroes/mollog.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "dankhold-troggboss",
+      "name": "Dankhold Troggboss",
+      "points": 220,
+      "move": "6\"",
+      "health": 12,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "60mm",
+      "meleeWeapons": [
+        {
+          "name": "Boulder Club",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "2",
+          "rnd": "D6",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Start of Any Turn",
+          "phaseColor": "gray",
+          "abilityName": "Greater Regeneration Effect",
+          "effect": "**Heal (D6)** this unit."
+        },
+        {
+          "header": "Reaction: Opponent declared a SPELL ability",
+          "phaseColor": "navy",
+          "abilityName": "Magical Resistance Effect",
+          "effect": "If this unit was picked to be the target of that spell, roll a dice. On a 4+, ignore the effect of that spell on this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Shepherd of Destruction Effect",
+          "effect": "Roll a dice. On a 4+, for the rest of the turn, add 1 to the Attacks characteristic of melee weapons used by friendly TROGGOTH units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Shepherd of Destruction Effect",
+          "effect": "Roll a dice. On a 4+, for the rest of the turn, add 1 to the Attacks characteristic of melee weapons used by friendly TROGGOTH units while they are wholly within 12\" of this unit."
+        }
+      ],
+      "regimentOptions": [
+        "Any TROGGOTH"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Troggoth"
+      ],
+      "art": "/heroes/dankhold-troggboss.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "loonboss-on-mangler-squigs",
+      "name": "Loonboss on Mangler Squigs",
+      "points": 150,
+      "move": "D6+8\"",
+      "health": 14,
+      "save": "5+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "meleeWeapons": [
+        {
+          "name": "Moon-cutta",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": ""
+        },
+        {
+          "name": "Huge Fang-filled Gobs",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "1",
+          "rnd": "D6",
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Balls and Chains",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": "D3",
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Squig Rage Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Huge Fang-filled Gobs** is 6."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "**ker-Splat!** Declare",
+          "effect": "Roll a dice for each model in the target unit, to a maximum of 10. For each 4+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "**ker-Splat!** Declare",
+          "effect": "Roll a dice for each model in the target unit, to a maximum of 10. For each 4+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**watch Out!** Effect",
+          "effect": "If this unit is destroyed, before removing it from play, roll a dice for each enemy unit within this unit’s combat range. On a 4+, inflict D3 mortal damage on that unit."
+        },
+        {
+          "header": "Once Per Battle (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "**bite Da Moon!** Declare",
+          "effect": "Add 1 to hit rolls for attacks made with the targets’ **Fang-filled Gobs**, **Massive Fang-filled Gobs** and **Huge Fang-filled Gobs** for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Moonclan Agitator",
+        "Any MOONCLAN"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Fly",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Squig",
+        "Moonclan"
+      ],
+      "art": "/heroes/loonboss-on-mangler-squigs.avif",
+      "canBeReinforced": false
+    },
+    {
+      "id": "trugg-the-troggoth-king",
+      "name": "Trugg the Troggoth King",
+      "points": 360,
+      "move": "6\"",
+      "health": 16,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "100mm",
+      "meleeWeapons": [
+        {
+          "name": "Ironshell Club",
+          "atk": "3+",
+          "hit": "2+",
+          "wnd": "3",
+          "rnd": 4,
+          "dmg": ""
+        },
+        {
+          "name": "Mighty Antlers",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "2",
+          "rnd": "D3+3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, when it uses the ‘Malfunctioning Leystone’ ability, roll 1 dice instead of 3."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Malfunctioning Leystone Effect",
+          "effect": "Roll 3 dice. You must pick 1 of those dice and apply the effect that corresponds to its value. Effects 2-6 persist until the start of your next turn. **1 - Glyph of Shyish:** Inflict D3 mortal damage on this unit. **2 - Glyph of Ghur:** Add 1 to the Attacks characteristic of melee weapons used by friendly TROGGOTH units while they are wholly within 12\" of this unit. **3 - Glyph of Aqshy:** Add 1 to the Rend characteristic of melee weapons used by friendly TROGGOTH units while they are wholly within 12\" of this unit. **4 - Glyph of Hysh:** This unit can use UNBIND abilities as if it had WIZARD (1). **5 - Glyph of Ulgu:** Subtract 1 from hit rolls for shooting attacks that target friendly TROGGOTH units while they are wholly within 12\" of this unit. **6 - Glyph of Chamon:** This unit has WARD (5+)."
+        },
+        {
+          "header": "Start of Any Turn",
+          "phaseColor": "gray",
+          "abilityName": "Greater Regeneration Effect",
+          "effect": "**Heal (D6)** this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Crushing Grip Declare",
+          "effect": "Roll a dice. If the roll equals or exceeds the target’s Health characteristic, 1 model in the target unit is slain."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Crushing Grip Declare",
+          "effect": "Roll a dice. If the roll equals or exceeds the target’s Health characteristic, 1 model in the target unit is slain."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Dankhold Troggboss",
+        "Any GLOOMSPITE GITZ"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Monster",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Troggoth"
+      ],
+      "art": "/heroes/trugg-the-troggoth-king.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "webspinner-shaman-on-arachnarok-spider",
+      "name": "Webspinner Shaman on Arachnarok Spider",
+      "points": 250,
+      "move": "10\"",
+      "health": 16,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "160mm",
+      "rangeWeapons": [
+        {
+          "name": "Spider-bows",
+          "rng": "18\"",
+          "atk": 10,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Spider God Staff",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": "D3",
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        },
+        {
+          "name": "Crooked Spears",
+          "atk": 8,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        },
+        {
+          "name": "Monstrous Spider Fangs",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
+          "abilities": [
+            "Crit (Mortal)",
+            "Companion"
+          ]
+        },
+        {
+          "name": "Chitinous Legs",
+          "atk": 8,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Chitinous Legs** is 6."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Wall Crawler Effect",
+          "effect": "This unit can pass across terrain features as if it had FLY."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Catchweb Spidershrine Effect",
+          "effect": "Add 1 to casting rolls for friendly SPIDERFANG WIZARDS while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Ensnaring Webbing Declare",
+          "effect": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Ensnaring Webbing Declare",
+          "effect": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any SPIDERFANG"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Wizard (1)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Arachnarok",
+        "Spiderfang"
+      ],
+      "art": "/heroes/webspinner-shaman-on-arachnarok-spider.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "frazzlegit-shaman-on-war-wheela",
+      "name": "Frazzlegit Shaman on War-Wheela",
+      "points": 140,
+      "move": "12\"",
+      "health": 9,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Wheela Slicers",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": ""
+        },
+        {
+          "name": "Snarlfang’s Frothing Jaws",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "-",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Gimme All Da Light Effect",
+          "effect": "Friendly GITMOB units that are not **Frazzlegit Shamans on War-Wheelas** cannot be targeted by shooting attacks while they are wholly within 6\" of this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Frazzlemist Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "regimentOptions": [
+        "Any GITMOB"
+      ],
+      "keywords": [
+        "Hero",
+        "War Machine",
+        "Wizard (1)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Gitmob"
+      ],
+      "art": "/heroes/frazzlegit-shaman-on-war-wheela.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "snarlboss-on-war-wheela",
+      "name": "Snarlboss on War-Wheela",
+      "points": 140,
+      "move": "12\"",
+      "health": 9,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Chain Basha",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        },
+        {
+          "name": "Wheela Slicers",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": ""
+        },
+        {
+          "name": "Snarlfangs’ Frothing Jaws",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "-",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Keepin’ Up Wiv Da Boss Effect",
+          "effect": "Pick a friendly **Sunsteala Wheelas** unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
+        },
+        {
+          "header": "Once Per Battle (Army), Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Da Glare of Frazzlegit Effect",
+          "effect": "For the rest of the turn: Subtract 1 from hit rolls for attacks made by enemy units while they are in combat with any friendly **Sunsteala Wheelas**.Add 6\" to the Move characteristic of this unit and friendly **Sunsteala Wheelas**."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Frazzlegit’s Flame Stream Effect",
+          "effect": "This unit can move a distance up to its Move characteristic. It can pass through other models and the combat ranges of enemy units, but it cannot end that move in combat. Then, pick up to 1 enemy INFANTRY unit that this unit passed across during that move to be the target. Inflict D6 mortal damage on the target. **Designer’s Note:** This unit can use this ability even if it is in combat."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Frazzlegit’s Flame Stream Effect",
+          "effect": "This unit can move a distance up to its Move characteristic. It can pass through other models and the combat ranges of enemy units, but it cannot end that move in combat. Then, pick up to 1 enemy INFANTRY unit that this unit passed across during that move to be the target. Inflict D6 mortal damage on the target. **Designer’s Note:** This unit can use this ability even if it is in combat."
+        }
+      ],
+      "regimentOptions": [
+        "Any GITMOB"
+      ],
+      "keywords": [
+        "Hero",
+        "War Machine",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Gitmob"
+      ],
+      "art": "/heroes/snarlboss-on-war-wheela.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "squig-herd",
+      "name": "Squig Herd",
+      "points": 100,
+      "move": "D6+3\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 12,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Fang-filled Gob",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Squig Prodder",
+          "atk": "5+",
+          "hit": "5+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Herding Squigs Effect",
+          "effect": "Roll a dice for each **Squig Herder** in this unit. For each 2+, you can return D3 slain **Cave Squigs** to this unit. For each 1, 1 **Squig Herder** in this unit is slain."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Squigs Gone Wild Effect",
+          "effect": "Each time a model in this unit is slain by a combat attack and that model was in combat with the attacking unit, roll a dice. On a 5+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Beast Effect",
+          "effect": "This unit has a maximum control score of 1."
+        }
+      ],
+      "keywords": [
+        "Beast",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Squig",
+        "Moonclan"
+      ],
+      "art": "/heroes/squig-herd.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "boingrot-bounderz",
+      "name": "Boingrot Bounderz",
+      "points": 120,
+      "move": "D6+6\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Pokin’ Lance",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Fang-filled Gob",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "**boing! Smash!** Declare",
+          "effect": "Roll a dice for each model in this unit. For each 4+, inflict 1 mortal damage on the target."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Fly",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Squig",
+        "Moonclan"
+      ],
+      "art": "/heroes/boingrot-bounderz.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "snarlfang-riders",
+      "name": "Snarlfang Riders",
+      "points": 110,
+      "move": "12\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "60 × 35mm",
+      "rangeWeapons": [
+        {
+          "name": "Grot Bow",
+          "rng": "15\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Stabbin’ Stikka",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        },
+        {
+          "name": "Snarlfang’s Slavering Jaws",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Enemy Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Can’t Catch Us Effect",
+          "effect": "If this unit is not in combat, this unit can move D6\". It cannot end that move in combat."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Musician (1/5)",
+        "Standard Bearer (1/5)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Gitmob"
+      ],
+      "art": "/heroes/snarlfang-riders.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "snarlpack-cavalry",
+      "name": "Snarlpack Cavalry",
+      "points": 110,
+      "move": "12\"",
+      "health": 3,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "75 × 42mm",
+      "meleeWeapons": [
+        {
+          "name": "Pointy Skewas",
+          "atk": "4+",
+          "hit": "5+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Giant Snarlfang’s Jaws",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "-",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Markin’ Territory Effect",
+          "effect": "If this unit charged this turn, add 5 to its control score for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Frazzleburned Scrap Effect",
+          "effect": "If this unit charged this turn, it has has STRIKE-FIRST for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Gitmob"
+      ],
+      "art": "/heroes/snarlpack-cavalry.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "spider-riders",
+      "name": "Spider Riders",
+      "points": 110,
+      "move": "10\"",
+      "health": 2,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 5,
+      "baseSize": "60 × 35mm",
+      "rangeWeapons": [
+        {
+          "name": "Spider-bow",
+          "rng": "18\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Crooked Spear",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        },
+        {
+          "name": "Spider Fangs",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)",
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Wall Crawler Effect",
+          "effect": "This unit can pass across terrain features as if it had FLY."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Musician (1/5)",
+        "Standard Bearer (1/5)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Spiderfang"
+      ],
+      "art": "/heroes/spider-riders.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "squig-hoppers",
+      "name": "Squig Hoppers",
+      "points": 160,
+      "move": "D6+8\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Slitta",
+          "atk": "4+",
+          "hit": "5+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": ""
+        },
+        {
+          "name": "Fang-filled Gob",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "**boing! Boing! Boing!** Declare",
+          "effect": "Roll a dice for each model in this unit that passed across the target. For each 4+, inflict 1 mortal damage on the target."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Fly",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Squig",
+        "Moonclan"
+      ],
+      "art": "/heroes/squig-hoppers.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "wolfgit-retinue",
+      "name": "Wolfgit Retinue",
+      "points": 70,
+      "move": "12\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 2,
+      "rangeWeapons": [
+        {
+          "name": "Grot Bow",
+          "rng": "15\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Stabbin’ Stikka",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        },
+        {
+          "name": "Snarlfang’s Slavering Jaws",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "I Got Dis, Boss Effect",
+          "effect": "While a friendly **Snarlboss** is within this unit’s combat range, both this unit and that **Snarlboss** have WARD (5+)."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Gitmob"
+      ],
+      "art": "/heroes/wolfgit-retinue.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "rippas-snarlfangs",
+      "name": "Rippa’s Snarlfangs",
+      "points": 100,
+      "move": "12\"",
+      "health": 3,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 3,
+      "meleeWeapons": [
+        {
+          "name": "Wolfgit Weapons",
+          "atk": "4+",
+          "hit": "5+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Snarlfang’s Slavering Jaws",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "-",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Marking Your Territory Effect",
+          "effect": "Add 1 to the Rend characteristic of this unit’s **Wolfgit Weapons** while it contests an objective you control that is not contested by any other friendly units."
+        },
+        {
+          "header": "Once per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Hamstring Declare",
+          "effect": "Roll a dice. Add 1 to the roll if the target is damaged. On a 5+, inflict 1 mortal damage on the target."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Cavalry",
+        "Champion",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Gitmob"
+      ],
+      "legends": true,
+      "art": "/heroes/rippas-snarlfangs.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "fellwater-troggoths",
+      "name": "Fellwater Troggoths",
+      "points": 160,
+      "move": "6\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 3,
+      "baseSize": "50mm",
+      "rangeWeapons": [
+        {
+          "name": "Noxious Vomit",
+          "rng": "6\"",
+          "atk": "D3",
+          "hit": "2+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Spiked Club",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Start of Any Turn",
+          "phaseColor": "gray",
+          "abilityName": "Regeneration Effect",
+          "effect": "**Heal (D3)** this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Noxious Vomit Effect",
+          "effect": "If any damage points are allocated to an enemy unit by attacks made with this unit’s **Noxious Vomit**, that unit is **drenched in vomit** until the start of your next turn. While a unit is **drenched in vomit**: Subtract 1 from save rolls for that unit.Ignore positive modifiers to save rolls for that unit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Troggoth"
+      ],
+      "art": "/heroes/fellwater-troggoths.webp",
+      "canBeReinforced": true
+    },
+    {
+      "id": "gobbapalooza",
+      "name": "Gobbapalooza",
+      "points": 150,
+      "move": "5\"",
+      "health": 3,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Staff, Stikka or Jaggedy Blade",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Hallucinogenic Fungus Brews Effect",
+          "effect": "In the first battle round, this unit has WARD (4+). In the second battle round, this unit has WARD (5+). In the third and subsequent battle rounds, this unit has WARD (6+)."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Gobbapalooza Know-Wotz Effect",
+          "effect": "Roll a dice. On a 3+, pick 1 of the following effects: **Glareface Dance:** Pick a friendly GLOOMSPITE GITZ unit within this unit’s combat range. Add 1 to run rolls and charge rolls for that unit until the start of your next turn. **Nasty Poisons:** Pick a friendly GLOOMSPITE GITZ unit within this unit’s combat range. Add 1 to the Rend characteristic of that unit’s weapons until the start of your next turn. **Mesmerise:** Pick a visible enemy unit within 12\" of this unit. Until the start of your next turn, that unit cannot use commands."
+        }
+      ],
+      "keywords": [
+        "Wizard (1)",
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/gobbapalooza.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "loonsmasha-fanatics",
+      "name": "Loonsmasha Fanatics",
+      "points": 110,
+      "move": "2D6\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Ball and Chain",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Hidden Loons Declare",
+          "effect": "Set up this unit in reserve **hidden among the mobs**. It has now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Hidden Loons Declare",
+          "effect": "Set up this unit in reserve **hidden among the mobs**. It has now been deployed."
+        },
+        {
+          "header": "Any Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "**release the Fanatics!** Declare",
+          "effect": "Set up this unit anywhere on the battlefield wholly within 6\" of the target and more than 9\" from all enemy units."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Whirling Death Effect",
+          "effect": "This unit has STRIKE-FIRST."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/loonsmasha-fanatics.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "moonclan-shootas",
+      "name": "Moonclan Shootas",
+      "points": 120,
+      "move": "5\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 20,
+      "baseSize": "25mm",
+      "rangeWeapons": [
+        {
+          "name": "Moonclan Bow",
+          "rng": "18\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Moonclan Bow",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Netters Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Musician (1/20)",
+        "Standard Bearer (1/20)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/moonclan-shootas.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "moonclan-stabbas",
+      "name": "Moonclan Stabbas",
+      "points": 110,
+      "move": "5\"",
+      "health": 1,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 20,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Stabba",
+          "atk": "4+",
+          "hit": "5+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Netters Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Musician (1/20)",
+        "Standard Bearer (1/20)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/moonclan-stabbas.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "rockgut-troggoths",
+      "name": "Rockgut Troggoths",
+      "points": 180,
+      "move": "6\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 3,
+      "baseSize": "50mm",
+      "rangeWeapons": [
+        {
+          "name": "Throwin’ Boulders",
+          "rng": "10\"",
+          "atk": 1,
+          "hit": "5+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": "D3"
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Stone Maul or Craggy Hands",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Start of Any Turn",
+          "phaseColor": "gray",
+          "abilityName": "Regeneration Effect",
+          "effect": "**Heal (D3)** this unit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Ward (5+)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Troggoth"
+      ],
+      "art": "/heroes/rockgut-troggoths.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "sneaky-snufflers",
+      "name": "Sneaky Snufflers",
+      "points": 90,
+      "move": "5\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 6,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Loonfungus Sickle",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": ""
+        },
+        {
+          "name": "Snufflesquig’s Gnashers",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Looncap Mushrooms Declare",
+          "effect": "Roll a dice. Add 1 to the roll if the face of the Bad Moon is **Cacklin’** this turn. On a 3+, the target has WARD (5+) until the start of your next turn. On a 6+, also add 1 to the Attacks characteristic of the target’s melee weapons until the start of your next turn."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Ward (5+)",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/sneaky-snufflers.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "sporesplatta-fanatics",
+      "name": "Sporesplatta Fanatics",
+      "points": 90,
+      "move": "2D6\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Spore-ball and Chain",
+          "atk": "3+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "A Prod in the Right Direction Effect",
+          "effect": "This unit can use the ‘Normal Move’ ability as if it were your movement phase."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Puffshroom Frenzy Effect",
+          "effect": "Add 1 to the Attacks characteristic of melee weapons used by other friendly MOONCLAN units while they are wholly within 12\" of this unit. Subtract 1 from the Attacks characteristic of melee weapons used by enemy units while they are in combat with this unit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/sporesplatta-fanatics.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "scourge-of-ghyran-loonsmasha-fanatics",
+      "name": "Scourge of Ghyran Loonsmasha Fanatics",
+      "points": 110,
+      "move": "2D6\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Ball and Chain",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "2",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Lost in the Horde Declare",
+          "effect": "Set up this unit in reserve **lost in the horde**. This unit has now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Lost in the Horde Declare",
+          "effect": "Set up this unit in reserve **lost in the horde**. This unit has now been deployed."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Whirling Destruction Declare",
+          "effect": "Set up this unit anywhere on the battlefield wholly within 3\" of a friendly **Moonclan Stabbas** or **Moonclan Shootas** unit. Then, this unit can move 2D6\". It can pass through enemy models and their combat ranges and can end that move in combat. Then, roll a dice for each enemy unit in combat with this unit or that this unit passed across as part of that move. Inflict an amount of mortal damage on that unit equal to the roll. If this unit ended that move in combat, it has charged."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Whirling Destruction Declare",
+          "effect": "Set up this unit anywhere on the battlefield wholly within 3\" of a friendly **Moonclan Stabbas** or **Moonclan Shootas** unit. Then, this unit can move 2D6\". It can pass through enemy models and their combat ranges and can end that move in combat. Then, roll a dice for each enemy unit in combat with this unit or that this unit passed across as part of that move. Inflict an amount of mortal damage on that unit equal to the roll. If this unit ended that move in combat, it has charged."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/scourge-of-ghyran-loonsmasha-fanatics.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "scourge-of-ghyran-sporesplatta-fanatics",
+      "name": "Scourge of Ghyran Sporesplatta Fanatics",
+      "points": 80,
+      "move": "2D6\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Spore-ball and Chain",
+          "atk": "3+",
+          "hit": "4+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Choking Spore-Clouds Effect",
+          "effect": "Subtract 1 from the Attacks characteristic of weapons used by enemy units while they are in combat with this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Spinning Loons Effect",
+          "effect": "If this unit was not set up this phase, this unit can move 2D6\". It can move through the combat ranges of enemy units and can finish that move in combat."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "art": "/heroes/scourge-of-ghyran-sporesplatta-fanatics.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "borgits-beastgrabbaz",
+      "name": "Borgit’s Beastgrabbaz",
+      "points": 90,
+      "move": "5\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "meleeWeapons": [
+        {
+          "name": "Borgit’s Stabba",
+          "atk": 4,
+          "hit": "4",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": "",
+          "abilities": [
+            "Anti-BEAST (+1 Rend)",
+            "Anti-MONSTER(+1 Rend)"
+          ]
+        },
+        {
+          "name": "Troggoth Fists",
+          "atk": "4+",
+          "hit": "3",
+          "wnd": "",
+          "rnd": 2,
+          "dmg": "",
+          "abilities": [
+            "Anti-BEAST (+1 Rend)",
+            "Anti-MONSTER(+1 Rend)"
+          ]
+        },
+        {
+          "name": "Beastgrabba Weapons",
+          "atk": "4+",
+          "hit": "5",
+          "wnd": "",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Anti-BEAST (+1 Rend)",
+            "Anti-MONSTER(+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Uglug the Troggoth Effect",
+          "effect": "While this unit includes **Uglug**, ignore the first damage point allocated to it each phase."
+        },
+        {
+          "header": "Once Per Battle, Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Borgit’s Masterplan Declare",
+          "effect": "For the rest of the turn: This unit has STRIKE-FIRST.Double the Attacks characteristic of this unit’s melee weapons.This unit’s attacks must target an enemy MONSTER or BEAST."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Champion",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "legends": true,
+      "art": "/heroes/borgits-beastgrabbaz.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "grinkraks-looncourt",
+      "name": "Grinkrak’s Looncourt",
+      "points": 100,
+      "move": "5\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 7,
+      "rangeWeapons": [
+        {
+          "name": "Squigapult",
+          "rng": "15\"",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3+2",
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Moon-slicer",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
+        },
+        {
+          "name": "Looncourt Weapons",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": 1,
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "The Looncourt’s Quest Effect",
+          "effect": "Pick an objective or terrain feature within enemy territory to be **the object of this unit’s quest**."
+        },
+        {
+          "header": "Start of Any Turn",
+          "phaseColor": "gray",
+          "abilityName": "Quest’s End Declare",
+          "effect": "For the rest of the battle, this unit has STRIKE-FIRST and WARD (4+)."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Champion",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "legends": true,
+      "art": "/heroes/grinkraks-looncourt.webp",
+      "canBeReinforced": false
+    },
+    {
+      "id": "zarbags-gitz",
+      "name": "Zarbag’s Gitz",
+      "points": 130,
+      "move": "5\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 9,
+      "baseSize": "25mm",
+      "rangeWeapons": [
+        {
+          "name": "Moonclan Bow",
+          "rng": "18\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Git Weapons",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": 1,
+          "dmg": 1
+        },
+        {
+          "name": "Moonclan Bow",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Zarbag Effect",
+          "effect": "While this unit’s **Zarbag** is on the battlefield, it has WIZARD (1)."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Sniffer Spite Effect",
+          "effect": "If this unit’s **Zarbag** is on the battlefield and within 3\" of a terrain feature, roll a dice. On a 4+, add 1 to this unit’s power level for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Champion",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Moonclan"
+      ],
+      "legends": true,
+      "art": "/heroes/zarbags-gitz.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "arachnarok-spider-with-flinger",
+      "name": "Arachnarok Spider with Flinger",
+      "points": 230,
+      "move": "10\"",
+      "health": 16,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "160mm",
+      "rangeWeapons": [
+        {
+          "name": "Flinger",
+          "rng": "24\"",
+          "atk": "D3",
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        },
+        {
+          "name": "Spider-bows",
+          "rng": "18\"",
+          "atk": 10,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Crooked Spears",
+          "atk": 10,
+          "hit": "5+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        },
+        {
+          "name": "Monstrous Spider Fangs",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
+          "abilities": [
+            "Crit (Mortal)",
+            "Companion"
+          ]
+        },
+        {
+          "name": "Chitinous Legs",
+          "atk": 8,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Chitinous Legs** is 6."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Wall Crawler Effect",
+          "effect": "This unit can pass across terrain features as if it had FLY."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Flinger Effect",
+          "effect": "If any attacks made with this unit’s **Flinger** score a hit, after the SHOOT ability has been resolved, roll a dice. On a 2+, halve the Move characteristic of the target unit until the start of your next turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Beast-Binding Webbing Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from the Attacks characteristic of the target’s **Companion** weapons for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Beast-Binding Webbing Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from the Attacks characteristic of the target’s **Companion** weapons for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Arachnarok",
+        "Spiderfang"
+      ],
+      "art": "/heroes/arachnarok-spider-with-flinger.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "arachnarok-spider-with-spiderfang-warparty",
+      "name": "Arachnarok Spider with Spiderfang Warparty",
+      "points": 220,
+      "move": "10\"",
+      "health": 16,
+      "save": "4+",
+      "control": 10,
+      "unitSize": 1,
+      "baseSize": "160mm",
+      "rangeWeapons": [
+        {
+          "name": "Spider-bows",
+          "rng": "18\"",
+          "atk": 10,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Crooked Spears",
+          "atk": 10,
+          "hit": "5+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        },
+        {
+          "name": "Monstrous Spider Fangs",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
+          "abilities": [
+            "Crit (Mortal)",
+            "Companion"
+          ]
+        },
+        {
+          "name": "Chitinous Legs",
+          "atk": 8,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Chitinous Legs** is 6."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Wall Crawler Effect",
+          "effect": "This unit can pass across terrain features as if it had FLY."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Voracious Predator Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Voracious Predator Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Arachnarok",
+        "Spiderfang"
+      ],
+      "art": "/heroes/arachnarok-spider-with-spiderfang-warparty.webp",
+      "canBeReinforced": false
+    },
+    {
+      "id": "dankhold-troggoth",
+      "name": "Dankhold Troggoth",
+      "points": 140,
+      "move": "6\"",
+      "health": 10,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "60mm",
+      "meleeWeapons": [
+        {
+          "name": "Colossal Boulder Club",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "2",
+          "rnd": "D3+3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Start of Any Turn",
+          "phaseColor": "gray",
+          "abilityName": "Regeneration Effect",
+          "effect": "**Heal (D3)** this unit."
+        },
+        {
+          "header": "Reaction: Opponent declared a SPELL ability",
+          "phaseColor": "navy",
+          "abilityName": "Magical Resistance Effect",
+          "effect": "If this unit was picked to be the target of that spell, roll a dice. On a 4+, ignore the effect of that spell on this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Wade and Smash Effect",
+          "effect": "This unit can move 6\" but must end that move in combat. Then, roll a D3 for each enemy unit within 1\" of this unit. On a 2+, inflict an amount of mortal damage on that unit equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Wade and Smash Effect",
+          "effect": "This unit can move 6\" but must end that move in combat. Then, roll a D3 for each enemy unit within 1\" of this unit. On a 2+, inflict an amount of mortal damage on that unit equal to the roll."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Troggoth"
+      ],
+      "art": "/heroes/dankhold-troggoth.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "mangler-squigs",
+      "name": "Mangler Squigs",
+      "points": 130,
+      "move": "D6+8\"",
+      "health": 14,
+      "save": "5+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "meleeWeapons": [
+        {
+          "name": "Bashin’ Stikks",
+          "atk": "4+",
+          "hit": "5+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": ""
+        },
+        {
+          "name": "Huge Fang-filled Gobs",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "1",
+          "rnd": "D6",
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Balls and Chains",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": "D3",
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Squig Rage Effect",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its Huge Fang-filled Gobs is 6."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**watch Out!** Effect",
+          "effect": "If this unit is destroyed, before removing it from play, roll a dice for each enemy unit within this unit’s combat range. On a 4+, inflict D3 mortal damage on that unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "**giant Boing!** Effect",
+          "effect": "If this unit charged this turn, roll a dice. On a 3+, this unit can move 3D6\" but must end that move in combat."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "**giant Boing!** Effect",
+          "effect": "If this unit charged this turn, roll a dice. On a 3+, this unit can move 3D6\" but must end that move in combat."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Fly",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Squig",
+        "Moonclan"
+      ],
+      "art": "/heroes/mangler-squigs.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "skitterstrand-arachnarok",
+      "name": "Skitterstrand Arachnarok",
+      "points": 190,
+      "move": "10\"",
+      "health": 13,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "160mm",
+      "meleeWeapons": [
+        {
+          "name": "Monstrous Spider Fangs",
+          "atk": "3+",
+          "hit": "2+",
+          "wnd": "1",
+          "rnd": 3,
+          "dmg": "",
+          "abilities": [
+            "Crit (Mortal)",
+            "Companion"
+          ]
+        },
+        {
+          "name": "Chitinous Legs",
+          "atk": "4+",
+          "hit": "2+",
+          "wnd": "1",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Wall Crawler Effect",
+          "effect": "This unit can pass across terrain features as if it had FLY."
+        },
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Realmweb Lurker Declare",
+          "effect": "Set up this unit in reserve **skittering through tunnels in reality**. It has now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Realmweb Lurker Declare",
+          "effect": "Set up this unit in reserve **skittering through tunnels in reality**. It has now been deployed."
+        },
+        {
+          "header": "Any Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Ambush from Beyond Declare",
+          "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Scuttling Terror Effect",
+          "effect": "If this unit charged this turn, roll a dice. On a 3+, this unit can move 2D6\". It can pass through the combat ranges of enemy units and can pass through models in enemy INFANTRY units, but it must end that move in combat. Then, pick an enemy INFANTRY unit that this unit passed across during that move. Inflict D3 mortal damage on that enemy unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Scuttling Terror Effect",
+          "effect": "If this unit charged this turn, roll a dice. On a 3+, this unit can move 2D6\". It can pass through the combat ranges of enemy units and can pass through models in enemy INFANTRY units, but it must end that move in combat. Then, pick an enemy INFANTRY unit that this unit passed across during that move. Inflict D3 mortal damage on that enemy unit."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Arachnarok",
+        "Spiderfang"
+      ],
+      "art": "/heroes/skitterstrand-arachnarok.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "aleguzzler-gargant",
+      "name": "Aleguzzler Gargant",
+      "points": 150,
+      "move": "8\"",
+      "health": 12,
+      "save": "5+",
+      "control": 10,
+      "unitSize": 1,
+      "baseSize": "90 × 52mm",
+      "rangeWeapons": [
+        {
+          "name": "Throwin’ Rocks",
+          "rng": "12\"",
+          "atk": 1,
+          "hit": "5+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": "D3"
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Massive Club",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "’Eadbutt",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 4
+        },
+        {
+          "name": "Mighty Kick",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Stuff ’em in Me Bag Declare",
+          "effect": "Roll a dice. If the roll is at least double the target’s Health characteristic, 1 model in the target unit is slain."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Stuff ’em in Me Bag Declare",
+          "effect": "Roll a dice. If the roll is at least double the target’s Health characteristic, 1 model in the target unit is slain."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**timberrrrr!** Effect",
+          "effect": "When this unit is destroyed, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of this unit. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than this unit."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Destruction",
+        "Gloomspite Gitz"
+      ],
+      "legends": true,
+      "art": "/heroes/aleguzzler-gargant.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "doom-diver-catapult",
+      "name": "Doom Diver Catapult",
+      "points": 160,
+      "move": "5\"",
+      "health": 12,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "170 × 105mm",
+      "rangeWeapons": [
+        {
+          "name": "Doom Diver",
+          "rng": "24\"",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 3,
+          "dmg": 3
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Catapult Crew Tools",
+          "atk": 2,
+          "hit": "5+",
+          "wnd": "6+",
+          "rnd": "-",
+          "dmg": 1
+        },
+        {
+          "name": "Slicers and Krag‑smasha’s Paws",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Shoddy Wing-Like Gizmos Effect",
+          "effect": "You can re-roll hit rolls for this unit’s shooting attacks this turn, but for each hit roll that is re-rolled, subtract 1 from the Rend characteristic of this unit’s **Doom Diver** for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Gitmob"
+      ],
+      "art": "/heroes/doom-diver-catapult.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "sunsteala-wheelas",
+      "name": "Sunsteala Wheelas",
+      "points": 130,
+      "move": "12\"",
+      "health": 6,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 2,
+      "baseSize": "105 × 70mm",
+      "rangeWeapons": [
+        {
+          "name": "Grot Bow",
+          "rng": "15\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Wheela Slicers and Stabbin’ Stikka",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        },
+        {
+          "name": "Snarlfangs’ Frothing Jaws",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Careening Destruction Effect",
+          "effect": "If this unit is in combat, it can move a distance up to its Move characteristic. It can pass through other models and the combat ranges of enemy units, but it cannot end that move in combat. Then, pick up to 1 enemy INFANTRY or CAVALRY unit that this unit passed across during that move to be the target. Inflict D3 mortal damage on the target. Add 1 to the amount of mortal damage inflicted for each model in this unit **Designer’s Note:** This unit can use this ability even if it is in combat."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Careening Destruction Effect",
+          "effect": "If this unit is in combat, it can move a distance up to its Move characteristic. It can pass through other models and the combat ranges of enemy units, but it cannot end that move in combat. Then, pick up to 1 enemy INFANTRY or CAVALRY unit that this unit passed across during that move to be the target. Inflict D3 mortal damage on the target. Add 1 to the amount of mortal damage inflicted for each model in this unit **Designer’s Note:** This unit can use this ability even if it is in combat."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Champion",
+        "Destruction",
+        "Gloomspite Gitz",
+        "Gitmob"
+      ],
+      "art": "/heroes/sunsteala-wheelas.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "bad-moon-loonshrine",
+      "name": "Bad Moon Loonshrine",
+      "points": 0,
+      "move": "-",
+      "health": 14,
+      "save": "4+",
+      "control": null,
+      "unitSize": 1,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), End of Your Turn",
+          "phaseColor": "purple",
+          "abilityName": "Moonclan Lairs Declare",
+          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of this terrain feature and more than 3\" from all enemy units."
+        }
+      ],
+      "keywords": [
+        "Faction Terrain",
+        "Destruction",
+        "Gloomspite Gitz"
+      ],
+      "art": "/heroes/bad-moon-loonshrine.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "malevolent-moon",
+      "name": "Malevolent Moon",
+      "move": "12\"",
+      "health": 6,
+      "save": "6+",
+      "control": 7,
+      "meleeWeapons": [
+        {
+          "name": "Lunarock Slam",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "-",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Lurid Light Effect",
+          "effect": "While friendly GLOOMSPITE GITZ units are wholly within 12\" of this MANIFESTATION they are affected by all four faces of the Bad Moon (Grinnin’, Scowlin’, Sulkin’ and Cacklin’)."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Fly",
+        "Ward (6+)",
+        "Destruction",
+        "Gloomspite Gitz"
+      ],
+      "art": "/heroes/malevolent-moon.jpg"
+    },
+    {
+      "id": "morks-mighty-mushroom",
+      "name": "Mork’s Mighty Mushroom",
+      "move": "-",
+      "health": 6,
+      "save": "6+",
+      "control": 7,
+      "abilities": [
+        {
+          "header": "Any Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Mutating Spores Declare",
+          "effect": "For each target, roll a number of dice equal to the number of models in that unit that are within 6\" of this MANIFESTATION. For each 5+, inflict 1 mortal damage on the target."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Ward (6+)",
+        "Destruction",
+        "Gloomspite Gitz"
+      ],
+      "art": "/heroes/morks-mighty-mushroom.jpg"
+    },
+    {
+      "id": "scrapskuttles-arachnacauldron",
+      "name": "Scrapskuttle’s Arachnacauldron",
+      "move": "6\"",
+      "health": 6,
+      "save": "5+",
+      "control": 7,
+      "meleeWeapons": [
+        {
+          "name": "Spider Legs",
+          "atk": "4+",
+          "hit": "3+",
+          "wnd": "-",
+          "rnd": 2,
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Blessings of the Cauldron Declare",
+          "effect": "Add 1 to the target’s power level until the start of your next turn."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Ward (6+)",
+        "Destruction",
+        "Gloomspite Gitz"
+      ],
+      "art": "/heroes/scrapskuttles-arachnacauldron.jpg"
+    },
+    {
+      "id": "scuttletide",
+      "name": "Scuttletide",
+      "move": "8\"",
+      "health": 6,
+      "save": "6+",
+      "control": 7,
+      "meleeWeapons": [
+        {
+          "name": "Spider Bites",
+          "atk": "4+",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": 1,
+          "dmg": "",
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Wall Crawler Effect",
+          "effect": "This MANIFESTATION can pass across terrain features as if it had FLY."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Endless Terrors Effect",
+          "effect": "This unit has WARD (4+) while it is wholly within 12\" of any friendly ARACHNAROK units."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Ward (6+)",
+        "Destruction",
+        "Gloomspite Gitz"
+      ],
+      "art": "/heroes/scuttletide.jpg"
+    },
+    {
+      "id": "big-drogg-fort-kicka",
+      "name": "Big Drogg Fort-Kicka",
+      "points": 450,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Grievous Halitosis Declare",
+          "effect": "Roll a dice for each model in the target unit. For each 6, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Grievous Halitosis Declare",
+          "effect": "Roll a dice for each model in the target unit. For each 6, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**timberrrrr!** Effect",
+          "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/big-drogg-fort-kicka.jpg"
+    },
+    {
+      "id": "bundo-whalebiter",
+      "name": "Bundo Whalebiter",
+      "points": 450,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**timberrrrr!** Effect",
+          "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/bundo-whalebiter.jpg"
+    },
+    {
+      "id": "da-hurtlin-hogz",
+      "name": "Da Hurtlin’ Hogz",
+      "points": 430,
+      "abilities": [
+        {
+          "header": "Once Per Battle, Your Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "**grunta Waaagh!** Declare",
+          "effect": "For the rest of the phase, each time a friendly unit in this Regiment of Renown finishes a charge move, roll a D3 for each enemy unit within 1\" of that unit. On a 2+, inflict an amount of mortal damage on that unit equal to the roll. If that enemy unit is INFANTRY, add 1 to the mortal damage inflicted (if any)."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Pullin’ Ahead Declare",
+          "effect": "The target can move D6\". It must end that move in combat. Then, add 1 to the target’s **momentum points**. After this ability has been resolved, the target cannot use any other RAMPAGE abilities for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Pullin’ Ahead Declare",
+          "effect": "The target can move D6\". It must end that move in combat. Then, add 1 to the target’s **momentum points**. After this ability has been resolved, the target cannot use any other RAMPAGE abilities for the rest of the turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/da-hurtlin-hogz.jpg"
+    },
+    {
+      "id": "da-kountin-krew",
+      "name": "Da Kountin’ Krew",
+      "points": 320,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**bombz Away, Ladz!** Effect",
+          "effect": "Friendly units in this Regiment of Renown can use RUN abilities and still use SHOOT abilities later in the turn while they are wholly within 12\" of this Regiment of Renown’s **Swampboss Skumdrekk**."
+        },
+        {
+          "header": "Once Per Turn (Army), Enemy Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "**snatch ’em Up!** Declare",
+          "effect": "Roll a dice. If the roll is at least double the target’s Health characteristic, 1 model in the target unit is slain."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/da-kountin-krew.jpg"
+    },
+    {
+      "id": "enforcers-of-the-tithe",
+      "name": "Enforcers of the Tithe",
+      "points": 470,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Collect the Tithe Declare",
+          "effect": "Roll a dice. If the roll equals or exceeds the target’s Health characteristic, 1 model in the target unit is slain, then give the unit using this ability 1 **bone-tithe point**."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Soul Tax Declare",
+          "effect": "Until the start of your next turn: The target has a maximum control score of 1.Add 1 to hit rolls and wound rolls for the **recipient**’s combat attacks."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Soul Tax Declare",
+          "effect": "Until the start of your next turn: The target has a maximum control score of 1.Add 1 to hit rolls and wound rolls for the **recipient**’s combat attacks."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Rebuild on the March Declare",
+          "effect": "Reset the **Gothizzar Harvester**’s **bone-tithe points** to 0. Then, set up a replacement of the target unit with half the number of models (rounding up) wholly within 9\" of the **Gothizzar Harvester** and more than 9\" from all enemy units."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/enforcers-of-the-tithe.jpg"
+    },
+    {
+      "id": "exile-scavengers",
+      "name": "Exile Scavengers",
+      "points": 410,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "An Eye for Loot Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "An Eye for Loot Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Swoop in Declare",
+          "effect": "Set up the **Grundstok Gunhauler** on the battlefield more than 6\" from all enemy units that have an artefact of power and more than 9\" from all other enemy units. Then, set up all other units in this Regiment of Renown wholly within 3\" of the **Grundstok Gunhauler** and more than 6\" from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "What’s Yours Is Mine Declare",
+          "effect": "Roll a dice. Add 1 to the roll for each unit in this Regiment of Renown that is in combat with the target. On a 6+, the target no longer has that artefact of power."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/exile-scavengers.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of the Deceiver",
+      "points": 170,
+      "keywords": [],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of The Deceiver",
+      "move": "5\"",
+      "health": 6,
+      "save": "5+",
+      "control": 2,
+      "meleeWeapons": [
+        {
+          "name": "The Trickster’s Staff",
+          "atk": "3+",
+          "hit": "3+",
+          "wnd": "1",
+          "rnd": "D3",
+          "dmg": ""
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Masked in Plain Sight Declare",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Masked in Plain Sight Declare",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Bait and Switch Declare",
+          "effect": "Set up the **incognito** target wholly within 6\" of the other target and not in combat. Then, remove the other target from the battlefield and set it up in reserve **incognito**. If this unit is destroyed, before removing it from play, set up the friendly **incognito** unit wholly within 6\" of a battlefield edge and not in combat."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Forceful Command Declare",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Forceful Command Declare",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (5+)",
+        "Chaos",
+        "Disciples Of Tzeentch",
+        "Daemon"
+      ],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "odo-godswallow",
+      "name": "Odo Godswallow",
+      "points": 420,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Mighty Walloper Declare",
+          "effect": "Roll a dice. On a 3+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Mighty Walloper Declare",
+          "effect": "Roll a dice. On a 3+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**timberrrrr!** Effect",
+          "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/odo-godswallow.jpg"
+    },
+    {
+      "id": "one-eyed-grunnock",
+      "name": "One-eyed Grunnock",
+      "points": 410,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Shake the Earth Declare",
+          "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, double the amount of mortal damage inflicted.Subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Shake the Earth Declare",
+          "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, double the amount of mortal damage inflicted.Subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "**timberrrrr!** Effect",
+          "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/one-eyed-grunnock.webp"
+    },
+    {
+      "id": "big-grikks-kruleshots",
+      "name": "Big Grikk’s Kruleshots",
+      "points": 320,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "**skewer It Again!** Declare",
+          "effect": "For the rest of the turn, add 1 to the Attacks characteristic of the ranged weapons used by the units you picked to **focus fire** but all of their attacks must target the enemy MONSTER you picked."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/big-grikks-kruleshots.webp"
+    },
+    {
+      "id": "goroan-scions",
+      "name": "Goroan Scions",
+      "points": 420,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Goroan Forgecraft Declare",
+          "effect": "On a 3+, add 1 to the Rend characteristic of the target’s melee weapons until the start of your next turn."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Bellow of Gorkamorka Declare",
+          "effect": "The target has STRIKE-LAST until the start of your next turn. In addition, while the target has the BURNING keyword, subtract 1 from hit rolls for the target until the start of your next turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Bellow of Gorkamorka Declare",
+          "effect": "The target has STRIKE-LAST until the start of your next turn. In addition, while the target has the BURNING keyword, subtract 1 from hit rolls for the target until the start of your next turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/goroan-scions.jpg"
+    },
+    {
+      "id": "nurgles-gift",
+      "name": "Nurgle’s Gift",
+      "points": 180,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Incubation Period Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Incubation Period Declare",
+          "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Bursting with Life Effect",
+          "effect": "If a friendly non-NURGLE’S GIFT unit would be destroyed, before the last model is removed from play, roll a dice. Add 1 to the roll for each other friendly non-NURGLE’S GIFT unit that has been destroyed this battle. On a 5+, pick a friendly unit that is festering within and set it up wholly within 6\" of that model. It can be set up in combat."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/nurgles-gift.jpg"
+    },
+    {
+      "id": "stumblefoot-gargant",
+      "name": "Stumblefoot Gargant",
+      "points": 140,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Projectile Vomit Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Projectile Vomit Declare",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Bellowing Mockery Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Bellowing Mockery Declare",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/stumblefoot-gargant.jpg"
+    }
+  ],
+  "battleTraits": [
+    {
+      "name": "The Faces of the Bad Moon Declare",
+      "header": "Once Per Battle Round (Army), Start of Battle Round",
+      "phaseColor": "navy",
+      "effect": "If it is the first battle round, pick the starting face of the Bad Moon (**Grinnin’**, **Scowlin’**, **Sulkin’** or **Cacklin’**). If it is not the first battle round, the face of the Bad Moon moves to the next face in the sequence."
+    },
+    {
+      "name": "Under the Light of the Bad Moon Effect",
+      "header": "Passive",
+      "phaseColor": "navy",
+      "effect": "During the battle, the effects below apply to friendly GLOOMSPITE GITZ units based on the current face of the Bad Moon: **Frothing Zealots:** While the Bad Moon is **Cacklin’** or **Grinnin’**, add 5 to the control scores of friendly non-SQUIG MOONCLAN units. **Spiderfang Venom:** While the Bad Moon is **Cacklin’** or **Grinnin’**, combat attacks made by friendly SPIDERFANG units score critical hits on unmodified hit rolls of 5+. This also affects **Companion** weapons. **Moonlit Hide:** While the Bad Moon is **Grinnin’** or **Scowlin’**, subtract 1 from the Rend characteristic of combat attacks that target friendly TROGGOTH units. **Lunar Squigs:** While the Bad Moon is **Scowlin’** or **Sulkin’**, instead of rolling the dice to determine the Move characteristic of a friendly SQUIG unit, you can use a value of 4. **Sneaky Snarlfangs:** While the Bad Moon is **Sulkin’** or **Cacklin’**, friendly GITMOB units can use CHARGE and SHOOT abilities even if they used a RETREAT ability in the same turn."
+    }
+  ],
+  "heroicTraits": [
+    {
+      "name": "Blessings of the Bad Moon",
+      "items": [
+        {
+          "name": "The Clammy Hand Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Each time a friendly GLOOMSPITE GITZ unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6."
+        },
+        {
+          "name": "Loontouched Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "If this unit is not a WIZARD, it has WIZARD (1). Otherwise, add 1 to casting rolls for this unit."
+        },
+        {
+          "name": "Fight Another Day Effect",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "If this unit is in combat, roll a dice. On a 3+, this unit can immediately use the ‘Retreat’ ability as if it were your movement phase without any mortal damage being inflicted on it."
+        }
+      ]
+    }
+  ],
+  "artefactsOfPower": [
+    {
+      "name": "Troglodytic Treasures",
+      "items": [
+        {
+          "name": "The Clammy Cowl Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Subtract 1 from hit rolls for attacks that target this unit."
+        },
+        {
+          "name": "Backstabber’s Blade Declare",
+          "header": "Once Per Battle, End of Any Turn",
+          "phaseColor": "purple",
+          "effect": "Roll a dice. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "name": "Leering Gitshield Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Each time an unmodified hit roll for an attack that targets this unit is 1, inflict 1 mortal damage on the attacking unit after the ATTACK ability has been resolved."
+        }
+      ]
+    }
+  ],
+  "spellLore": [
+    {
+      "name": "Dank Manifestations",
+      "points": 0,
+      "items": [
+        {
+          "name": "Summon Mork’s Mighty Mushroom Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Mork’s Mighty Mushroom** wholly within 12\" of the caster and visible to them.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Summon Scuttletide Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Scuttletide** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Summon Scrapskuttle’s Arachnacauldron Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Scrapskuttle’s Arachnacauldron** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "spellPoints": 7
+        },
+        {
+          "name": "Summon Malevolent Moon Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Malevolent Moon** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "spellPoints": 7
+        }
+      ]
+    },
+    {
+      "name": "Lore of the Clammy Dank",
+      "points": 0,
+      "items": [
+        {
+          "name": "Bad Portents Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Roll a dice. On 1-2, nothing happens. On a 3-5, the face of the Bad Moon moves to the next face. On a 6, pick a new face of the Bad Moon for this battle round.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Spore Maws Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.",
+          "spellPoints": 7
+        },
+        {
+          "name": "The Hand of Gork Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Remove the target from the battlefield and set it up again on the battlefield wholly within 24\" of the caster and more than 9\" from all enemy units.",
+          "spellPoints": 7
+        }
+      ]
+    },
+    {
+      "name": "Lore of Frazzlegit",
+      "points": 0,
+      "items": [
+        {
+          "name": "Bright Fright Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Each target can immediately use a RETREAT ability as if it was your movement phase. No mortal damage is inflicted on the targets by those RETREAT abilities.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Gitspeed Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Until the start of your next turn, add 2\" to the Move characteristic of friendly non-TROGGOTH GLOOMSPITE GITZ units while they are wholly within 12\" of this unit.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Gaze of Glareface Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Until the start of your next turn:The target cannot use RUN abilities.Halve the Range characteristic of the target’s ranged weapons.",
+          "spellPoints": 6
+        }
+      ]
+    }
+  ],
+  "prayerLore": [],
+  "manifestationLore": []
+}

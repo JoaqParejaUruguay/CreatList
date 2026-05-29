@@ -1,0 +1,993 @@
+{
+  "faction": "Soulblight Gravelords",
+  "grand_alliance": "Death",
+  "source": "Battle Profiles April 2026",
+  "heroes": [
+    {
+      "name": "Belladamma Volga, First of the Vyrkos",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 220,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Vyrkos Retainer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Blades of the Hollow King",
+      "kind": "hero",
+      "unit_size": 3,
+      "points": 290,
+      "points_delta": null,
+      "changed": false,
+      "notes": "You cannot include this unit and Cado Ezechiar, the Hollow King in the same army.",
+      "base_size": "50mm [1], 40mm [2]",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Bloodseeker Palanquin",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 220,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit will move to Warhammer Legends on 1 June 2026. This unit will move to",
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Cado Ezechiar, the Hollow King",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": "Warhammer Legends on 1 June 2026. You cannot include this unit and the Blades of the Hollow",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Coven Throne",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 230,
+      "points_delta": null,
+      "changed": false,
+      "notes": "King in the same army. This Hero can join an eligible",
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Gorslav the Gravekeeper",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": "regiment as a Vyrkos Retainer. This unit will move to Warhammer Legends on",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Deadwalkers",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Ivya Volga, the Outcast",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": -20,
+      "changed": true,
+      "notes": "1 June 2026. This Hero can join an eligible regiment as a Vyrkos Retainer.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Kritza, the Rat Prince",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 70,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Vyrkos Retainer.",
+      "base_size": "60 × 35mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Lady Annika, the Thirsting Blade",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Vyrkos Retainer.",
+      "base_size": "60 × 35mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Lauka Vai, Mother of Nightmares",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 220,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "80mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Deathrattle Overseer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Mannfred von Carstein, Mortarch of Night",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 430,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Deathrattle Overseer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Mortis Engine",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 230,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Nagash, Supreme Lord of the Undead",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 780,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "130mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Deathrattle Overseer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Necromancer",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Deathrattle Overseer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Neferata, Mortarch of Blood",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 450,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "120 × 92mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Deathrattle Overseer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Prince Vhordrai",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 470,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "160mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Deathrattle Overseer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Radukar the Beast",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 250,
+      "points_delta": null,
+      "changed": false,
+      "notes": "You cannot include this unit and Radukar the Wolf in the same army.",
+      "base_size": "60mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Vyrkos Retainer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Radukar the Wolf",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": "You cannot include this unit and Radukar the Beast in the same army.",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Vyrkos Retainer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Sekhar, Fang of Nulahmia",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 160,
+      "points_delta": -20,
+      "changed": true,
+      "notes": "This Hero can join an eligible",
+      "base_size": "60 × 35mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Torgillius the Chamberlain",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 180,
+      "points_delta": null,
+      "changed": false,
+      "notes": "regiment as a Vyrkos Retainer. This unit will move to Warhammer Legends on",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Vampire Lord",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": "1 June 2026.",
+      "base_size": "40mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Vampire Lord on Nightmare Steed",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 190,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "80mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Vampire Lord on Zombie Dragon",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 400,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit will move to Warhammer Legends on 1 June 2026.",
+      "base_size": "130mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Vengorian Lord",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 220,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible",
+      "base_size": "80mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Deathrattle Overseer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Watch Captain Halgrim",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": "regiment as a Vyrkos Retainer. This unit will move to Warhammer Legends on 1 June 2026.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Deathrattle",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Wight King",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 80,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Deathrattle Overseer.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Wight King on Skeletal Steed",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 180,
+      "points_delta": -20,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Deathrattle Overseer.",
+      "base_size": "80mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Deathrattle Overseer",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Wight Lord on Skeletal Steed",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 110,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Deathrattle Overseer.",
+      "base_size": "80mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Deathrattle",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Scourge of Ghyran Sekhar, Fang of Nulahmia",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 190,
+      "points_delta": -20,
+      "changed": true,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "60 × 35mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Soulblight Gravelords",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    }
+  ],
+  "units": [
+    {
+      "name": "Askurgan Trueblades",
+      "kind": "unit",
+      "unit_size": 8,
+      "points": 140,
+      "points_delta": 10,
+      "changed": true,
+      "notes": "This unit cannot be reinforced.",
+      "base_size": "40mm [1], 32mm [4], 28.5mm [3]",
+      "keywords": [
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Barrow Guard",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 130,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "28.5mm",
+      "keywords": [
+        "Deathrattle",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Barrow Knights",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 200,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Deathrattle",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Blood Knights",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 220,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "75 × 42mm",
+      "keywords": [
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Corpse Cart",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 70,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "105 × 70mm",
+      "keywords": [
+        "Deadwalkers",
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Deadwalker Zombies",
+      "kind": "unit",
+      "unit_size": 20,
+      "points": 130,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Deadwalkers",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Deathrattle Skeletons",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 90,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Deathrattle",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Dire Wolves",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "60 × 35mm",
+      "keywords": [
+        "Deadwalkers",
+        "Beast"
+      ]
+    },
+    {
+      "name": "Fell Bats",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 80,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This unit cannot be reinforced.",
+      "base_size": "40mm",
+      "keywords": [
+        "Deadwalkers",
+        "Beast"
+      ]
+    },
+    {
+      "name": "Kosargi Nightguard",
+      "kind": "unit",
+      "unit_size": 2,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit will move to Warhammer Legends on",
+      "base_size": "40mm",
+      "keywords": [
+        "Deadwalkers",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Revenant Draconith",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 190,
+      "points_delta": null,
+      "changed": false,
+      "notes": "1 June 2026.",
+      "base_size": "160mm",
+      "keywords": [
+        "Monster"
+      ]
+    },
+    {
+      "name": "Terrorgheist",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 220,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit will move to Warhammer Legends on 1 June 2026.",
+      "base_size": "130mm",
+      "keywords": [
+        "Monster"
+      ]
+    },
+    {
+      "name": "Vargheists",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "50mm",
+      "keywords": [
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Vargskyr",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 140,
+      "points_delta": -20,
+      "changed": true,
+      "notes": "This unit will move to Warhammer Legends on 1 June 2026.",
+      "base_size": "50mm",
+      "keywords": [
+        "Beast"
+      ]
+    },
+    {
+      "name": "Vyrkos Blood-born",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 150,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit cannot be reinforced. This unit will move to Warhammer Legends on 1 June 2026.",
+      "base_size": "32mm",
+      "keywords": [
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Scourge of Ghyran Corpse Cart",
+      "kind": "unit",
+      "unit_size": "1 current warscrolls: provided (28.5mm) (60 × 35mm) (160mm)",
+      "points": 80,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack. You can use the models in these",
+      "base_size": "105 × 70mm units to",
+      "keywords": [
+        "Deadwalkers",
+        "War Machine Guard; Black Knights; Zombie Dragon. on the listed base sizes:"
+      ]
+    }
+  ],
+  "enhancements": [
+    {
+      "type": "Battle Formation",
+      "name": "Legion of Shyish",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Bacchanal of Blood",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Deathstench Drove",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Deathmarch",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Cryptmasters",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Skinshifters",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Legions of Ulfenkarn",
+      "points": 0,
+      "source": "Battletome Supplement: Soulblight Gravelords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Lash of the Sire",
+      "points": 20,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Unbending Will",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Unhinged Rampager",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Frightening Vitality",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Immortal Ego",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "A Wastrel and a Vagabond",
+      "points": 0,
+      "source": "Scourge of Ghyran"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Terminus Clock",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Shard of Night",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Amulet of Graves",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Spell Lore",
+      "name": "Lore of Undeath",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    },
+    {
+      "type": "Manifestation Lore",
+      "name": "Manifestations of the Grave",
+      "points": 0,
+      "source": "Battletome: Soulblight Gravelords"
+    }
+  ]
+}

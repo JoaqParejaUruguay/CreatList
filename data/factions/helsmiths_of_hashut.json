@@ -1,0 +1,394 @@
+{
+  "faction": "Helsmiths of Hashut",
+  "grand_alliance": "Chaos",
+  "source": "Battle Profiles April 2026",
+  "heroes": [
+    {
+      "name": "Ashen Elder",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 120,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Hashutite Commander",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Helsmiths of Hashut",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Daemonsmith",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 100,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Hashutite Commander",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Helsmiths of Hashut",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Daemonsmith on Infernal Taurus",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 290,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "130mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": 1,
+          "target": "Hashutite Commander",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Helsmiths of Hashut",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "Urak Taar, the First Daemonsmith",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 340,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "130mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Hashutite Commander",
+          "required": false,
+          "target_kind": "hero"
+        },
+        {
+          "min": 0,
+          "max": null,
+          "target": "Helsmiths of Hashut",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": true
+    },
+    {
+      "name": "War Despot",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 90,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This Hero can join an eligible regiment as a Hashutite Commander.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Helsmiths of Hashut",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    },
+    {
+      "name": "Scourge of Ghyran War Despot",
+      "kind": "hero",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": -10,
+      "changed": true,
+      "notes": "This Hero can join an eligible regiment as a Hashutite Commander. This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "32mm",
+      "regiment_options": [
+        {
+          "min": 0,
+          "max": null,
+          "target": "Helsmiths of Hashut",
+          "required": false,
+          "target_kind": "keyword"
+        }
+      ],
+      "allows_extra_hero": false
+    }
+  ],
+  "units": [
+    {
+      "name": "Anointed Sentinels",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 130,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "75 × 42mm",
+      "keywords": [
+        "Duardin",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Bull Centaurs",
+      "kind": "unit",
+      "unit_size": 3,
+      "points": 190,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "75 × 42mm",
+      "keywords": [
+        "Duardin",
+        "Cavalry"
+      ]
+    },
+    {
+      "name": "Deathshrieker Rocket Battery",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 140,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "100mm",
+      "keywords": [
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Dominator Engine with Bane Maces",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 160,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "80mm",
+      "keywords": [
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Dominator Engine with Immolation Cannons",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 170,
+      "points_delta": -20,
+      "changed": true,
+      "notes": null,
+      "base_size": "80mm",
+      "keywords": [
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Hobgrot Vandalz",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 70,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "25mm",
+      "keywords": [
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Infernal Cohort with Hashutite Blades",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 90,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "28.5mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Infernal Cohort with Hashutite Spears",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 100,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "28.5mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Infernal Razers with Blunderbusses",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "28.5mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Infernal Razers with Flamehurlers",
+      "kind": "unit",
+      "unit_size": 5,
+      "points": 90,
+      "points_delta": -10,
+      "changed": true,
+      "notes": null,
+      "base_size": "28.5mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    },
+    {
+      "name": "Tormentor Bombard",
+      "kind": "unit",
+      "unit_size": 1,
+      "points": 130,
+      "points_delta": null,
+      "changed": false,
+      "notes": null,
+      "base_size": "100mm",
+      "keywords": [
+        "War Machine"
+      ]
+    },
+    {
+      "name": "Scourge of Ghyran Infernal Cohort with Hashutite Blades",
+      "kind": "unit",
+      "unit_size": 10,
+      "points": 110,
+      "points_delta": null,
+      "changed": false,
+      "notes": "This unit is legal for Matched Play for battles fought using the General’s Handbook 2025-26 battlepack.",
+      "base_size": "28.5mm",
+      "keywords": [
+        "Duardin",
+        "Infantry"
+      ]
+    }
+  ],
+  "enhancements": [
+    {
+      "type": "Battle Formation",
+      "name": "Hashutite Host",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Castigation Battery",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "The Bullfather’s Horns",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Battle Formation",
+      "name": "Daemonsmith Cabal",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "Servile Automaton",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "‘Fire, You Worms!’",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Heroic Trait",
+      "name": "An Eye for Weakness",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Scroll of Petrification",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Gauntlets of Punishment",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Artefact of Power",
+      "name": "Crucible of Spite",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Spell Lore",
+      "name": "Lore of Infernal Power",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    },
+    {
+      "type": "Prayer Lore",
+      "name": "Prayers of the Scorched Sect",
+      "points": 0,
+      "source": "Battletome: Helsmiths of Hashut"
+    }
+  ]
+}
