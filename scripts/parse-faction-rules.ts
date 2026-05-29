@@ -148,10 +148,36 @@ function parseAbilityCard($card: Cheerio<AnyNode>, $: CheerioAPI): FactionAbilit
   const $spellPts = $card.find('.abSpellPointsN').first()
   const spellPoints = $spellPts.length ? parseInt($spellPts.text().trim(), 10) : undefined
 
-  // Strip fluff before extracting text
   const $bodyClone = $body.clone()
-  const flavorEl = $bodyClone.find('.ShowFluff').first()
-  const flavor = flavorEl.length ? flavorEl.text().trim().replace(/\s+/g, ' ').replace(/^:\s*/, '') : undefined
+
+  // El nombre es el primer <b> del body. OJO: el ":" que sigue al nombre vive dentro
+  // de un <span class="ShowFluff">:</span>, así que NO se puede usar indexOf(':')
+  // sobre el texto (los ShowFluff se borran abajo y el ":" desaparecería, dejando
+  // que el ":" de "Declare:" haga de separador → nombre "X Declare" sin declare).
+  const $nameB = $bodyClone.find('b').first()
+  const rawName = $nameB
+    .clone()
+    .find('.ShowFluff')
+    .remove()
+    .end()
+    .text()
+    .trim()
+    .replace(/\s+/g, ' ')
+    .replace(/:\s*$/, '')
+  // Si el primer <b> ya es un marcador (Declare/Effect/Cast...), no hay nombre propio.
+  const isMarker = /^(declare|effect|cast(?:ing)?|keywords?)\b/i.test(rawName)
+  const name = isMarker ? '' : toTitleCase(rawName)
+  if (!name) return null
+  if (!isMarker) $nameB.remove()
+
+  // Flavor = bloque de ambientación (.ShowFluff legend…), si lo hay. Tomamos el más
+  // largo para no quedarnos con el ":" del nombre.
+  const fluffTexts = $bodyClone
+    .find('.ShowFluff')
+    .toArray()
+    .map((el) => $(el).text().trim().replace(/\s+/g, ' ').replace(/^:\s*/, ''))
+    .filter((t) => t.length > 2)
+  const flavor = fluffTexts.length ? fluffTexts.sort((a, b) => b.length - a.length)[0] : undefined
   $bodyClone.find('.ShowFluff').remove()
 
   // Keywords block
@@ -166,11 +192,7 @@ function parseAbilityCard($card: Cheerio<AnyNode>, $: CheerioAPI): FactionAbilit
     : undefined
   $bodyClone.find('.abKeywords').remove()
 
-  const text = walkText($bodyClone, $).replace(/\s+/g, ' ').trim()
-  const nameEnd = text.indexOf(':')
-  if (nameEnd === -1) return null
-  const name = toTitleCase(text.slice(0, nameEnd).trim())
-  const rest = text.slice(nameEnd + 1).trim()
+  const rest = walkText($bodyClone, $).replace(/\s+/g, ' ').trim()
 
   let declare: string | undefined
   let effect: string | undefined
@@ -210,6 +232,11 @@ function collectAbilities($root: Cheerio<AnyNode>, $: CheerioAPI): FactionAbilit
   const seenHeaders = new WeakSet<object>()
   $root.find('.abHeader').each((_, hdr) => {
     const $hdr = $(hdr)
+    // Skip glossary tooltip definitions (hover-popups for keywords like CHARGE,
+    // WARD SAVE, NORMAL MOVE). They live in .tooltip_templates and are not real
+    // abilities; they otherwise leak into the last lore section, which runs to EOF
+    // when no further H2 boundary follows it (e.g. Bonesplitterz prayer lore).
+    if ($hdr.closest('.tooltip_templates').length > 0) return
     const $card = $hdr.closest('.BreakInsideAvoid')
     // Avoid double-processing nested BreakInsideAvoid
     const node = $card.get(0) as unknown as object | undefined
@@ -328,36 +355,58 @@ function findSections(html: string): { main: SectionMark[]; aors: { name: string
   type Boundary = { idx: number; label: string; aor?: boolean; aorTitle?: string }
   const boundaries: Boundary[] = []
 
-  // Every H2 (any class) acts as a boundary. We only PROCESS those whose label matches
-  // a section name; unmatched H2s just terminate the previous section.
-  for (const m of html.matchAll(/<h2[^>]*class="[^"]*\boutline_header3?\b[^"]*"[^>]*>([^<]*)<\/h2>/g)) {
-    // Use the same regex shape for both outline_header and outline_header3 (the \b3? optional digit).
-    const label = m[1]!.replace(/<[^>]+>/g, '').trim()
-    boundaries.push({ idx: m.index!, label })
+  // Army of Renown "banner" markers: a <div class="h2_ArmyOfRenown">Army of Renown</div>
+  // that precedes each regular AoR's title <h2>. Collected first so we can tell an AoR
+  // title H2 (banner-adjacent) apart from a trailing-section H2 (e.g. PATH TO GLORY).
+  const bannerIdxs: number[] = []
+  for (const m of html.matchAll(/<div class="h2_ArmyOfRenown"[^>]*>([\s\S]*?)<\/div>/g)) {
+    bannerIdxs.push(m.index!)
   }
-  // Army of Renown markers
-  for (const m of html.matchAll(/<div class="h2_ArmyOfRenown"[^>]*>([^<]+)<\/div>/g)) {
-    boundaries.push({ idx: m.index!, label: m[1]!.trim(), aor: true })
-  }
-  boundaries.sort((a, b) => a.idx - b.idx)
+  const isBannerAdjacent = (idx: number): boolean => bannerIdxs.some((b) => b < idx && idx - b < 200)
 
-  // For each boundary, the inner HTML is from its end up to the next boundary
-  for (let i = 0; i < boundaries.length; i++) {
-    if (boundaries[i]!.aor) {
-      // The AoR title sits in an adjacent <h2 class="h2_AoR"> or the next H2-like header.
-      // Grab the text inside the next <h2> tag after this boundary.
-      const afterIdx = html.indexOf('<h2', boundaries[i]!.idx)
-      if (afterIdx >= 0 && (i + 1 >= boundaries.length || afterIdx < boundaries[i + 1]!.idx)) {
-        const closeIdx = html.indexOf('</h2>', afterIdx)
-        if (closeIdx > 0) {
-          const titleHtml = html.slice(afterIdx, closeIdx)
-          // strip tags
-          const title = titleHtml.replace(/<[^>]+>/g, '').trim()
-          boundaries[i]!.aorTitle = title || boundaries[i]!.label
-        }
-      }
+  // Walk every <h2>, capturing its class and inner HTML (which may contain an <img> logo).
+  // The previous regex required plain text inside the H2 and so silently skipped
+  // White-Dwarf Armies of Renown (e.g. "Astral Templars"), letting the preceding
+  // Prayer/Spell/Manifestation Lore section over-run into the AoR's content.
+  for (const m of html.matchAll(/<h2\b([^>]*)>([\s\S]*?)<\/h2>/g)) {
+    const cls = (m[1]!.match(/class="([^"]*)"/) ?? [, ''])[1]!
+    const inner = m[2]!
+    const label = inner.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
+    if (!label) continue
+    const hasImg = /<img\b/i.test(inner)
+    const isOutline3 = /\boutline_header3\b/.test(cls)
+    const isOutlinePlain = /\boutline_header\b/.test(cls) // matches outline_header but NOT outline_header3
+
+    if (isOutline3 && hasImg) {
+      // White-Dwarf Army of Renown: same class as a main section but carries an
+      // expansion logo <img> and is NOT preceded by an "Army of Renown" banner.
+      boundaries.push({ idx: m.index!, label, aor: true, aorTitle: label })
+    } else if (isOutline3) {
+      // Main faction section header (Battle Traits, Spell Lore, Prayer Lore, ...).
+      boundaries.push({ idx: m.index!, label })
+    } else if (isOutlinePlain && !isBannerAdjacent(m.index!)) {
+      // A non-banner <h2 class="outline_header"> marks a trailing, non-faction-rules
+      // section (PATH TO GLORY, SPEARHEAD, Spearhead AoRs, ...). Keep it only as a
+      // terminator so the last AoR/section does not over-run; it matches no section name.
+      boundaries.push({ idx: m.index!, label })
     }
+    // Banner-adjacent outline_header H2s are AoR titles; they are represented by their
+    // banner boundary below, so we skip them here (pushing them would truncate the AoR).
   }
+
+  // One AoR boundary per banner, titled by the next AoR title <h2> after the banner.
+  for (const bIdx of bannerIdxs) {
+    const open = html.indexOf('<h2', bIdx)
+    const close = html.indexOf('</h2>', bIdx)
+    let title = 'Army of Renown'
+    if (open >= 0 && close > open) {
+      const t = html.slice(open, close).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()
+      if (t) title = t
+    }
+    boundaries.push({ idx: bIdx, label: title, aor: true, aorTitle: title })
+  }
+
+  boundaries.sort((a, b) => a.idx - b.idx)
 
   const mains: SectionMark[] = []
   const aors: { name: string; html: string }[] = []
@@ -458,7 +507,18 @@ function parseMainSections(html: string): FactionRulesPayload {
         parsedAor.manifestationLore = parseLoreGroups(slice, profile)
       }
     }
-    result.armiesOfRenown.push(parsedAor)
+    // Some logo-bearing headers (e.g. "Monstrous Traits", "Big Names", "Great
+    // Endrinworks", "Marks of Vulcatrix") share the White-Dwarf AoR markup but are
+    // really main-faction enhancement tables, not Armies of Renown. They yield no
+    // AoR sub-sections, so drop them here. Their H2 still acted as a section
+    // terminator in findSections, so it cannot bleed into the preceding lore.
+    const aorItemCount =
+      parsedAor.battleTraits.length +
+      [parsedAor.heroicTraits, parsedAor.artefactsOfPower, parsedAor.spellLore, parsedAor.prayerLore, parsedAor.manifestationLore].reduce(
+        (sum, cats) => sum + cats.reduce((s, g) => s + g.items.length, 0),
+        0,
+      )
+    if (aorItemCount > 0) result.armiesOfRenown.push(parsedAor)
   }
 
   return result
@@ -484,17 +544,27 @@ async function loadHtml(values: Record<string, unknown>): Promise<{ html: string
   return { html: await res.text(), source: url }
 }
 
-async function updateFactionJson(payload: FactionRulesPayload, factionId: string, factionsDir: string): Promise<string> {
+// `only`: si se pasa, solo se sobrescriben esas secciones (el resto del JSON queda
+// intacto). Útil para arreglar una sola sección sin re-generar todo.
+async function updateFactionJson(
+  payload: FactionRulesPayload,
+  factionId: string,
+  factionsDir: string,
+  only?: Set<string>,
+): Promise<string> {
   const filePath = path.join(factionsDir, `${factionId}.json`)
   const raw = await readFile(filePath, 'utf-8')
   const obj = JSON.parse(raw) as Record<string, unknown>
-  obj.battleTraits = payload.battleTraits
-  obj.heroicTraits = payload.heroicTraits
-  obj.artefactsOfPower = payload.artefactsOfPower
-  obj.spellLore = payload.spellLore
-  obj.prayerLore = payload.prayerLore
-  obj.manifestationLore = payload.manifestationLore
-  obj.armiesOfRenown = payload.armiesOfRenown
+  const write = (key: keyof FactionRulesPayload) => {
+    if (!only || only.has(key)) obj[key] = payload[key]
+  }
+  write('battleTraits')
+  write('heroicTraits')
+  write('artefactsOfPower')
+  write('spellLore')
+  write('prayerLore')
+  write('manifestationLore')
+  write('armiesOfRenown')
   await writeFile(filePath, JSON.stringify(obj, null, 2) + '\n', 'utf-8')
   return filePath
 }
@@ -506,6 +576,7 @@ async function main(): Promise<void> {
       slug: { type: 'string' },
       faction: { type: 'string' },
       factionsDir: { type: 'string' },
+      only: { type: 'string' },
     },
     strict: false,
   })
@@ -515,8 +586,11 @@ async function main(): Promise<void> {
   const { html, source } = await loadHtml(values as Record<string, unknown>)
   const payload = parseMainSections(html)
 
+  const only = values.only
+    ? new Set((values.only as string).split(',').map((s) => s.trim()).filter(Boolean))
+    : undefined
   const factionsDir = (values.factionsDir as string) ?? 'src/factions'
-  const filePath = await updateFactionJson(payload, values.faction as string, factionsDir)
+  const filePath = await updateFactionJson(payload, values.faction as string, factionsDir, only)
 
   // Summary
   console.error(`// Source: ${source}`)

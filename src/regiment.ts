@@ -8,6 +8,14 @@ import type { Hero } from './data'
 
 export const isHeroUnit = (h: Hero): boolean => !!h.keywords?.includes('Hero')
 
+// Las manifestaciones y el faction terrain viven en el roster de heroes pero NO son
+// unidades de regimiento: tienen su propia UI (Manifestation Lore y Faction Terrain).
+// Aunque comparten el keyword de facción —y por eso encajarían en una regiment option
+// de keyword— nunca deben aparecer como candidatos a agregar a un regimiento.
+const NON_REGIMENT_KEYWORDS = ['manifestation', 'faction terrain']
+export const isRegimentUnit = (h: Hero): boolean =>
+  !h.keywords?.some((k) => NON_REGIMENT_KEYWORDS.includes(k.toLowerCase()))
+
 export interface RegimentOption {
   min: number | null
   max: number | null
@@ -132,11 +140,14 @@ export function leaderAllowsExtraHero(leader: Hero, roster: Hero[]): boolean {
  * - Con líder: unidades/héroes que cumplan las REGIMENT OPTIONS del líder.
  */
 export function eligibleForRegiment(roster: Hero[], leader: Hero | null): Hero[] {
-  if (!leader) return roster.filter(isHeroUnit)
+  if (!leader) return roster.filter((h) => isHeroUnit(h) && isRegimentUnit(h))
   const vocab = keywordVocab(roster)
   const opts = (leader.regimentOptions ?? []).map(parseRegimentOption)
   if (opts.length === 0) return [] // líder sin opciones: nada más entra
   return roster.filter(
-    (c) => c.name !== leader.name && opts.some((o) => optionAccepts(o, c, roster, vocab)),
+    (c) =>
+      c.name !== leader.name &&
+      isRegimentUnit(c) &&
+      opts.some((o) => optionAccepts(o, c, roster, vocab)),
   )
 }

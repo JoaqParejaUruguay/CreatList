@@ -1,73 +1,121 @@
-# React + TypeScript + Vite
+# BattleLists
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+PWA para armar listas de ejército de **Warhammer Age of Sigmar 4e**. Frontend en
+Vite + React + TypeScript (Tailwind v4, instalable/offline vía `vite-plugin-pwa`) con
+login y sincronización de listas por usuario contra un backend Express + MongoDB.
 
-Currently, two official plugins are available:
+## Arquitectura
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Frontend** (`src/`): SPA React. Las listas viven en IndexedDB (Dexie) como cache
+  reactiva. Al iniciar sesión se hidrata desde el servidor; cada cambio se sincroniza
+  de vuelta como snapshot (`src/sync.ts`). Mongo es la fuente de verdad.
+- **Backend** (`server/app.js`): app Express con auth JWT (`bcryptjs` + `jsonwebtoken`)
+  y estado por usuario en MongoDB. Reutilizable en dos modos:
+  - **Local**: `server/index.js` hace `app.listen()` (dev contra Mongo en Docker).
+  - **Serverless (Vercel)**: `api/index.js` exporta la app como Vercel Function.
+- La conexión a Mongo es lazy y se cachea para reusarse entre invocaciones serverless.
 
-## React Compiler
+## Desarrollo local
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Requisitos: Node 22+, y un MongoDB local. Si usás Docker:
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+docker run -d --name battlelists-mongo -p 27017:27017 mongo:7
+# (o reutilizá un contenedor existente: docker start <nombre>)
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Luego:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+cp .env.example .env      # ajustá los valores (ver abajo)
+npm run dev:all           # levanta API (3001) + Vite juntos
 ```
+
+- `npm run dev` — solo el frontend (Vite).
+- `npm run server` — solo la API.
+- `npm run dev:all` — ambos (con `concurrently`).
+- `npm run build` — `tsc -b && vite build`.
+- `npm run lint` — ESLint.
+
+En dev, Vite hace proxy de `/api` → `http://localhost:3001` (ver `vite.config.ts`).
+
+### Variables de entorno (`.env`, local)
+
+| Variable       | Ejemplo (local)                              | Descripción                                  |
+| -------------- | -------------------------------------------- | -------------------------------------------- |
+| `MONGODB_URI`  | `mongodb://localhost:27017/BattleLists`      | Conexión a Mongo. El nombre de la base sale del path. |
+| `JWT_SECRET`   | `<hex aleatorio de 32 bytes>`                | Secreto para firmar los JWT.                 |
+| `PORT`         | `3001`                                       | Puerto de la API local.                      |
+
+Generá un `JWT_SECRET`:
+
+```bash
+node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+```
+
+`.env` está en `.gitignore`: no se commitea.
+
+## Instalar como PWA en iPhone (12/13)
+
+Una vez desplegada en la URL de Vercel: abrir en **Safari** → botón **Compartir** →
+**Añadir a pantalla de inicio**. La app se instala con su ícono y arranca en pantalla
+completa (modo `standalone`), con launch screen para iPhone 12/13/14 (1170×2532).
+
+Los assets (íconos `pwa-*`, `maskable-icon-*`, `apple-touch-icon-*` y `apple-splash-*`)
+viven en `public/` y se regeneran desde `public/favicon.svg` con:
+
+```bash
+npm run generate-pwa-assets
+```
+
+## CI/CD (GitHub Actions → Vercel)
+
+El workflow `.github/workflows/ci.yml` corre en push y PR a `main`:
+
+1. **`ci`**: `npm ci` → lint → typecheck + build → **smoke test del backend** (levanta un
+   MongoDB efímero como service container, arranca el server y prueba register/login/state).
+2. **`deploy`**: solo en push a `main`, despliega a Vercel con la CLI
+   (`vercel pull` → `vercel build --prod` → `vercel deploy --prebuilt --prod`).
+
+### Secrets de GitHub (Settings → Secrets and variables → Actions)
+
+| Secret              | De dónde sale                                                        |
+| ------------------- | ------------------------------------------------------------------- |
+| `VERCEL_TOKEN`      | Vercel → Account Settings → Tokens → *Create Token*.                 |
+| `VERCEL_ORG_ID`     | Corré `vercel link` en el proyecto; queda en `.vercel/project.json`. |
+| `VERCEL_PROJECT_ID` | Idem (`.vercel/project.json`).                                       |
+
+> Tip: `npm i -g vercel && vercel link` en la carpeta del repo genera
+> `.vercel/project.json` con `orgId` y `projectId`. La carpeta `.vercel` se ignora.
+
+### Variables de entorno en Vercel (Project → Settings → Environment Variables)
+
+El backend serverless las necesita **en runtime** (no en build):
+
+| Variable      | Valor (producción)                                                  |
+| ------------- | ------------------------------------------------------------------- |
+| `MONGODB_URI` | Connection string de **MongoDB Atlas** (Vercel no llega a tu Mongo local). |
+| `JWT_SECRET`  | Un secreto distinto al de dev (hex aleatorio de 32 bytes).          |
+
+Crealas para el entorno *Production* (y *Preview* si querés deploys de PR).
+
+### MongoDB en producción
+
+Como Vercel corre serverless en la nube, **no** puede acceder al Mongo local de Docker.
+Usá un cluster gestionado (ej. **MongoDB Atlas**, free tier alcanza) y poné su connection
+string en `MONGODB_URI`. Acordate de permitir el acceso desde Vercel en Atlas
+(Network Access → `0.0.0.0/0`, o el rango de Vercel).
+
+---
+
+<details>
+<summary>Notas del template de Vite / ESLint type-aware</summary>
+
+Para reglas de lint con tipos, ver
+[typescript-eslint](https://typescript-eslint.io/) y reemplazar
+`tseslint.configs.recommended` por `recommendedTypeChecked` en `eslint.config.js`
+(requiere configurar `parserOptions.project`). Los scripts de scraping (`scripts/`)
+están excluidos del lint por ahora.
+
+</details>

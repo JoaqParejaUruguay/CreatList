@@ -16,11 +16,11 @@
       "meleeWeapons": [
         {
           "name": "Ripperdactyl’s Tearing Jaws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Charge (+1 Damage)",
             "Companion"
@@ -28,11 +28,11 @@
         },
         {
           "name": "Skyblade",
-          "atk": "4+",
+          "atk": 5,
           "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (Auto-wound)"
           ]
@@ -42,19 +42,20 @@
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Blot Toad Declare",
+          "abilityName": "Blot Toad",
+          "declare": "You receive 1 Blot Toad token for each **Ripperdactyl Chief** or **Ripperdactyl Riders** unit in your army, to a maximum of 3 tokens. Pick a number of enemy units equal to the number of **Blot Toads** you have to be the targets.",
           "effect": "Place a **Blot Toad** next to each target."
         },
         {
           "header": "Once Per Battle, Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Ripperdactyl Assault Effect",
+          "abilityName": "Ripperdactyl Assault",
           "effect": "Add 1 to the Attacks characteristic of **Moonstone Warspears** used by friendly **Ripperdactyl Riders** units wholly within 12\" of this unit for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Toad Rage Effect",
+          "abilityName": "Toad Rage",
           "effect": "Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**."
         }
       ],
@@ -87,22 +88,22 @@
       "meleeWeapons": [
         {
           "name": "Celestite Spear or Club",
-          "atk": "3+",
+          "atk": 4,
           "hit": "3+",
-          "wnd": "2",
+          "wnd": "3+",
           "rnd": 2,
-          "dmg": "",
+          "dmg": 2,
           "abilities": [
             "Charge (+1 Damage)"
           ]
         },
         {
           "name": "Aggradon’s Rending Bites and Striking Talons",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "2",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 2,
-          "dmg": "",
+          "dmg": 2,
           "abilities": [
             "Companion"
           ]
@@ -112,13 +113,14 @@
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Primal Rage Effect",
+          "abilityName": "Primal Rage",
           "effect": "This unit must use this ability each turn. If this unit used any FIGHT abilities this turn, place a **rage token** next to it, to a maximum of 3. If this unit did not use any FIGHT abilities this turn, remove all **rage tokens** it has. Add 1 to the Attacks characteristic of this unit’s Companion weapons for each **rage token** it has until the end of the next turn."
         },
         {
           "header": "Once Per Battle (Army), Any Combat Phase.",
           "phaseColor": "red",
-          "abilityName": "Alpha Roar Declare",
+          "abilityName": "Alpha Roar",
+          "declare": "Pick this unit and each friendly **Aggradon Lancers** unit wholly within 12\" of it to be the targets.",
           "effect": "Add 1 to the Attacks characteristic of the targets’ Companion weapons for the rest of the turn. In addition, place a **rage token** next to each target, to a maximum of 3 per unit."
         }
       ],
@@ -149,22 +151,22 @@
       "meleeWeapons": [
         {
           "name": "Terradon’s Razor-sharp Jaws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Companion"
           ]
         },
         {
           "name": "Skyblade",
-          "atk": "4+",
+          "atk": 5,
           "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (Auto-wound)"
           ]
@@ -174,13 +176,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Attack from on High Effect",
+          "abilityName": "Attack from on High",
           "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Chief’s Deadly Cargo Declare",
+          "abilityName": "Chief’s Deadly Cargo",
+          "declare": "Pick an enemy unit that this unit passed across this phase to be the target.",
           "effect": "Roll a dice and add 2 to the roll if this unit is within the combat ranges of any friendly **Terradon Riders** units. On a 5+: Inflict D3 mortal damage on the target. If any damage points are allocated by this ability and the target does not have Fly, the target cannot use RUN abilities until the start of your next turn."
         }
       ],
@@ -213,24 +216,24 @@
       "meleeWeapons": [
         {
           "name": "Celestite Warclub",
-          "atk": "3+",
+          "atk": 4,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
         }
       ],
       "abilities": [
         {
           "header": "Reaction: You declared a SPELL ability for a friendly SERAPHON WIZARD wholly within 12\" of this unit",
           "phaseColor": "navy",
-          "abilityName": "Celestial Conduit Effect",
+          "abilityName": "Celestial Conduit",
           "effect": "If that spell is successfully cast, for the rest of the turn, add 3 to the control scores of friendly SERAPHON units while they are wholly within 12\" of this unit."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Revivifying Energies Effect",
+          "abilityName": "Revivifying Energies",
           "effect": "Friendly SERAPHON INFANTRY units have WARD (6+) while they are wholly within 12\" of this unit. If a unit already has WARD (6+), it has WARD (5+) instead."
         }
       ],
@@ -260,24 +263,24 @@
       "meleeWeapons": [
         {
           "name": "Relic Celestite Weapon",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
         }
       ],
       "abilities": [
         {
           "header": "Once Per Battle, Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Wrath of the Seraphon Effect",
+          "abilityName": "Wrath of the Seraphon",
           "effect": "For the rest of the turn, add 1 to wound rolls for combat attacks made by friendly SAURUS INFANTRY units while they are wholly within 12\" of this unit."
         },
         {
           "header": "Reaction: You declared a FIGHT ability for this unit",
           "phaseColor": "navy",
-          "abilityName": "Predatory Exemplar Effect",
+          "abilityName": "Predatory Exemplar",
           "effect": "Pick a friendly non-HERO SAURUS INFANTRY unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
         }
       ],
@@ -308,18 +311,19 @@
       "meleeWeapons": [
         {
           "name": "Serpent Staff",
-          "atk": "4+",
+          "atk": 3,
           "hit": "4+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": ""
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Serpent Staff Declare",
+          "abilityName": "Serpent Staff",
+          "declare": "Pick a visible friendly SERAPHON unit wholly within 18\" of this unit to be the target.",
           "effect": "Roll a dice. On a 2+, the target’s melee weapons have Crit (Auto-wound) until the start of your next turn."
         }
       ],
@@ -353,30 +357,32 @@
       "meleeWeapons": [
         {
           "name": "Astromancer’s Staff",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": ""
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Once Per Battle (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Scry the Stars Effect",
+          "abilityName": "Scry the Stars",
           "effect": "Roll a number of dice equal to the current battle round number. For each 3+, pick a friendly SERAPHON unit wholly within 18\" of this unit. That unit has WARD (5+) until the start of your next turn."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Celestial Doom Declare",
+          "abilityName": "Celestial Doom",
+          "declare": "Pick a visible enemy unit within 18\" to be the target, then make a casting roll of 2D6.",
           "effect": "Ward rolls cannot be made for the target for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Celestial Doom Declare",
+          "abilityName": "Celestial Doom",
+          "declare": "Pick a visible enemy unit within 18\" to be the target, then make a casting roll of 2D6.",
           "effect": "Ward rolls cannot be made for the target for the rest of the turn."
         }
       ],
@@ -411,11 +417,11 @@
       "meleeWeapons": [
         {
           "name": "Azure Lightning",
-          "atk": "3+",
+          "atk": 6,
           "hit": "3+",
-          "wnd": "1",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -425,31 +431,35 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Masters of Order Effect",
+          "abilityName": "Masters of Order",
           "effect": "Add 1 to casting rolls for this unit. In addition, this unit can use an UNBIND ability if an enemy WIZARD anywhere on the battlefield uses a SPELL ability instead of an enemy WIZARD within 30\" of this unit, and when using the ‘Banish Manifestation’ ability, this unit can pick a manifestation anywhere on the battlefield instead of within 30\" of it."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Celestial Equilibrium Declare",
+          "abilityName": "Celestial Equilibrium",
+          "declare": "Make a casting roll of 2D6.",
           "effect": "For the rest of the turn, add 1 to casting rolls made for other friendly SERAPHON WIZARDS while they are wholly within 12\" of this unit."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Celestial Equilibrium Declare",
+          "abilityName": "Celestial Equilibrium",
+          "declare": "Make a casting roll of 2D6.",
           "effect": "For the rest of the turn, add 1 to casting rolls made for other friendly SERAPHON WIZARDS while they are wholly within 12\" of this unit."
         },
         {
           "header": "Once Per Turn, Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Arcane Vassal Declare",
+          "abilityName": "Arcane Vassal",
+          "declare": "Pick a friendly SKINK WIZARD wholly within 18\" of this unit to be the target.",
           "effect": "Measure the range and visibility of the next SPELL ability used by this unit this phase from the target instead of from this unit. The target is treated as the caster for the purpose of other abilities or spell effects, such as ‘Unbind’ or ‘The Earth Trembles’."
         },
         {
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Celestial Reinforcements Declare",
+          "abilityName": "Celestial Reinforcements",
+          "declare": "Pick a friendly SERAPHON unit that started the battle with 3 or more models and that has been destroyed to be the target.",
           "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of this unit and more than 9\" from all enemy units."
         }
       ],
@@ -483,30 +493,31 @@
       "meleeWeapons": [
         {
           "name": "Celestite Weapons",
-          "atk": "3+",
+          "atk": 3,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Starspawned Effect",
+          "abilityName": "Starspawned",
           "effect": "Ignore the first damage point that would be allocated to friendly SAURUS and KROXIGOR units each phase while they are wholly within 12\" of this unit."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Scaled Protectors Effect",
+          "abilityName": "Scaled Protectors",
           "effect": "Ignore negative and positive modiers to save rolls for this unit."
         },
         {
           "header": "Once Per Turn(Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Venomite Swarm Declare",
+          "abilityName": "Venomite Swarm",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "If this unit’s **Venomites** token is on the battleeld, roll a D3. On a 1, remove this unit’s **Venomites** token from the battleeld. On a 2+, inict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -586,31 +597,31 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 2."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Spearhead of the Charge Effect",
+          "abilityName": "Spearhead of the Charge",
           "effect": "If this unit charged this turn, add 1 to charge rolls for friendly SAURUS units while they are wholly within 18\" of this unit for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Terror Effect",
+          "abilityName": "Terror",
           "effect": "Subtract 2 from the control scores of enemy units while they are in combat with this unit."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Blood Frenzy Effect",
+          "abilityName": "Blood Frenzy",
           "effect": "If this unit is in combat with any damaged enemy MONSTERS, roll a dice. On a 3+, this unit has STRIKE-FIRST for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Blood Frenzy Effect",
+          "abilityName": "Blood Frenzy",
           "effect": "If this unit is in combat with any damaged enemy MONSTERS, roll a dice. On a 3+, this unit has STRIKE-FIRST for the rest of the turn."
         }
       ],
@@ -641,30 +652,30 @@
       "meleeWeapons": [
         {
           "name": "Carnosaur’s Massive Jaws",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "2",
-          "rnd": 3,
-          "dmg": "",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
           "abilities": [
             "Companion"
           ]
         },
         {
           "name": "Relic Celestite Weapon",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
         },
         {
           "name": "Carnosaur’s Clawed Forelimbs",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 3,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
           "abilities": [
             "Companion"
           ]
@@ -674,25 +685,27 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 2."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Maim and Tear Declare",
+          "abilityName": "Maim and Tear",
+          "declare": "Pick an enemy HERO in combat with this unit to be the target.",
           "effect": "Roll a number of dice equal to the number of damage points the target has. For each 5+, inflict 1 mortal damage on the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Maim and Tear Declare",
+          "abilityName": "Maim and Tear",
+          "declare": "Pick an enemy HERO in combat with this unit to be the target.",
           "effect": "Roll a number of dice equal to the number of damage points the target has. For each 5+, inflict 1 mortal damage on the target."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Terror Effect",
+          "abilityName": "Terror",
           "effect": "Subtract 2 from the control scores of enemy units while they are in combat with this unit."
         }
       ],
@@ -773,31 +786,33 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Troglodon’s Jaws** is 2."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Noxious Roar Declare",
+          "abilityName": "Noxious Roar",
+          "declare": "Pick up to 3 enemy units in combat with this unit to be the targets.",
           "effect": "Roll a dice for each target. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Noxious Roar Declare",
+          "abilityName": "Noxious Roar",
+          "declare": "Pick up to 3 enemy units in combat with this unit to be the targets.",
           "effect": "Roll a dice for each target. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Terror Effect",
+          "abilityName": "Terror",
           "effect": "Subtract 2 from the control scores of enemy units while they are in combat with this unit."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Troglodon Regeneration Effect",
+          "abilityName": "Troglodon Regeneration",
           "effect": "**Heal (D3)** this unit."
         }
       ],
@@ -893,25 +908,27 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Jaws** is 4."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Crushing Stomps Declare",
+          "abilityName": "Crushing Stomps",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Add 2 to the amount of mortal damage inflicted, if any, if this unit charged this turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Crushing Stomps Declare",
+          "abilityName": "Crushing Stomps",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Add 2 to the amount of mortal damage inflicted, if any, if this unit charged this turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Skink Coordination Effect",
+          "abilityName": "Skink Coordination",
           "effect": "If a friendly non-MONSTER SKINK unit uses the ‘Redeploy’ command while it is wholly within 18\" of this unit, no command points are spent."
         }
       ],
@@ -944,33 +961,33 @@
       "meleeWeapons": [
         {
           "name": "Sunstone Spear and Sunbolt Gauntlet",
-          "atk": "3+",
+          "atk": 6,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Charge (+1 Damage)"
           ]
         },
         {
           "name": "Carnosaur’s Massive Jaws",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "2",
-          "rnd": 4,
-          "dmg": "",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 4,
           "abilities": [
             "Companion"
           ]
         },
         {
           "name": "Carnosaur’s Clawed Forelimbs",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 3,
-          "dmg": "",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
           "abilities": [
             "Companion"
           ]
@@ -980,31 +997,33 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 2."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Frenzied by Blood Effect",
+          "abilityName": "Frenzied by Blood",
           "effect": "Add 1 to the Damage characteristic of this unit’s Companion weapons while it is within 6\" of any damaged enemy units or while it is within 6\" of any enemy units that had any models slain in the same turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Alpha Predator Effect",
+          "abilityName": "Alpha Predator",
           "effect": "Friendly **Aggradon Lancers** do not lose **rage tokens** at the end of the turn while they are wholly within 12\" of this unit."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Thunderous Roar Declare",
+          "abilityName": "Thunderous Roar",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Thunderous Roar Declare",
+          "abilityName": "Thunderous Roar",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn."
         }
       ],
@@ -1063,31 +1082,34 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Supreme Master of Order Effect",
+          "abilityName": "Supreme Master of Order",
           "effect": "Add 2 to casting rolls, and add 1 to unbinding rolls and banishment rolls for this unit. In addition, this unit can use an UNBIND ability if an enemy WIZARD anywhere on the battlefield uses a SPELL ability instead of an enemy WIZARD within 30\" of this unit, and when using the ‘Banish Manifestation’ ability, this unit can pick a manifestation anywhere on the battlefield instead of within 30\" of it."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Dead for Innumerable Ages Effect",
+          "abilityName": "Dead for Innumerable Ages",
           "effect": "This unit must use this ability each turn while it is damaged. Roll 3D6 and add the number of damage points this unit has to the roll. On a 20+, this unit is destroyed. Otherwise, **Heal (18)** this unit."
         },
         {
           "header": "Once Per Turn, Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Arcane Vassal Declare",
+          "abilityName": "Arcane Vassal",
+          "declare": "Pick a friendly SKINK WIZARD wholly within 18\" of this unit to be the target.",
           "effect": "Measure the range and visibility of the next SPELL ability used by this unit this phase. The target is treated as the caster for the purpose of other abilities or spell effects, such as ‘Unbind’ or ‘The Earth Trembles’."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Celestial Deliverance Declare",
+          "abilityName": "Celestial Deliverance",
+          "declare": "This unit can cast this spell more than once per phase. Pick up to 3 different visible enemy units within 18\" of this unit to be the targets, then make a casting roll of 2D6.",
           "effect": "Inflict D3 mortal damage on each target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Celestial Deliverance Declare",
+          "abilityName": "Celestial Deliverance",
+          "declare": "This unit can cast this spell more than once per phase. Pick up to 3 different visible enemy units within 18\" of this unit to be the targets, then make a casting roll of 2D6.",
           "effect": "Inflict D3 mortal damage on each target."
         }
       ],
@@ -1162,13 +1184,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Sun Acolytes Effect",
+          "abilityName": "Sun Acolytes",
           "effect": "This unit has a crew of 3 **Sun Acolytes** that are tokens. Add 1 to this unit’s control score for each **Sun Acolyte** it has. If this unit has no **Sun Acolytes**, it has a maximum control score of 1 for the rest of the battle. Each time you make an unmodified save roll of 1 for this unit, remove 1 of its **Sun Acolytes** from the battlefield after the ATTACK ability has been resolved (the damage point is still inflicted)."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Acid-Fuelled Flame Effect",
+          "abilityName": "Acid-Fuelled Flame",
           "effect": "Each time this unit uses a SHOOT ability, you must pick either its **Glob of Flame Acid** or its **Stream of Fire** ranged weapon. In addition, after resolving shooting attacks made with this unit’s **Glob of Flame Acid**, if any damage points were allocated to an enemy unit by those attacks, subtract 1 from save rolls for that enemy unit for the rest of the turn."
         }
       ],
@@ -1194,11 +1216,11 @@
       "meleeWeapons": [
         {
           "name": "Snapping Beaks",
-          "atk": "4+",
+          "atk": 3,
           "hit": "4+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Companion"
           ]
@@ -1208,13 +1230,14 @@
         {
           "header": "Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Nerve-Shredding Screeches Declare",
+          "abilityName": "Nerve-Shredding Screeches",
+          "declare": "Pick an enemy unit within 10\" of this unit to be the target.",
           "effect": "Roll a D3. If the roll exceeds the target’s Control characteristic, the target cannot use commands for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Beast Effect",
+          "abilityName": "Beast",
           "effect": "This unit has a maximum control score of 1."
         }
       ],
@@ -1240,11 +1263,11 @@
       "meleeWeapons": [
         {
           "name": "Celestite Spear and Club",
-          "atk": "3+",
+          "atk": 3,
           "hit": "3+",
-          "wnd": "1",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Charge (+1 Damage)",
             "Anti-MONSTER (+1 Rend)"
@@ -1252,11 +1275,11 @@
         },
         {
           "name": "Aggradon’s Rending Bites and Striking Talons",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "2",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 2,
-          "dmg": "",
+          "dmg": 2,
           "abilities": [
             "Companion"
           ]
@@ -1266,7 +1289,7 @@
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Primal Rage Effect",
+          "abilityName": "Primal Rage",
           "effect": "This unit must use this ability each turn. If this unit used any FIGHT abilities this turn, place a **rage token** next to it, to a maximum of 3. If this unit did not use any FIGHT abilities this turn, remove all **rage tokens** it has. Add 1 to the Attacks characteristic of this unit’s Companion weapons for each **rage token** it has until the end of the next turn."
         }
       ],
@@ -1295,22 +1318,22 @@
       "meleeWeapons": [
         {
           "name": "Tepok Lance",
-          "atk": "4+",
+          "atk": 3,
           "hit": "4+",
-          "wnd": "1",
+          "wnd": "4+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Charge (+1 Damage)"
           ]
         },
         {
           "name": "Raptadon’s Serrated Fangs",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Companion"
           ]
@@ -1320,7 +1343,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Cold-Blooded Unity Effect",
+          "abilityName": "Cold-Blooded Unity",
           "effect": "Add 1 to hit rolls for this unit’s combat attacks if they target an enemy unit that was targeted by shooting attacks made by a friendly **Raptadon Hunters** unit in the same turn."
         }
       ],
@@ -1382,7 +1405,8 @@
         {
           "header": "Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Deadly Cohesion Declare",
+          "abilityName": "Deadly Cohesion",
+          "declare": "If this unit is not in combat, pick a friendly **Raptadon Chargers** unit that charged this turn and is within 12\" of this unit to be the target.",
           "effect": "This unit can use a SHOOT ability as if it were your shooting phase. It must target a visible enemy unit in combat with the target."
         }
       ],
@@ -1411,11 +1435,11 @@
       "meleeWeapons": [
         {
           "name": "Ripperdactyl’s Tearing Jaws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Charge (+1 Damage)",
             "Companion"
@@ -1423,11 +1447,11 @@
         },
         {
           "name": "Moonstone Warspear",
-          "atk": "4+",
+          "atk": 2,
           "hit": "4+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Anti-CAVALRY (+1 Rend)"
           ]
@@ -1437,19 +1461,20 @@
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Blot Toad Declare",
+          "abilityName": "Blot Toad",
+          "declare": "You receive 1 **Blot Toad** token for each **Ripperdactyl Chief** or **Ripperdactyl Riders** unit in your army, to a maximum of 3 tokens. Pick a number of enemy units equal to the number of **Blot Toads** you have to be the targets.",
           "effect": "Place a **Blot Toad** next to each target."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Toad Rage Effect",
+          "abilityName": "Toad Rage",
           "effect": "Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Dispersed Formation Effect",
+          "abilityName": "Dispersed Formation",
           "effect": "This unit has a coherency range of 2\"."
         }
       ],
@@ -1477,22 +1502,22 @@
       "meleeWeapons": [
         {
           "name": "Moonstone Warspear",
-          "atk": "4+",
+          "atk": 2,
           "hit": "4+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Anti-CAVALRY (+1 Rend)"
           ]
         },
         {
           "name": "Ripperdactyl’s Tearing Jaws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Charge (+1 Damage)",
             "Companion"
@@ -1503,19 +1528,20 @@
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Blot Toad Declare",
+          "abilityName": "Blot Toad",
+          "declare": "You receive 1 **Blot Toad** token for each **Ripperdactyl Chief** or **Ripperdactyl Riders** unit in your army, to a maximum of 3 tokens. Pick a number of enemy units equal to the number of **Blot Toads** you have to be the targets.",
           "effect": "Place a **Blot Toad** next to each target."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Toad Rage Effect",
+          "abilityName": "Toad Rage",
           "effect": "Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Dispersed Formation Effect",
+          "abilityName": "Dispersed Formation",
           "effect": "This unit has a coherency range of 2\"."
         }
       ],
@@ -1571,19 +1597,20 @@
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Deadly Cargo Declare",
+          "abilityName": "Deadly Cargo",
+          "declare": "Pick an enemy unit that this unit passed across this phase to be the target.",
           "effect": "Roll a dice for each model in this unit, and add 2 to each roll if this unit is within the combat ranges of any friendly **Terradon Chief** units. For each 5+: Inflict 1 mortal damage on the target.If any damage points are allocated by this ability and the target does not have Fly, the target cannot use RUN abilities until the start of your next turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Attack from on High Effect",
+          "abilityName": "Attack from on High",
           "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Dispersed Formation Effect",
+          "abilityName": "Dispersed Formation",
           "effect": "This unit has a coherency range of 2\"."
         }
       ],
@@ -1639,19 +1666,20 @@
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Deadly Cargo Declare",
+          "abilityName": "Deadly Cargo",
+          "declare": "Pick an enemy unit that this unit passed across this phase to be the target.",
           "effect": "Roll a dice for each model in this unit, and add 2 to each roll if this unit is within the combat ranges of any friendly **Terradon Chief** units. For each 5+: Inflict 1 mortal damage on the target.If any damage points are allocated by this ability and the target does not have Fly, the target cannot use RUN abilities until the start of your next turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Attack from on High Effect",
+          "abilityName": "Attack from on High",
           "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Dispersed Formation Effect",
+          "abilityName": "Dispersed Formation",
           "effect": "This unit has a coherency range of 2\"."
         }
       ],
@@ -1703,25 +1731,29 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Hidden Hunters Declare",
+          "abilityName": "Hidden Hunters",
+          "declare": "Pick this unit if it has not been deployed.",
           "effect": "Set up this unit in reserve **in ambush**. It has now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Hidden Hunters Declare",
+          "abilityName": "Hidden Hunters",
+          "declare": "Pick this unit if it has not been deployed.",
           "effect": "Set up this unit in reserve **in ambush**. It has now been deployed."
         },
         {
           "header": "Any Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Star-Venom Declare",
+          "abilityName": "Star-Venom",
+          "declare": "Pick an enemy unit that had any damage points allocated to it this turn by attacks made with this unit’s **Dartpipe** to be the target.",
           "effect": "Roll a dice. On a 2+, subtract 1 from wound rolls for the target’s combat attacks for the rest of the turn."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Chameleon Ambush Declare",
+          "abilityName": "Chameleon Ambush",
+          "declare": "Pick this unit if it is **in ambush**.",
           "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units."
         }
       ],
@@ -1788,25 +1820,29 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Hidden Hunters Declare",
+          "abilityName": "Hidden Hunters",
+          "declare": "Pick this unit if it has not been deployed.",
           "effect": "Set up this unit in reserve **in ambush**. It has now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Hidden Hunters Declare",
+          "abilityName": "Hidden Hunters",
+          "declare": "Pick this unit if it has not been deployed.",
           "effect": "Set up this unit in reserve **in ambush**. It has now been deployed."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Chameleon Ambush Declare",
+          "abilityName": "Chameleon Ambush",
+          "declare": "Pick this unit if it is **in ambush**.",
           "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units."
         },
         {
           "header": "Any Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Starstone Bolas Declare",
+          "abilityName": "Starstone Bolas",
+          "declare": "Pick an enemy unit that was targeted by this unit’s **Starstone Bolas** this turn to be the target.",
           "effect": "Roll a dice. On a 3+, until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1."
         }
       ],
@@ -1835,22 +1871,22 @@
       "meleeWeapons": [
         {
           "name": "Drakebite Maul",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Anti-INFANTRY (+1 Rend)"
           ]
         },
         {
           "name": "Moonstone Hammer",
-          "atk": "3+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 3,
-          "dmg": "",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
           "abilities": [
             "Anti-INFANTRY (+1 Rend)"
           ]
@@ -1860,7 +1896,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Brutal Blows Effect",
+          "abilityName": "Brutal Blows",
           "effect": "Add 1 to the Damage characteristic of this unit’s melee weapons for attacks that target an enemy unit that has 10 or more models."
         }
       ],
@@ -1886,22 +1922,22 @@
       "meleeWeapons": [
         {
           "name": "Starfang Warpick",
-          "atk": "3+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 3,
-          "dmg": "",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
           "abilities": [
             "Anti-MONSTER (+1 Rend)"
           ]
         },
         {
           "name": "Drakefang Warpick",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Anti-MONSTER (+1 Rend)"
           ]
@@ -1911,13 +1947,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Spawn of Sotek Effect",
+          "abilityName": "Spawn of Sotek",
           "effect": "Add 1 to the Damage characteristic of this unit’s melee weapons while this unit is wholly within 12\" of any friendly SKINK INFANTRY or SKINK CAVALRY units in combat."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Heavy-Scaled Skin Effect",
+          "abilityName": "Heavy-Scaled Skin",
           "effect": "Subtract 1 from the Rend characteristic of ranged weapons used for shooting attacks that target this unit."
         }
       ],
@@ -1943,18 +1979,18 @@
       "meleeWeapons": [
         {
           "name": "Celestite Polearm",
-          "atk": "3+",
+          "atk": 3,
           "hit": "3+",
-          "wnd": "1",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": ""
+          "dmg": 1
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Selfless Protectors Effect",
+          "abilityName": "Selfless Protectors",
           "effect": "While any friendly SLANN units are within this unit’s combat range, both this unit and those SLANN units have WARD (5+)."
         }
       ],
@@ -1983,18 +2019,18 @@
       "meleeWeapons": [
         {
           "name": "Celestite Weapon",
-          "atk": "3+",
+          "atk": 2,
           "hit": "3+",
-          "wnd": "1",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": ""
+          "dmg": 1
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Ordered Cohorts Effect",
+          "abilityName": "Ordered Cohorts",
           "effect": "Add 1 to save rolls for this unit while each model in this unit is contesting an objective you control."
         }
       ],
@@ -2048,7 +2084,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Swift and Nimble Effect",
+          "abilityName": "Swift and Nimble",
           "effect": "When this unit uses the ‘Redeploy’ command, when determining the distance this unit can move, you can roll 2 dice instead of 1 and pick either result."
         }
       ],
@@ -2074,32 +2110,33 @@
       "meleeWeapons": [
         {
           "name": "Celestite Weapon",
-          "atk": "3+",
+          "atk": 2,
           "hit": "3+",
-          "wnd": "1",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": ""
+          "dmg": 1
         },
         {
           "name": "Relic Celestite Warmace",
-          "atk": "3+",
+          "atk": 4,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 3,
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 3
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Scaled Protectors Effect",
+          "abilityName": "Scaled Protectors",
           "effect": "While this unit’s **Kro-Jax** is on the battlefield, ignore the first damage point that would be allocated to this unit in each phase."
         },
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Venomite Swarm Declare",
+          "abilityName": "Venomite Swarm",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "This unit’s **Sotek’s Venomites** is a token. If this unit’s **Sotek’s Venomites** is on the battlefield, roll a D3. On a 1, remove this unit’s **Sotek’s Venomites** from the battlefield. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -2111,8 +2148,8 @@
         "Saurus"
       ],
       "art": "/heroes/the-jaws-of-itzl.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "the-starblood-stalkers",
@@ -2126,38 +2163,39 @@
       "meleeWeapons": [
         {
           "name": "Starblood Weapons",
-          "atk": "4+",
-          "hit": "5+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": ""
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
         },
         {
           "name": "Relic Celestite Weapon",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Klaq-Trok Effect",
+          "abilityName": "Klaq-Trok",
           "effect": "While this unit’s **Klaq-Trok** is on the battlefield, ignore the first damage point that would be allocated to this unit each phase."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Kixi-Taka the Diviner Effect",
+          "abilityName": "Kixi-Taka the Diviner",
           "effect": "While this unit’s **Kixi-Taka, the Diviner**, is on the battlefield, it has WIZARD (1)."
         },
         {
           "header": "Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Otapatl’s Dartpipe Declare",
+          "abilityName": "Otapatl’s Dartpipe",
+          "declare": "If this unit’s **Otapatl** is on the battlefield, pick a visible enemy unit within 18\" of this unit to be the target.",
           "effect": "Roll a dice. On a 4+, inflict 1 mortal damage on the target."
         }
       ],
@@ -2171,8 +2209,8 @@
         "Saurus"
       ],
       "art": "/heroes/the-starblood-stalkers.webp",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "bastiladon-with-ark-of-sotek",
@@ -2227,13 +2265,15 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Ark of Sotek Declare",
+          "abilityName": "Ark of Sotek",
+          "declare": "Pick up to 3 different enemy units within 9\" of this unit to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Ark of Sotek Declare",
+          "abilityName": "Ark of Sotek",
+          "declare": "Pick up to 3 different enemy units within 9\" of this unit to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -2299,13 +2339,15 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Tail Swipe Declare",
+          "abilityName": "Tail Swipe",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a dice for each model in the target unit, to a maximum of 8. For each 5+, inflict 1 mortal damage on the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Tail Swipe Declare",
+          "abilityName": "Tail Swipe",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a dice for each model in the target unit, to a maximum of 8. For each 5+, inflict 1 mortal damage on the target."
         }
       ],
@@ -2360,25 +2402,28 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Jaws** is 4."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Crest of Horns Declare",
+          "abilityName": "Crest of Horns",
+          "declare": "Pick an enemy unit that charged this turn and is in combat with this unit to be the target.",
           "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll.Add 1 to save rolls for attacks made by that enemy unit that target this unit for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Crest of Horns Declare",
+          "abilityName": "Crest of Horns",
+          "declare": "Pick an enemy unit that charged this turn and is in combat with this unit to be the target.",
           "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll.Add 1 to save rolls for attacks made by that enemy unit that target this unit for the rest of the turn."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Cosmic Engine Declare",
+          "abilityName": "Cosmic Engine",
+          "declare": "Pick if this unit will harness or reserve the power of its cosmic engine.",
           "effect": "If it will reserve the power, place a **cosmic power token** next to this unit. If it will harness the power, roll a dice and add the number of **cosmic power tokens** this unit has to the roll. Then, remove all **cosmic power tokens** this unit has and pick 1 of the following effects (if possible). **Healing Light**: On a 3+, you can **Heal (D3)** all friendly SERAPHON units wholly within 12\" of this unit. **Starlight Summons:** On a 5+, you can pick up to 3 friendly SERAPHON units wholly within 12\" of this unit. Return 1 slain model to each unit. **Time Slows:** On a 6+, you can pick up to 3 friendly SERAPHON units wholly within 12\" of this unit. Those units have STRIKE-FIRST for the rest of the turn."
         }
       ],
@@ -2458,19 +2503,21 @@
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Unstoppable Stampede Declare",
+          "abilityName": "Unstoppable Stampede",
+          "declare": "If this unit charged this phase, pick an enemy INFANTRY unit in combat with it to be the target.",
           "effect": "Inflict D3 mortal damage on the target. Then, this unit can move 2D6\". This unit can pass through models in the target unit but must end that move in combat."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Unstoppable Stampede Declare",
+          "abilityName": "Unstoppable Stampede",
+          "declare": "If this unit charged this phase, pick an enemy INFANTRY unit in combat with it to be the target.",
           "effect": "Inflict D3 mortal damage on the target. Then, this unit can move 2D6\". This unit can pass through models in the target unit but must end that move in combat."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Jaws** is 4."
         }
       ],
@@ -2496,13 +2543,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Fierce Guardians Effect",
+          "abilityName": "Fierce Guardians",
           "effect": "Add 1 to hit rolls for combat attacks made by friendly SAURUS or KROXIGOR units that target an enemy unit while that enemy unit is within 9\" of this terrain feature."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Power Unleashed Declare",
+          "abilityName": "Power Unleashed",
+          "declare": "If there are any friendly SERAPHON WIZARDS within 3\" of this terrain feature, pick another terrain feature within 24\" of this terrain feature, then pick up to 3 enemy units within 3\" of that terrain feature to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If that terrain feature has a Health characteristic, inflict D3 mortal damage on it."
         }
       ],
@@ -2522,7 +2570,7 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Hunt of the Bloodthirsty Shiver Effect",
+          "abilityName": "Hunt of the Bloodthirsty Shiver",
           "effect": "If both units in this Regiment of Renown are within each other’s combat range, pick 1 of the following effects to apply until the start of your next turn: **Evasive Approach:** While both units in this Regiment of Renown are within each other’s combat range, subtract 1 from hit rolls for attacks that target them. **Ferocious Attack:** While both units in this Regiment of Renown are within each other’s combat range, their **Allopex’s Ferocious Bites** have Crit (2 Hits)."
         }
       ],
@@ -2537,19 +2585,19 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "abilityName": "Dead Cunning, for a Gargant",
           "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "abilityName": "Dead Cunning, for a Gargant",
           "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**timberrrrr!** Effect",
+          "abilityName": "Timberrrrr!",
           "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
         }
       ],
@@ -2564,13 +2612,14 @@
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Blinding Charge Declare",
+          "abilityName": "Blinding Charge",
+          "declare": "Pick a unit in this Regiment of Renown that charged this turn. Then, pick an enemy INFANTRY unit within 1\" of that unit to be the target.",
           "effect": "For the rest of the turn, ignore positive modifiers to save rolls for the target."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Masters of All Terrain Effect",
+          "abilityName": "Masters of All Terrain",
           "effect": "Ignore negative modifiers to run rolls and charge rolls for units in this Regiment of Renown and to their Move characteristic."
         }
       ],
@@ -2585,31 +2634,34 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Cruising Into Position Declare",
+          "abilityName": "Cruising Into Position",
+          "declare": "Pick all units in this Regiment of Renown that have not been deployed.",
           "effect": "Set up all of those units in reserve plying the winds. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Cruising Into Position Declare",
+          "abilityName": "Cruising Into Position",
+          "declare": "Pick all units in this Regiment of Renown that have not been deployed.",
           "effect": "Set up all of those units in reserve plying the winds. They have now been deployed."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "You Call It Yours, I Call It Mine Effect",
+          "abilityName": "You Call It Yours, I Call It Mine",
           "effect": "Add 1 to hit rolls and wound rolls for shooting attacks made by units in this Regiment of Renown that target an enemy unit that is within 6\" of an enemy unit that has an enhancement."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Daredevil Deployment Declare",
+          "abilityName": "Daredevil Deployment",
+          "declare": "Pick the **Arkanaut Frigate** in this Regiment of Renown to use this ability if it is plying the winds.",
           "effect": "Set up the **Arkanaut Frigate** anywhere on the battlefield more than 9\" from all enemy units. Then, set up all other units in this Regiment of Renown wholly within 6\" of the **Arkanaut Frigate** and more than 9\" from all enemy units."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "The Good Ship Aelsling Effect",
+          "abilityName": "The Good Ship Aelsling",
           "effect": "The Aelsling in this Regiment of Renown has a Health characteristic of 17 instead of 14."
         }
       ],
@@ -2624,13 +2676,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Bitter Roots Effect",
+          "abilityName": "Bitter Roots",
           "effect": "If they do not otherwise have one, terrain features have a friendly **overgrown token** while they are contested by a **Spite-Revenants** unit in this Regiment of Renown."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Concealed in the Shadows Effect",
+          "abilityName": "Concealed in the Shadows",
           "effect": "While they are wholly within 3\" of a terrain feature, the **Spite-Revenants** units in this Regiment of Renown are not visible to enemy units more than 12\" away from them."
         }
       ],
@@ -2645,13 +2697,14 @@
         {
           "header": "Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Gossamid Champion Declare",
+          "abilityName": "Gossamid Champion",
+          "declare": "Pick the **Arch-Revenant** in this Regiment of Renown to use this ability, the pick a visible enemy unit within 12\" of them to be the target.",
           "effect": "Until the start of your next turn, subtract X from charge rolls for the target, where X is the number of damage points allocated to the target this phase by shooting attacks made by the **Gossamid Archers** unit in the Regiment of Renown, to a maximum of 6."
         },
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Flight of the Zephyrspites Effect",
+          "abilityName": "Flight of the Zephyrspites",
           "effect": "If both units in this Regiment of Renown are within each other’s combat range and neither unit is in combat, roll a dice. On a 3+, remove both units from the battlefield, then set them up again within each other’s combat range, wholly within 3\" of a terrain feature and more than 9\" from all enemy units."
         }
       ],
@@ -2666,25 +2719,29 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "An Eye for Loot Declare",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "An Eye for Loot Declare",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Swoop in Declare",
+          "abilityName": "Swoop in",
+          "declare": "Pick the **Grundstok Gunhauler** in this Regiment of Renown to use this ability if it is **studying the battlefield**.",
           "effect": "Set up the **Grundstok Gunhauler** on the battlefield more than 6\" from all enemy units that have an artefact of power and more than 9\" from all other enemy units. Then, set up all other units in this Regiment of Renown wholly within 3\" of the **Grundstok Gunhauler** and more than 6\" from all enemy units."
         },
         {
           "header": "Once Per Turn (Army), Your Combat Phase",
           "phaseColor": "red",
-          "abilityName": "What’s Yours Is Mine Declare",
+          "abilityName": "What’s Yours Is Mine",
+          "declare": "Pick an enemy unit in combat with a unit in this Regiment of Renown to be the target. Then, pick an artefact of power the target has.",
           "effect": "Roll a dice. Add 1 to the roll for each unit in this Regiment of Renown that is in combat with the target. On a 6+, the target no longer has that artefact of power."
         }
       ],
@@ -2698,13 +2755,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Stronger Together Effect",
+          "abilityName": "Stronger Together",
           "effect": "While each unit in this Regiment of Renown is wholly within 6\" of each other unit in this Regiment of Renown, add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Waters of the Everspring Effect",
+          "abilityName": "Waters of the Everspring",
           "effect": "**Heal (1)** each unit in this Regiment of Renown."
         }
       ],
@@ -2719,7 +2776,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Fierce Competition Effect",
+          "abilityName": "Fierce Competition",
           "effect": "Each time a unit in this Regiment of Renown uses an ability and any enemy models were slain by that ability, after that ability has been resolved, the unit that used that ability is **pre-eminent** and the other unit in this Regiment of Renown is **overlooked**. Weapons used by an **overlooked** unit in this Regiment of Renown have **Crit**** (Auto-wound)**."
         }
       ],
@@ -2743,42 +2800,47 @@
       "meleeWeapons": [
         {
           "name": "The Trickster’s Staff",
-          "atk": "3+",
+          "atk": 3,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Masked in Plain Sight Declare",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
           "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Masked in Plain Sight Declare",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
           "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
         },
         {
           "header": "Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Bait and Switch Declare",
+          "abilityName": "Bait and Switch",
+          "declare": "This unit can use this ability if it is **incognito**. Pick this unit and a friendly INFANTRY HERO to be the targets. One target must be incognito and the other must be on the battlefield.",
           "effect": "Set up the **incognito** target wholly within 6\" of the other target and not in combat. Then, remove the other target from the battlefield and set it up in reserve **incognito**. If this unit is destroyed, before removing it from play, set up the friendly **incognito** unit wholly within 6\" of a battlefield edge and not in combat."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Forceful Command Declare",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Forceful Command Declare",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
         }
       ],
@@ -2802,19 +2864,22 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "In the Shadow of the Ethersea Declare",
+          "abilityName": "In the Shadow of the Ethersea",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **in the ethersea**. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "In the Shadow of the Ethersea Declare",
+          "abilityName": "In the Shadow of the Ethersea",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **in the ethersea**. They have now been deployed."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Launch the Attack Declare",
+          "abilityName": "Launch the Attack",
+          "declare": "Pick each unit in this Regiment of Renown that is **in the ethersea**.",
           "effect": "Set up each unit on the battlefield wholly within 7\" of a battlefield edge, more than 9\" from all enemy units and within the combat range of another unit in this Regiment of Renown. Then, each unit can immediately move D3\". The units cannot move into combat during any part of that move."
         }
       ],
@@ -2829,25 +2894,27 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Cycle Manifestation Declare",
+          "abilityName": "Cycle Manifestation",
+          "declare": "Pick the **Scinari Calligrave** in this Regiment of Renown to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6. **Sanctum of Amyntok****Hyshian Twinstones****Rune of Petrification**",
           "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Sanctum of Amyntok**, it must instead be set up wholly within 12\" of the caster, more than 3\" from all enemy units, and with its 3 parts touching each other so that they form a ring."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Cycle Manifestation Declare",
+          "abilityName": "Cycle Manifestation",
+          "declare": "Pick the **Scinari Calligrave** in this Regiment of Renown to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6. **Sanctum of Amyntok****Hyshian Twinstones****Rune of Petrification**",
           "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Sanctum of Amyntok**, it must instead be set up wholly within 12\" of the caster, more than 3\" from all enemy units, and with its 3 parts touching each other so that they form a ring."
         },
         {
           "header": "Reaction: Opponent declared a SPELL ability",
           "phaseColor": "navy",
-          "abilityName": "Swift Erasure Effect",
+          "abilityName": "Swift Erasure",
           "effect": "Roll a dice for each friendly unit that was picked to be a target of that SPELL ability and that is wholly within 12\" of the **Scinari Calligrave** in this Regiment of Renown. On a 4+, that SPELL ability has no effect on that unit."
         },
         {
           "header": "Once Per Turn, Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Arcane Taxonomy Effect",
+          "abilityName": "Arcane Taxonomy",
           "effect": "Remove the **Scinari Calligrave** in this Regiment of Renown from the battlefield and set it up again on the battlefield wholly within 3\" of a friendly MANIFESTATION and more than 7\" from all enemy units."
         }
       ],
@@ -2862,19 +2929,22 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Supplies Dont Come Cheap Declare",
+          "abilityName": "Supplies Dont Come Cheap",
+          "declare": "Pick a visible terrain feature within 18\" of the **Codewright** in this Regiment of Renown. Each friendly unit wholly within 3\" of that terrain feature is a target.",
           "effect": "Roll a D3 for each target. On a 2+, **Heal (X)** the target, where X is an amount equal to the roll."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "No One Rides for Free Declare",
+          "abilityName": "No One Rides for Free",
+          "declare": "Pick a friendly INFANTRY unit with up to 10 models that is wholly within 9\" of the **Codewright** in this Regiment of Renown and not in combat to be the target.",
           "effect": "Remove the target from the battlefield, then set it up again on the battlefield more than 9\" from all enemy units."
         },
         {
           "header": "Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Long-Range Support Declare",
+          "abilityName": "Long-Range Support",
+          "declare": "Pick an objective within 15\" of the **Codewright** in this Regiment of Renown and that no friendly units are contesting. Each unit contesting that objective is a target.",
           "effect": "Roll a dice for each target. If the roll exceeds the target’s Health characteristic, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -2889,13 +2959,13 @@
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Site of Slaughter Effect",
+          "abilityName": "Site of Slaughter",
           "effect": "Pick an objective wholly outside friendly territory. That objective is considered by you to be the **amphitheatre**."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Finishing Moves Effect",
+          "abilityName": "Finishing Moves",
           "effect": "While each model in a unit in this Regiment of Renown is contesting the **amphitheatre**: That unit’s melee weapons have **Crit**** (Mortal)**.If you control the **amphitheatre**, if the unmodified hit roll or wound roll for an attack that targets that unit is a 1-4, the attack fails and the attack sequence ends."
         }
       ],
@@ -2910,7 +2980,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Hunter’s Cohesion Effect",
+          "abilityName": "Hunter’s Cohesion",
           "effect": "Each time this Regiment of Renown’s **Lord-Aquilor** uses its ’Ride the Winds Aetheric’ ability, you can pick all units in this Regiment of Renown that are not in combat to be the targets. In addition, add 1 to hit rolls for attacks made by this Regiment of Renown’s **Lord-Aquilor** and VANGUARD-PALLADORS units that target a HUNTED enemy unit. **Designer’s Note:** See the ’Astral Compass’ ability on the Vanguard-Hunters warscroll to see how an enemy unit can become Hunted."
         }
       ],
@@ -2925,19 +2995,21 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Searching for Remedies Effect",
+          "abilityName": "Searching for Remedies",
           "effect": "Remove each unit in this Regiment of Renown from the battlefield and set them up again wholly within 6\" of a terrain feature and more than 9\" from all enemy units."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Soothing Pulse Declare",
+          "abilityName": "Soothing Pulse",
+          "declare": "Pick the **Branchwych** in this Regiment of Renown to cast this spell, pick a visible friendly unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "**Heal (3)** the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Soothing Pulse Declare",
+          "abilityName": "Soothing Pulse",
+          "declare": "Pick the **Branchwych** in this Regiment of Renown to cast this spell, pick a visible friendly unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "**Heal (3)** the target."
         }
       ],
@@ -2952,7 +3024,7 @@
         {
           "header": "Once Per Battle (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Hour of Retribution Effect",
+          "abilityName": "Hour of Retribution",
           "effect": "For the rest of the turn: Add 1 to wound rolls for attacks made by units in this Regiment of Renown.Add 1 to save rolls for units in this Regiment of Renown."
         }
       ],
@@ -2967,13 +3039,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Toe to Toe Effect",
+          "abilityName": "Toe to Toe",
           "effect": "Subtract 10 from the control scores of enemy MONSTERS while they are in combat with any units in this Regiment of Renown."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Grimnir’s Defiance Effect",
+          "abilityName": "Grimnir’s Defiance",
           "effect": "Units in this Regiment of Renown cannot be picked to be the target of RAMPAGE abilities used by enemy units."
         }
       ],
@@ -2997,11 +3069,11 @@
       "meleeWeapons": [
         {
           "name": "Zangrom-az",
-          "atk": "2+",
+          "atk": 8,
           "hit": "2+",
-          "wnd": "2",
-          "rnd": 3,
-          "dmg": "",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -3011,13 +3083,13 @@
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Unstoppable Battle Fury Effect",
+          "abilityName": "Unstoppable Battle Fury",
           "effect": "is unit can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**‘i’ll Get There Myself!’** Effect",
+          "abilityName": "‘i’ll Get There Myself!’",
           "effect": "This unit cannot be set up in reserve and cannot be targeted by abilities that would remove it from the battleeld."
         }
       ],
@@ -3039,19 +3111,21 @@
         {
           "header": "Once Per Battle (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Rune of Restored Hearth Effect",
+          "abilityName": "Rune of Restored Hearth",
           "effect": "If the **Runelord** in the Regiment of Renown is contesting an objective, for the rest of the battle, units in this Regiment of Renown have WARD (5+) while they are contesting that objective."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Wrath and Ruin Declare",
+          "abilityName": "Wrath and Ruin",
+          "declare": "Pick the **Runelord** in this Regiment of Renown to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Roll 6 dice. If the chanting roll was 8+, roll 9 dice instead. For each 5+, inflict 1 mortal damage on the target. If 3 or more damage points are allocated to the target as a result of those dice rolls, ignore positive modifiers to save rolls for the target until the start of your next turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Wrath and Ruin Declare",
+          "abilityName": "Wrath and Ruin",
+          "declare": "Pick the **Runelord** in this Regiment of Renown to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Roll 6 dice. If the chanting roll was 8+, roll 9 dice instead. For each 5+, inflict 1 mortal damage on the target. If 3 or more damage points are allocated to the target as a result of those dice rolls, ignore positive modifiers to save rolls for the target until the start of your next turn."
         }
       ],
@@ -3066,13 +3140,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Duty Bound Effect",
+          "abilityName": "Duty Bound",
           "effect": "While every model in the same unit in the Regiment of Renown is contesting the same objective, add 1 to save rolls and ward rolls for that unit."
         },
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Sigmar’s Justice Declare",
+          "abilityName": "Sigmar’s Justice",
+          "declare": "Pick an enemy unit to be **marked for justice**. You can pick a unit that is in reserve.",
           "effect": "For the rest of the battle, add 1 to wound rolls for combat attacks made by units in this Regiment of Renown that target a unit that is **marked for justice**."
         }
       ],
@@ -3087,13 +3162,14 @@
         {
           "header": "Your Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**go Dat Way!** Declare",
+          "abilityName": "Go Dat Way!",
+          "declare": "Pick the **Dankhold Troggoth** in this Regiment of Renown to be the target if it is within 12\" of the **Loonboss** in this Regiment of Renown.",
           "effect": "For the rest of the turn, the target can still use CHARGE abilities even if it used a RETREAT ability in the same turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Taktikal Cowering Effect",
+          "abilityName": "Taktikal Cowering",
           "effect": "While the **Loonboss** in this Regiment of Renown is within the combat range of the **Dankhold Troggoth** in this Regiment of Renown: That **Loonboss** has WARD (4+).Each time you make a successful ward roll for that **Loonboss**, allocate 1 damage point to that **Dankhold Troggoth** after the damage sequence for that **Loonboss** has been resolved (ward rolls cannot be made for those damage points)."
         }
       ],
@@ -3108,37 +3184,43 @@
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         }
       ],
@@ -3153,7 +3235,8 @@
         {
           "header": "Once Per Battle (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Justice Will Be Served Declare",
+          "abilityName": "Justice Will Be Served",
+          "declare": "Pick the **Neave Blacktalon** in this Regiment of Renown to be the target if it is in combat with an enemy HERO.",
           "effect": "The target can use 2 FIGHT abilities this phase. Each time it does so, if it is in combat with an enemy HERO, all of its attacks must target an enemy HERO. In addition, after the first FIGHT ability is used, the target has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -3163,39 +3246,47 @@
   ],
   "battleTraits": [
     {
-      "name": "The Great Plan Declare",
+      "name": "The Great Plan",
       "header": "Once Per Battle, Deployment Phase",
       "phaseColor": "green",
+      "flavor": "The Seraphon look to the heavens for guidance, scrying the stars above in the hope that the Great Plan is revealed to them.",
+      "declare": "Pick an ASTERISM ability.",
       "effect": "That ASTERISM ability can be used for the rest of the battle, but the others cannot, unless allowed by the ‘Further the Great Plan’ ability."
     },
     {
-      "name": "Further the Great Plan Declare",
+      "name": "Further the Great Plan",
       "header": "Once Per Battle, Start of the Third Battle Round",
       "phaseColor": "navy",
+      "flavor": "As the battle unfolds, so do the machinations of the Old Ones.",
+      "declare": "You can use this ability if you meet the condition below that corresponds to the ASTERISM you picked in the deployment phase. **Itzl the Tamer:** 3 or more enemy units have been destroyed. **Quetzl the Preserver:** There are no enemy units wholly within friendly territory. **Sotek the Deliverer:** The enemy general is in combat or has been destroyed. **Tepok the Seer:** There are any friendly SLANN units on the battlefield and no friendly SLANN units are in combat or have been destroyed.",
       "effect": "Pick a different ASTERISM ability. It can be used in addition to the one you picked in the deployment phase."
     },
     {
-      "name": "Itzl the Tamer Effect",
+      "name": "Itzl the Tamer",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "Itzl is the most bestial of all the Old Ones and his asterism fills the Seraphon with ferocity.",
       "effect": "Companion weapons used by friendly SERAPHON units have Crit (2 Hits)."
     },
     {
-      "name": "Quetzl the Preserver Effect",
+      "name": "Quetzl the Preserver",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "Quetzl grants protection from the dangers of the physical realms.",
       "effect": "Subtract 1 from the Rend characteristic of melee weapons for attacks that target friendly SERAPHON units that are wholly within friendly territory."
     },
     {
-      "name": "Sotek the Deliverer Effect",
+      "name": "Sotek the Deliverer",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "The Asterism of Sotek emboldens the Seraphon with a war-hungry aggression.",
       "effect": "Add 2 to the Move characteristic of friendly SERAPHON units."
     },
     {
-      "name": "Tepok the Seer Effect",
+      "name": "Tepok the Seer",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "The sign of Tepok, resplendent in the stars above, enlivens the land with thrumming geomantic energy.",
       "effect": "Add 1 to casting rolls for friendly SERAPHON units."
     }
   ],
@@ -3204,22 +3295,28 @@
       "name": "Celestial Disciplines",
       "items": [
         {
-          "name": "Being of the Stars Effect",
+          "name": "Being of the Stars",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "Ignore modifiers to save rolls for this unit (positive and negative)."
+          "flavor": "This hero has a particularly strong connection to their astral heritage, causing their corporeality to wax and wane.",
+          "effect": "Ignore modifiers to save rolls for this unit (positive and negative).",
+          "points": 0
         },
         {
-          "name": "Reptilian Cunning Effect",
+          "name": "Reptilian Cunning",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "If this unit charged this turn, if a friendly unit wholly within 12\" of this unit uses the ‘All-out Attack’ command in the combat phase, no command points are spent."
+          "flavor": "With cold-blooded calculation, this general looks for opportunities to strike.",
+          "effect": "If this unit charged this turn, if a friendly unit wholly within 12\" of this unit uses the ‘All-out Attack’ command in the combat phase, no command points are spent.",
+          "points": 0
         },
         {
-          "name": "Beastmaster Effect",
+          "name": "Beastmaster",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "Add 2\" to the Move characteristic of friendly SERAPHON CAVALRY and SERAPHON MONSTER units for the rest of the phase if they are wholly within 12\" of this unit at the start of the move."
+          "flavor": "This mighty leader has a primal dominance over the beasts of the Seraphon hosts, driving them forward to battle.",
+          "effect": "Add 2\" to the Move characteristic of friendly SERAPHON CAVALRY and SERAPHON MONSTER units for the rest of the phase if they are wholly within 12\" of this unit at the start of the move.",
+          "points": 0
         }
       ]
     },
@@ -3227,21 +3324,25 @@
       "name": "Servants of the Cosmic Order",
       "items": [
         {
-          "name": "Keeper of the Old Ways Effect",
+          "name": "Keeper of the Old Ways",
           "header": "Once Per Turn, Reaction: You declared the ‘Further the Great Plan’ ability",
           "phaseColor": "navy",
+          "flavor": "Having spent centuries poring over tablets of the Old Ones or in deep meditation, or perhaps through some primal intuition, this Seraphon possesses knowledge of ancient secrets concerning the workings of the cosmos.",
           "effect": "You can pick 2 different ASTERISM abilities instead of 1. They are both used in addition to the one you picked in the deployment phase."
         },
         {
-          "name": "Child of the Stars Effect",
+          "name": "Child of the Stars",
           "header": "Passive",
           "phaseColor": "navy",
+          "flavor": "This warrior is made of pure star-matter, immortal and eternal.",
           "effect": "If this unit would be destroyed, before removing it from play, roll a dice. On a 3+, this unit is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (D3)** this unit. This unit cannot use this ability again for the rest of the battle."
         },
         {
-          "name": "Chosen of Quetzl Declare",
+          "name": "Chosen of Quetzl",
           "header": "Any Combat Phase",
           "phaseColor": "red",
+          "flavor": "This champion of Quetzl the Preserver is a master tactician, coordinating the movement of nimble skinks to outmanoeuvre the foe.",
+          "declare": "Pick a visible friendly non-MONSTER SKINK unit that is in combat and is wholly within 12\" of this unit to be the target.",
           "effect": "Roll a dice. On a 3+, the target can move up to 8\". It can move through the combat ranges of enemy units but cannot end that move in combat."
         }
       ]
@@ -3252,40 +3353,28 @@
       "name": "Treasures of the Old Ones",
       "items": [
         {
-          "name": "Coatl Familiar Effect",
+          "name": "Coatl Familiar",
           "header": "Once Per Battle, Reaction: You declared a SPELL ability for a friendly Seraphon Wizard within this unit’s combat range",
           "phaseColor": "navy",
-          "effect": "Add D6 to the casting roll for that spell."
+          "flavor": "Though only a juvenile example of the great feathered serpents, this winged creature is still sacred to the mage-god Tepok.",
+          "effect": "Add D6 to the casting roll for that spell.",
+          "points": 20
         },
         {
-          "name": "Incandescent Rectrices Effect",
+          "name": "Incandescent Rectrices",
           "header": "Any Hero Phase",
           "phaseColor": "amber",
-          "effect": "**Heal (D3)** this unit."
+          "flavor": "This vibrant plumage imbues the bearer with the restorative power of the heavens.",
+          "effect": "**Heal (D3)** this unit.",
+          "points": 0
         },
         {
-          "name": "Bloodrage Pendant Effect",
+          "name": "Bloodrage Pendant",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "Add 1 to the Attacks characteristic of this unit’s melee weapons. Add 2 instead if the number of damage points allocated to this unit is equal to or greater than half of this unit’s Health characteristic (rounding up)."
-        },
-        {
-          "name": "Titan of the Land Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "This unit counts as a terrain piece for the purpose of picking targets for the friendly **Realmshaper Engine**’s ‘Power Unleashed’ ability. Do not inflict any mortal damage on this unit as part of that ability."
-        },
-        {
-          "name": "Ancient Defender Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "Add 1 to hit rolls for attacks made by this unit’s Companion weapons."
-        },
-        {
-          "name": "Armour Cruncher Declare",
-          "header": "Any Combat Phase",
-          "phaseColor": "red",
-          "effect": "Roll a dice. If the roll equals or exceeds the target’s Save characteristic, subtract 1 from save rolls for the target for the rest of the turn."
+          "flavor": "Carved from the bones of savage reptilian megafauna, the Bloodrage Pendant spurs a warrior’s killing rage – all the more should they themselves shed gore.",
+          "effect": "Add 1 to the Attacks characteristic of this unit’s melee weapons. Add 2 instead if the number of damage points allocated to this unit is equal to or greater than half of this unit’s Health characteristic (rounding up).",
+          "points": 0
         }
       ]
     }
@@ -3296,23 +3385,29 @@
       "points": 20,
       "items": [
         {
-          "name": "Mystical Unforging Declare",
+          "name": "Mystical Unforging",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The magic of unmaking flies from the wizard’s outstretched hands.",
+          "declare": "Pick a friendly SERAPHON WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Subtract 1 from the Rend characteristic of the target’s weapons until the start of your next turn.",
           "spellPoints": 6
         },
         {
-          "name": "Comet’s Call Declare",
+          "name": "Comet’s Call",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Their consciousness soaring up to the heavens, the wizard summons a celestial comet that plummets down into the enemy ranks.",
+          "declare": "Pick a friendly SERAPHON WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.",
           "spellPoints": 7
         },
         {
-          "name": "Speed of Huanchi Declare",
+          "name": "Speed of Huanchi",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "With the grace and momentum of a prowling beast, the allies of the priestly mage are filled with a celestial haste.",
+          "declare": "Pick a friendly SERAPHON WIZARD to cast this spell, pick a visible friendly SERAPHON unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, the target can use a RUN ability and still use SHOOT and/or CHARGE abilities later in the turn.",
           "spellPoints": 6
         }
@@ -3323,230 +3418,31 @@
       "points": 0,
       "items": [
         {
-          "name": "Light of Chotec Declare",
+          "name": "Light of Chotec",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The wizard calls upon the sun god Chotec to energise an injured warrior with rays of invigorating solar magics.",
+          "declare": "Pick a friendly SERAPHON WIZARD to cast this spell, pick a visible friendly SERAPHON unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Roll a number of dice equal to the number of damage points the target has. For each 4+, **Heal (1)** the target.",
           "spellPoints": 6
         },
         {
-          "name": "The Earth Trembles Declare",
+          "name": "The Earth Trembles",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "With a focused pulse of will, the Starmaster sets the energy of the ley lines spiking until the ground is violently torn asunder.",
+          "declare": "Pick a friendly SERAPHON WIZARD to cast this spell, pick a point on the battlefield within 18\" of them to be the target point, then make a casting roll of 2D6.",
           "effect": "Draw a straight line between the target point and the closest part on the caster’s base. Roll a D3 for each unit (friendly and enemy) that has models passed across by this line. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.",
           "spellPoints": 8
         },
         {
-          "name": "Empowered Celestite Declare",
+          "name": "Empowered Celestite",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Tapping into the ancient technologies within the weapons of the Coalesced, a light is birthed in each; for a few moments, every strike shatters armour in an explosion of sparks.",
+          "declare": "Pick a friendly SERAPHON WIZARD to cast this spell, pick a visible friendly SAURUS unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn.",
           "spellPoints": 7
-        },
-        {
-          "name": "Chameleon Ambush Effect",
-          "header": "Your Movement Phase",
-          "phaseColor": "gray",
-          "effect": "Set up this unit anywhere on the battlefield more than 6\" from all enemy units."
-        },
-        {
-          "name": "Vengeance of Azyr Declare",
-          "header": "Once Per Turn (Army), End of Any Turn",
-          "phaseColor": "purple",
-          "effect": "Roll a dice for each target. On a 4+, inflict 1 mortal damage on the target."
-        },
-        {
-          "name": "Scaled Aegis Declare",
-          "header": "Your Hero Phase",
-          "phaseColor": "amber",
-          "effect": "Roll a dice. On a 3+, that unit has WARD (6+) until the start of your next turn."
-        },
-        {
-          "name": "Followers of Huanchi Declare",
-          "header": "Your Shooting Phase",
-          "phaseColor": "blue",
-          "effect": "Roll a dice. On a 3+, the target’s ranged weapons have Crit (Auto-wound) for the rest of the turn, including Companion weapons."
-        },
-        {
-          "name": "Instinctive Commander Declare",
-          "header": "Your Hero Phase",
-          "phaseColor": "amber",
-          "effect": "Roll a dice. On a 3+, the target can immediately use the 'Normal Move' ability as if it were your movement phase."
-        },
-        {
-          "name": "Venomite Swarm Declare",
-          "header": "Any Combat Phase",
-          "phaseColor": "red",
-          "effect": "If your general’s **Venomites** token is on the battlefield, roll a D3. On a 1, remove that token from the battlefield. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
-        },
-        {
-          "name": "Savage Mauling Declare",
-          "header": "Any Combat Phase",
-          "phaseColor": "red",
-          "effect": "Ward rolls cannot be made for the target for the rest of the turn."
-        },
-        {
-          "name": "Blessed by the Old Ones Declare",
-          "header": "End of Any Turn",
-          "phaseColor": "purple",
-          "effect": "On a 2+, you can set up a replacement unit with 1 Sunblood model anywhere on the battlefield more than 6\" from all enemy units."
-        },
-        {
-          "name": "Scaled Protectors Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "While this unit includes a **Sunblood**, ignore the first damage point that would be allocated to this unit each phase and add 1 to this unit’s control score."
-        },
-        {
-          "name": "Savage Bellow Declare",
-          "header": "Your Hero Phase",
-          "phaseColor": "amber",
-          "effect": "On a 3+, the target’s weapons have **Crit**** (2 Hits)** for the rest of the turn, including **Companion** weapons."
-        },
-        {
-          "name": "Sun Acolytes Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "This unit has a crew of 3 **Sun Acolytes** that are tokens. Add 1 to this unit’s control score for each **Sun Acolyte** it has. If this unit has no **Sun Acolytes**, it has a maximum control score of 1. Each time you make an unmodified save roll of 1 for this unit, remove 1 of its **Sun Acolytes** from the battlefield after the Attack ability has been resolved (the damage point is still inflicted)."
-        },
-        {
-          "name": "Ordered Cohorts Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "Add 1 to save rolls for this unit while it is contesting an objective you control."
-        },
-        {
-          "name": "Nerve-Shredding Screeches Declare",
-          "header": "Any Combat Phase",
-          "phaseColor": "red",
-          "effect": "Roll a dice. On a 4+, subtract 1 from hit rolls for the target’s combat attacks for the rest of the turn."
-        },
-        {
-          "name": "Star-Venom Declare",
-          "header": "Any Shooting Phase",
-          "phaseColor": "blue",
-          "effect": "Roll a dice. On a 2+, subtract 1 from wound rolls for the target’s combat attacks for the rest of the turn."
-        },
-        {
-          "name": "Beast of the Dark Jungles Declare",
-          "header": "Any Combat Phase",
-          "phaseColor": "red",
-          "effect": "Pick 1 of the following: **Gargantuan Jaws:** Pick an enemy unit in combat with your general and roll a dice. If the roll exceeds that unit’s Health characteristic, 1 model in that unit is slain. **Roar:** Pick an enemy unit in combat with your general. Subtract D6 from that unit’s control score this turn."
-        },
-        {
-          "name": "Predatory Fighters Declare",
-          "header": "Once Per Phase, End of Any Turn",
-          "phaseColor": "purple",
-          "effect": "On a 3+, inflict 1 mortal damage on the unit being rolled for."
-        },
-        {
-          "name": "Temple-City Guardians Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "Friendly units have WARD (6+) while they are wholly within friendly territory."
-        },
-        {
-          "name": "Sotek's Gaze Effect",
-          "header": "End of Any Turn",
-          "phaseColor": "purple",
-          "effect": "Roll a dice. Add the roll to your general’s control score this turn."
-        },
-        {
-          "name": "Blade of Realities Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "Add 1 to the Rend characteristic of your general’s **Relic Celestite Weapon**."
-        },
-        {
-          "name": "Ancient Strategist Declare",
-          "header": "Once Per Battle, Enemy Movement Phase",
-          "phaseColor": "gray",
-          "effect": "That unit can use the ‘Normal Move’ ability as if it were your movement phase."
-        },
-        {
-          "name": "The Wrath of Chotec Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "The Attacks characteristic of your general’s **Sunbolt Gauntlet** is 6 instead of D6."
-        },
-        {
-          "name": "Battle Damaged Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 1."
-        },
-        {
-          "name": "Ancient Warlord Declare",
-          "header": "Your Hero Phase",
-          "phaseColor": "amber",
-          "effect": "Until the start of your next turn, add 1 to charge rolls for the target."
-        },
-        {
-          "name": "Ordered Cohorts Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "Add 1 to save rolls for this unit while it is contesting an objective you control."
-        },
-        {
-          "name": "Brutal Blows Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "This unit’s melee weapons have **Crit**** (2 Hits)** if the target unit has 5 or more models."
-        },
-        {
-          "name": "Ward Save Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "In step 1 of the damage sequence (see 18.0), make a **ward roll** of D6 for each **damage point** in this unit’s **damage pool**. If the roll equals or exceeds this unit’s **ward value**, remove that damage point from the damage pool."
-        },
-        {
-          "name": "Mystic Shield Declare",
-          "header": "Your Hero Phase",
-          "phaseColor": "amber",
-          "effect": "The target has WARD (6+) this turn.",
-          "spellPoints": 6
-        },
-        {
-          "name": "Charge Declare",
-          "header": "Your Charge Phase",
-          "phaseColor": "orange",
-          "effect": "That unit can move a distance up to the value of the **charge roll**. That unit **can** move through the combat ranges of any enemy units and **must** end that move within 1/2\" of a visible enemy unit. If it does so, the unit using this ability has **charged**."
-        },
-        {
-          "name": "All-Out Attack **used by",
-          "header": "Reaction: You declared an ATTACK ability",
-          "phaseColor": "navy",
-          "effect": "Add 1 to **hit**** rolls** for attacks made as part of that ATTACK ability. This also affects weapons that have the **Companion** weapon ability. For the rest of the turn, subtract 1 from save rolls for the unit using this ability."
-        },
-        {
-          "name": "Further the Great Plan Declare",
-          "header": "Once Per Battle, Start of the Third Battle Round",
-          "phaseColor": "navy",
-          "effect": "Pick a different ASTERISM ability. It can be used in addition to the one you picked in the deployment phase."
-        },
-        {
-          "name": "Normal Move Declare",
-          "header": "Your Movement Phase",
-          "phaseColor": "gray",
-          "effect": "That unit can move a distance up to its **Move** characteristic. That unit **cannot** move into combat during any part of that move."
-        },
-        {
-          "name": "Run Declare",
-          "header": "Your Movement Phase",
-          "phaseColor": "gray",
-          "effect": "Make a **run roll** of D6. That unit can move a distance up to its **Move** characteristic added to the **run roll**. That unit **cannot** move into combat during any part of that move."
-        },
-        {
-          "name": "Retreat Declare",
-          "header": "Your Movement Phase",
-          "phaseColor": "gray",
-          "effect": "Inflict **D3 mortal damage** on that unit. That unit can move a distance up to its **Move** characteristic. That unit **can** move through the combat ranges of any enemy units but **cannot** end that move within an enemy unit’s combat range."
-        },
-        {
-          "name": "Charge Declare",
-          "header": "Your Charge Phase",
-          "phaseColor": "orange",
-          "effect": "That unit can move a distance up to the value of the **charge roll**. That unit **can** move through the combat ranges of any enemy units and **must** end that move within 1/2\" of a visible enemy unit. If it does so, the unit using this ability has **charged**."
         }
       ]
     }

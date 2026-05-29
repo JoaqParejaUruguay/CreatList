@@ -16,11 +16,11 @@
       "meleeWeapons": [
         {
           "name": "Paired Man-ripper Axes",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (2 Hits)",
             "Anti-HERO (+1 Rend)"
@@ -31,13 +31,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Hatred of Heroes Effect",
+          "abilityName": "Hatred of Heroes",
           "effect": "While this unit is in combat with any enemy HEROES, add 1 to hit rolls and wound rolls for combat attacks made by friendly BEASTS OF CHAOS units wholly within 12\" of this unit."
         },
         {
           "header": "Reaction: You declared a FIGHT ability for this unit",
           "phaseColor": "navy",
-          "abilityName": "Call of Battle Effect",
+          "abilityName": "Call of Battle",
           "effect": "Pick a friendly non-HERO BRAYHERD INFANTRY unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
         }
       ],
@@ -52,8 +52,8 @@
         "Brayherd"
       ],
       "art": "/heroes/beastlord.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "doombull",
@@ -68,19 +68,19 @@
       "meleeWeapons": [
         {
           "name": "Slaughterer’s Axe",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 3,
-          "dmg": ""
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3
         },
         {
           "name": "Alphabeast Horns",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "-",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": "-",
+          "dmg": 2,
           "abilities": [
             "Charge (+1 Damage)"
           ]
@@ -90,13 +90,15 @@
         {
           "header": "Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Alpha Charge Declare",
+          "abilityName": "Alpha Charge",
+          "declare": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         },
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Slaughterer’s Call Declare",
+          "abilityName": "Slaughterer’s Call",
+          "declare": "Pick a friendly WARHERD unit that is not in combat and is wholly within 12\" of this unit to be the target.",
           "effect": "For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for the target, to a maximum of 3."
         }
       ],
@@ -111,8 +113,8 @@
         "Warherd"
       ],
       "art": "/heroes/doombull.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "great-bray-shaman",
@@ -127,18 +129,19 @@
       "meleeWeapons": [
         {
           "name": "Fetish Staff",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": "D3",
-          "dmg": ""
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Once Per Turn (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Infuse with Bestial Vigour Declare",
+          "abilityName": "Infuse with Bestial Vigour",
+          "declare": "Pick a friendly BEASTS OF CHAOS unit wholly within 12\" of this unit to be the target.",
           "effect": "For the rest of the turn, the target can use a RUN ability and still use CHARGE abilities later in the turn."
         }
       ],
@@ -156,8 +159,8 @@
         "Brayherd"
       ],
       "art": "/heroes/great-bray-shaman.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "dragon-ogor-shaggoth",
@@ -201,19 +204,21 @@
         {
           "header": "Reaction: Opponent declared a SPELL ability",
           "phaseColor": "navy",
-          "abilityName": "Scion of the Primordial Storm Effect",
+          "abilityName": "Scion of the Primordial Storm",
           "effect": "If this unit or a friendly **Dragon Ogors** unit wholly within 12\" of this unit was picked to be the target of that spell, roll a dice. On a 4+, ignore the effect of that spell on this unit or that friendly unit. This unit can use this ability more than once per phase but only once per SPELL ability."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Beneath the Tempest Declare",
+          "abilityName": "Beneath the Tempest",
+          "declare": "Pick each enemy unit in combat with this unit to be the targets.",
           "effect": "Roll a dice. On a 2+, **Heal (X)** this unit, where **X** is an amount equal to the roll. Then, roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Beneath the Tempest Declare",
+          "abilityName": "Beneath the Tempest",
+          "declare": "Pick each enemy unit in combat with this unit to be the targets.",
           "effect": "Roll a dice. On a 2+, **Heal (X)** this unit, where **X** is an amount equal to the roll. Then, roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -229,8 +234,8 @@
         "Thunderscorn"
       ],
       "art": "/heroes/dragon-ogor-shaggoth.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "chaos-spawn-beasts-of-chaos",
@@ -245,11 +250,11 @@
       "meleeWeapons": [
         {
           "name": "Freakish Mutations",
-          "atk": "5+",
-          "hit": "4+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": "2D6",
+          "hit": "5+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Crit (2 Hits)",
             "Companion"
@@ -260,7 +265,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Beast Effect",
+          "abilityName": "Beast",
           "effect": "This unit has a maximum control score of 1."
         }
       ],
@@ -284,11 +289,11 @@
       "meleeWeapons": [
         {
           "name": "Canine Jaws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Companion"
           ]
@@ -298,13 +303,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Beast Effect",
+          "abilityName": "Beast",
           "effect": "This unit has a maximum control score of 1."
         },
         {
           "header": "Reaction: You declared a CHARGE ability for this unit",
           "phaseColor": "navy",
-          "abilityName": "Outrunners of Chaos Effect",
+          "abilityName": "Outrunners of Chaos",
           "effect": "Change one of the dice in the charge roll to a 4."
         }
       ],
@@ -314,8 +319,8 @@
         "Beasts Of Chaos"
       ],
       "art": "/heroes/chaos-warhounds.jpg",
-      "legends": true,
-      "canBeReinforced": true
+      "canBeReinforced": true,
+      "legends": true
     },
     {
       "id": "cockatrice",
@@ -330,11 +335,11 @@
       "meleeWeapons": [
         {
           "name": "Stabbing Beak and Talons",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Companion"
           ]
@@ -344,13 +349,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Beast Effect",
+          "abilityName": "Beast",
           "effect": "This unit has a maximum control score of 1."
         },
         {
           "header": "Once Per Turn (Army,) Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Petrifying Gaze Declare",
+          "abilityName": "Petrifying Gaze",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target.",
           "effect": "Roll a dice for each model in the target unit. For each 6, inflict 1 mortal damage on the target. If any damage points are allocated to the target by this ability, the target has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -361,8 +367,8 @@
         "Beasts Of Chaos"
       ],
       "art": "/heroes/cockatrice.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "razorgor",
@@ -377,11 +383,11 @@
       "meleeWeapons": [
         {
           "name": "Large Tusks and Hooves",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "-",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": "-",
+          "dmg": 2,
           "abilities": [
             "Charge (+1 Damage)"
           ]
@@ -391,13 +397,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Beast Effect",
+          "abilityName": "Beast",
           "effect": "This unit has a maximum control score of 1."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Feed on Mangled Remains Effect",
+          "abilityName": "Feed on Mangled Remains",
           "effect": "Each time this unit uses a FIGHT ability, after that FIGHT ability has been resolved, **Heal (D3)** this unit."
         }
       ],
@@ -407,8 +413,8 @@
         "Beasts Of Chaos"
       ],
       "art": "/heroes/razorgor.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "centigors",
@@ -457,7 +463,7 @@
         {
           "header": "Once Per Turn (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Drunken Revelry Effect",
+          "abilityName": "Drunken Revelry",
           "effect": "This unit can use this ability if it is not in combat. It has WARD (4+) for the rest of the turn."
         }
       ],
@@ -471,8 +477,8 @@
         "Brayherd"
       ],
       "art": "/heroes/centigors.jpg",
-      "legends": true,
-      "canBeReinforced": true
+      "canBeReinforced": true,
+      "legends": true
     },
     {
       "id": "dragon-ogors",
@@ -487,29 +493,29 @@
       "meleeWeapons": [
         {
           "name": "Storm-forged Weapons",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (Mortal)"
           ]
         },
         {
           "name": "Raking Foreclaws",
-          "atk": "5+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": ""
+          "atk": 2,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1
         }
       ],
       "abilities": [
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Speed of an Avalanche Effect",
+          "abilityName": "Speed of an Avalanche",
           "effect": "If this unit did not charge this turn and is in combat with an enemy unit that charged this turn, roll a dice. On a 4+, this unit has STRIKE-FIRST for the rest of the turn."
         }
       ],
@@ -520,8 +526,8 @@
         "Thunderscorn"
       ],
       "art": "/heroes/dragon-ogors.jpg",
-      "legends": true,
-      "canBeReinforced": true
+      "canBeReinforced": true,
+      "legends": true
     },
     {
       "id": "bestigors",
@@ -536,11 +542,11 @@
       "meleeWeapons": [
         {
           "name": "Despoiler Axe",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Crit (2 Hits)"
           ]
@@ -550,13 +556,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Ferocious Advance Effect",
+          "abilityName": "Ferocious Advance",
           "effect": "Subtract 1 from wound rolls for shooting attacks that target this unit."
         },
         {
           "header": "Reaction: Opponent declared the ‘All-out Defence’ command for a unit within 6\" of this unit",
           "phaseColor": "navy",
-          "abilityName": "Despoilers Effect",
+          "abilityName": "Despoilers",
           "effect": "Add 1 to the Attacks characteristic of this unit’s **Despoiler Axes** for the rest of the turn."
         }
       ],
@@ -570,8 +576,8 @@
         "Brayherd"
       ],
       "art": "/heroes/bestigors.jpg",
-      "legends": true,
-      "canBeReinforced": true
+      "canBeReinforced": true,
+      "legends": true
     },
     {
       "id": "bullgors",
@@ -586,19 +592,19 @@
       "meleeWeapons": [
         {
           "name": "Man-splitter Axes",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2
         },
         {
           "name": "Iron-capped Horns",
-          "atk": "5+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 2,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 2,
           "abilities": [
             "Charge (+1 Damage)"
           ]
@@ -608,7 +614,8 @@
         {
           "header": "Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Warherd Charge Declare",
+          "abilityName": "Warherd Charge",
+          "declare": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.",
           "effect": "Roll a dice for each model in this unit. For each 2+, inflict 1 mortal damage on the target."
         }
       ],
@@ -622,8 +629,8 @@
         "Warherd"
       ],
       "art": "/heroes/bullgors.webp",
-      "legends": true,
-      "canBeReinforced": true
+      "canBeReinforced": true,
+      "legends": true
     },
     {
       "id": "gors",
@@ -638,11 +645,11 @@
       "meleeWeapons": [
         {
           "name": "Hacking Blades",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Crit (2 Hits)"
           ]
@@ -652,7 +659,8 @@
         {
           "header": "Your Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Gor Stampede Declare",
+          "abilityName": "Gor Stampede",
+          "declare": "If this unit charged this phase, pick an enemy non-HERO INFANTRY unit that has fewer models than this unit and is within 1\" of it to be the target.",
           "effect": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -666,8 +674,8 @@
         "Brayherd"
       ],
       "art": "/heroes/gors.jpg",
-      "legends": true,
-      "canBeReinforced": true
+      "canBeReinforced": true,
+      "legends": true
     },
     {
       "id": "ungor-raiders",
@@ -707,7 +715,8 @@
         {
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Hidden Volley Declare",
+          "abilityName": "Hidden Volley",
+          "declare": "If this unit is in reserve **in ambush**, pick a non-HERO enemy unit within 12\" of a battlefield edge to be the target.",
           "effect": "Roll a number of dice equal to the number of models in this unit. For each 6, inflict 1 mortal damage on the target. Then, in your next movement phase, set up this unit on the battlefield using the ‘Beastherd Ambush’ ability. If it is not possible to do so, it is destroyed."
         }
       ],
@@ -721,8 +730,8 @@
         "Brayherd"
       ],
       "art": "/heroes/ungor-raiders.jpg",
-      "legends": true,
-      "canBeReinforced": true
+      "canBeReinforced": true,
+      "legends": true
     },
     {
       "id": "ungors",
@@ -737,11 +746,11 @@
       "meleeWeapons": [
         {
           "name": "Gnarled Weapon",
-          "atk": "4+",
-          "hit": "5+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Crit (2 Hits)"
           ]
@@ -751,7 +760,7 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Fleet of Hoof Effect",
+          "abilityName": "Fleet of Hoof",
           "effect": "If this unit is in combat, roll a dice. On a 3+, this unit can immediately use the ‘Retreat’ ability as if it were your movement phase without any mortal damage being inflicted on it."
         }
       ],
@@ -765,8 +774,8 @@
         "Brayherd"
       ],
       "art": "/heroes/ungors.jpg",
-      "legends": true,
-      "canBeReinforced": true
+      "canBeReinforced": true,
+      "legends": true
     },
     {
       "id": "grashraks-despoilers",
@@ -802,13 +811,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Violent Despoilers Effect",
+          "abilityName": "Violent Despoilers",
           "effect": "Add 1 to hit rolls for this unit’s attacks while it is wholly outside friendly territory."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Grashrak Fellhoof Effect",
+          "abilityName": "Grashrak Fellhoof",
           "effect": "While this unit’s **Grashrak Fellhoof** is on the battlefield, it has WIZARD (1)."
         }
       ],
@@ -821,8 +830,8 @@
         "Brayherd"
       ],
       "art": "/heroes/grashraks-despoilers.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "chaos-gargant",
@@ -875,19 +884,19 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Whipped Into a Frenzy Effect",
+          "abilityName": "Whipped Into a Frenzy",
           "effect": "If this unit is within 6\" of any friendly BEASTS OF CHAOS HEROES, add 1 to the Attacks characteristic of this unit’s melee weapons for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Whipped Into a Frenzy Effect",
+          "abilityName": "Whipped Into a Frenzy",
           "effect": "If this unit is within 6\" of any friendly BEASTS OF CHAOS HEROES, add 1 to the Attacks characteristic of this unit’s melee weapons for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**timberrrrr!** Effect",
+          "abilityName": "Timberrrrr!",
           "effect": "When this unit is destroyed, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of this unit. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than this unit."
         }
       ],
@@ -897,8 +906,8 @@
         "Beasts Of Chaos"
       ],
       "art": "/heroes/chaos-gargant.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "chimera",
@@ -954,13 +963,13 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Thricefold Savagery Effect",
+          "abilityName": "Thricefold Savagery",
           "effect": "Roll 3 dice. For each 4+, add 1 to the Attacks characteristic of this unit’s **Chimeric Heads** for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Thricefold Savagery Effect",
+          "abilityName": "Thricefold Savagery",
           "effect": "Roll 3 dice. For each 4+, add 1 to the Attacks characteristic of this unit’s **Chimeric Heads** for the rest of the turn."
         }
       ],
@@ -971,8 +980,8 @@
         "Beasts Of Chaos"
       ],
       "art": "/heroes/chimera.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "cygor",
@@ -1015,25 +1024,27 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Massive Horns** is 4."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Soul-Eater Effect",
+          "abilityName": "Soul-Eater",
           "effect": "This unit can use UNBIND abilities as if it had WIZARD (1). Each time this unit unbinds a spell, inflict D3 mortal damage on the caster."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Consume Endless Spell Declare",
+          "abilityName": "Consume Endless Spell",
+          "declare": "Pick an ENDLESS SPELL within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. If the roll exceeds the target’s Banishment characteristic: The target is banished.**Heal (X)** this unit, where **X** is an amount equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Consume Endless Spell Declare",
+          "abilityName": "Consume Endless Spell",
+          "declare": "Pick an ENDLESS SPELL within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. If the roll exceeds the target’s Banishment characteristic: The target is banished.**Heal (X)** this unit, where **X** is an amount equal to the roll."
         }
       ],
@@ -1044,8 +1055,8 @@
         "Warherd"
       ],
       "art": "/heroes/cygor.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "ghorgon",
@@ -1060,41 +1071,43 @@
       "meleeWeapons": [
         {
           "name": "Butchering Blades",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 3,
-          "dmg": "",
+          "atk": 7,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
           "abilities": [
             "Anti-INFANTRY (+1 Rend)"
           ]
         },
         {
           "name": "Huge Slavering Maw",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": "D6",
-          "dmg": ""
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": "D6"
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Butchering Blades** is 4."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Swallow Whole Declare",
+          "abilityName": "Swallow Whole",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a dice. If the roll exceeds the target’s Health characteristic: 1 model in the target unit is slain.**Heal (X)** this unit, where **X** is an amount equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Swallow Whole Declare",
+          "abilityName": "Swallow Whole",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a dice. If the roll exceeds the target’s Health characteristic: 1 model in the target unit is slain.**Heal (X)** this unit, where **X** is an amount equal to the roll."
         }
       ],
@@ -1105,8 +1118,8 @@
         "Warherd"
       ],
       "art": "/heroes/ghorgon.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "jabberslythe",
@@ -1150,13 +1163,15 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Aura of Madness Declare",
+          "abilityName": "Aura of Madness",
+          "declare": "Roll a D3. On a 2+, pick up to a number of enemy units equal to the roll that are within 9\" of this unit to be the targets.",
           "effect": "For the rest of the turn, each time the unmodified hit roll for a combat attack made by the target is 1, inflict 1 mortal damage on the target after the FIGHT ability has been resolved."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Aura of Madness Declare",
+          "abilityName": "Aura of Madness",
+          "declare": "Roll a D3. On a 2+, pick up to a number of enemy units equal to the roll that are within 9\" of this unit to be the targets.",
           "effect": "For the rest of the turn, each time the unmodified hit roll for a combat attack made by the target is 1, inflict 1 mortal damage on the target after the FIGHT ability has been resolved."
         }
       ],
@@ -1167,8 +1182,8 @@
         "Beasts Of Chaos"
       ],
       "art": "/heroes/jabberslythe.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "tuskgor-chariots",
@@ -1183,22 +1198,22 @@
       "meleeWeapons": [
         {
           "name": "Despoiler Weapons",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Crit (2 Hits)"
           ]
         },
         {
           "name": "Tuskgors’ Iron-hard Tusks",
-          "atk": "5+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 4,
+          "hit": "5+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Companion"
           ]
@@ -1208,7 +1223,8 @@
         {
           "header": "Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Tuskgor Charge Declare",
+          "abilityName": "Tuskgor Charge",
+          "declare": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -1219,8 +1235,8 @@
         "Brayherd"
       ],
       "art": "/heroes/tuskgor-chariots.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "herdstone",
@@ -1235,7 +1251,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Entropic Lodestone Effect",
+          "abilityName": "Entropic Lodestone",
           "effect": "From the second battle round onwards, add 1 to the Rend characteristic of melee weapons used by friendly BEASTS OF CHAOS units while they are wholly within 24\" of this terrain feature. If this terrain feature is wholly within 18\" of the centre of the battlefield, this ability affects all friendly BEASTS OF CHAOS units on the battlefield instead of those wholly within 24\" of it."
         }
       ],
@@ -1258,13 +1274,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Booming Cacophony Effect",
+          "abilityName": "Booming Cacophony",
           "effect": "When this MANIFESTATION is set up, the range of this ability is 6\". Subtract 1 from wound rolls for attacks made by enemy units while they are within range of this MANIFESTATION’s ability."
         },
         {
           "header": "Start of Battle Round",
           "phaseColor": "navy",
-          "abilityName": "Louder and Louder Effect",
+          "abilityName": "Louder and Louder",
           "effect": "Increase the range of this MANIFESTATION’s ‘Booming Cacophony’ ability by 6\". This effect can be applied multiple times to this MANIFESTATION and is cumulative. If this MANIFESTATION is removed from play, this effect no longer applies."
         }
       ],
@@ -1287,24 +1303,24 @@
       "meleeWeapons": [
         {
           "name": "Murderous Beaks",
-          "atk": "4+",
-          "hit": "5+",
-          "wnd": "1",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "5+",
           "rnd": 1,
-          "dmg": ""
+          "dmg": 1
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Multiple Parts Effect",
+          "abilityName": "Multiple Parts",
           "effect": "When a number of damage points equal to this MANIFESTATION’s Health characteristic are allocated to it, this MANIFESTATION is destroyed and all of its parts are removed from play. Each time this MANIFESTATION moves, each of its parts must end within 1\" of at least 1 other part. Each part of this MANIFESTATION is armed with **Murderous Beaks**."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Harbingers of Dark Omens Effect",
+          "abilityName": "Harbingers of Dark Omens",
           "effect": "Subtract 5 from the control scores of enemy units while they are within 12\" of this unit."
         }
       ],
@@ -1328,11 +1344,11 @@
       "meleeWeapons": [
         {
           "name": "Taurine Horns",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "2",
-          "rnd": "D3",
-          "dmg": "",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": "D3",
           "abilities": [
             "Charge (+1 Damage)"
           ]
@@ -1342,7 +1358,8 @@
         {
           "header": "Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Trail of Destruction Declare",
+          "abilityName": "Trail of Destruction",
+          "declare": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.",
           "effect": "Roll a number of dice equal to the unmodified charge roll. For each 4+, inflict 1 mortal damage on the target. If any damage points are allocated to the target by this ability, the target has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -1364,25 +1381,29 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "An Eye for Loot Declare",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "An Eye for Loot Declare",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Swoop in Declare",
+          "abilityName": "Swoop in",
+          "declare": "Pick the **Grundstok Gunhauler** in this Regiment of Renown to use this ability if it is **studying the battlefield**.",
           "effect": "Set up the **Grundstok Gunhauler** on the battlefield more than 6\" from all enemy units that have an artefact of power and more than 9\" from all other enemy units. Then, set up all other units in this Regiment of Renown wholly within 3\" of the **Grundstok Gunhauler** and more than 6\" from all enemy units."
         },
         {
           "header": "Once Per Turn (Army), Your Combat Phase",
           "phaseColor": "red",
-          "abilityName": "What’s Yours Is Mine Declare",
+          "abilityName": "What’s Yours Is Mine",
+          "declare": "Pick an enemy unit in combat with a unit in this Regiment of Renown to be the target. Then, pick an artefact of power the target has.",
           "effect": "Roll a dice. Add 1 to the roll for each unit in this Regiment of Renown that is in combat with the target. On a 6+, the target no longer has that artefact of power."
         }
       ],
@@ -1397,19 +1418,21 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Shake the Earth Declare",
+          "abilityName": "Shake the Earth",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, double the amount of mortal damage inflicted.Subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Shake the Earth Declare",
+          "abilityName": "Shake the Earth",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, double the amount of mortal damage inflicted.Subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**timberrrrr!** Effect",
+          "abilityName": "Timberrrrr!",
           "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
         }
       ],
@@ -1424,13 +1447,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Fog of Despair Effect",
+          "abilityName": "Fog of Despair",
           "effect": "Subtract 1 from hit rolls for attacks that target units in this Regiment of Renown while they are wholly within 9\" of the **Harbinger of Decay** in this Regiment of Renown."
         },
         {
           "header": "Once Per Turn (Army), Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Nauseating Convalescence Effect",
+          "abilityName": "Nauseating Convalescence",
           "effect": "**Heal (1)** each unit in this Regiment of Renown."
         }
       ],
@@ -1445,37 +1468,42 @@
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Sparks of Profane Potential Effect",
+          "abilityName": "Sparks of Profane Potential",
           "effect": "If the **Magister** in the Regiment of Renown has been deployed, set up one of the following MANIFESTATIONS within 1\" of them: 1 **Burning Sigil of Tzeentch**1 **Tome of Eyes**1 **Daemonic Simulacrum**"
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Skilled Summoner Declare",
+          "abilityName": "Skilled Summoner",
+          "declare": "Pick the **Magister** in this Regiment of Renown to cast this spell, pick 1 of the MANIFESTATIONS from the list below that is not on the battlefield, then make a casting roll of 2D6: 1 **Burning Sigil of Tzeentch**1 **Tome of Eyes**1 **Daemonic Simulacrum**",
           "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Daemonic Simulacrum**, it must also be set up more than 9\" away from all enemy units."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Skilled Summoner Declare",
+          "abilityName": "Skilled Summoner",
+          "declare": "Pick the **Magister** in this Regiment of Renown to cast this spell, pick 1 of the MANIFESTATIONS from the list below that is not on the battlefield, then make a casting roll of 2D6: 1 **Burning Sigil of Tzeentch**1 **Tome of Eyes**1 **Daemonic Simulacrum**",
           "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Daemonic Simulacrum**, it must also be set up more than 9\" away from all enemy units."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Flickering Wyrdflame Declare",
+          "abilityName": "Flickering Wyrdflame",
+          "declare": "Pick an enemy unit that had any damage points inflicted on it this turn by WYRDFLAME SPELL abilities or attacks made with weapons that have the WYRDFLAME weapon ability to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Bolt of Tzeentch Declare",
+          "abilityName": "Bolt of Tzeentch",
+          "declare": "Pick the **Magister** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Inflict D3 mortal damage on the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Bolt of Tzeentch Declare",
+          "abilityName": "Bolt of Tzeentch",
+          "declare": "Pick the **Magister** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Inflict D3 mortal damage on the target."
         }
       ],
@@ -1490,7 +1518,7 @@
         {
           "header": "Reaction: You declared a FIGHT ability for a unit in this Regiment of Renown",
           "phaseColor": "navy",
-          "abilityName": "Bestial Domination **used by",
+          "abilityName": "Bestial Domination Used By: the Unit Using That Fight Ability.",
           "effect": "Pick a unit in this Regiment of Renown that has not used a FIGHT ability this turn to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
         }
       ],
@@ -1505,19 +1533,21 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Incubation Period Declare",
+          "abilityName": "Incubation Period",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Incubation Period Declare",
+          "abilityName": "Incubation Period",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Bursting with Life Effect",
+          "abilityName": "Bursting with Life",
           "effect": "If a friendly non-NURGLE’S GIFT unit would be destroyed, before the last model is removed from play, roll a dice. Add 1 to the roll for each other friendly non-NURGLE’S GIFT unit that has been destroyed this battle. On a 5+, pick a friendly unit that is festering within and set it up wholly within 6\" of that model. It can be set up in combat."
         }
       ],
@@ -1532,13 +1562,14 @@
         {
           "header": "Your Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**go Dat Way!** Declare",
+          "abilityName": "Go Dat Way!",
+          "declare": "Pick the **Dankhold Troggoth** in this Regiment of Renown to be the target if it is within 12\" of the **Loonboss** in this Regiment of Renown.",
           "effect": "For the rest of the turn, the target can still use CHARGE abilities even if it used a RETREAT ability in the same turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Taktikal Cowering Effect",
+          "abilityName": "Taktikal Cowering",
           "effect": "While the **Loonboss** in this Regiment of Renown is within the combat range of the **Dankhold Troggoth** in this Regiment of Renown: That **Loonboss** has WARD (4+).Each time you make a successful ward roll for that **Loonboss**, allocate 1 damage point to that **Dankhold Troggoth** after the damage sequence for that **Loonboss** has been resolved (ward rolls cannot be made for those damage points)."
         }
       ],
@@ -1553,37 +1584,43 @@
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         }
       ],
@@ -1593,21 +1630,26 @@
   ],
   "battleTraits": [
     {
-      "name": "Masters of the Wilderness Declare",
+      "name": "Masters of the Wilderness",
       "header": "Deployment Phase",
       "phaseColor": "green",
+      "flavor": "The wild lands of the Mortal Realms are the territory of the Beasts of Chaos, and they have dwelt in these places for longer than can be remembered.",
+      "declare": "Pick a friendly BEASTS OF CHAOS unit that has not been deployed.",
       "effect": "Set up that unit in reserve **in ambush**. It has now been deployed. **Designer’s Note:** Any number of friendly BEASTS OF CHAOS units can start the battle in reserve – even your entire Beasts of Chaos army!"
     },
     {
-      "name": "Beastherd Ambush Declare",
+      "name": "Beastherd Ambush",
       "header": "Your Movement Phase",
       "phaseColor": "gray",
+      "flavor": "As the beasts close upon their foes, horn-blasts sound in every direction, signalling the launch of a deadly ambush.",
+      "declare": "Pick a friendly BEASTS OF CHAOS unit that is **in ambush**.",
       "effect": "Set up that unit on the battlefield wholly within 9\" of a battlefield edge and more than 9\" from all enemy units. For the rest of the turn, add 1 to charge rolls for that unit."
     },
     {
-      "name": "Rituals of Ruin Effect",
+      "name": "Rituals of Ruin",
       "header": "Once Per Turn (Army), Your Hero Phase",
       "phaseColor": "amber",
+      "flavor": "The mightiest of the beastmen worship the power of primeval Chaos, slaughtering and devouring in order to be blessed with strength or to force their opponents into throes of primal savagery.",
       "effect": "Pick 1 of the following effects: **Warping Curse:** Pick an enemy unit within 12\" of a friendly BEASTS OF CHAOS HERO or, if there is a friendly BEASTS OF CHAOS HERO in reserve, within 12\" of a battlefield edge to be the target. Then, roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. **Brand of Wild Fury:** Pick a friendly BEASTS OF CHAOS unit wholly within 12\" of a friendly BEASTS OF CHAOS HERO or, if there is a friendly BEASTS OF CHAOS HERO in reserve, wholly within 12\" of a battlefield edge to be the target. Then, roll a dice. On a 2+, the target has WARD (6+) for the rest of the turn. **Bestial Instinct:** Pick a friendly BEASTS OF CHAOS unit wholly within 12\" of a friendly BEASTS OF CHAOS HERO or, if there is a friendly BEASTS OF CHAOS HERO in reserve, wholly within 12\" of a battlefield edge to be the target. Then, roll a dice. On a 2+, add 1 to wound rolls for the target’s combat attacks for the rest of the turn."
     }
   ],
@@ -1616,22 +1658,29 @@
       "name": "Alphabeast Instincts",
       "items": [
         {
-          "name": "Death-Grip Effect",
+          "name": "Death-Grip",
           "header": "Once Per Turn, Reaction: Opponent declared a SHOOT ability that targeted a friendly Beasts of Chaos unit",
           "phaseColor": "navy",
-          "effect": "If that friendly BEASTS OF CHAOS unit is not in combat and is wholly within 18\" of this unit, after the SHOOT ability has been resolved, that friendly unit can move 2D6\". It can move into combat."
+          "flavor": "As the enemy brings their firepower to bear, this general urges their kin to stay within claw’s grasp of their assailants.",
+          "effect": "If that friendly BEASTS OF CHAOS unit is not in combat and is wholly within 18\" of this unit, after the SHOOT ability has been resolved, that friendly unit can move 2D6\". It can move into combat.",
+          "points": 0
         },
         {
-          "name": "Bestial Cunning Declare",
+          "name": "Bestial Cunning",
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "effect": "Each target can immediately move D3\". The targets cannot move into combat during any part of that move."
+          "flavor": "Bestial warlords might lack the tactical nous of trained soldiers, but there are few creatures more adept at sniffing out an enemy’s weakness and violently exploiting it.",
+          "declare": "Pick up to 3 friendly BEASTS OF CHAOS units wholly within 12\" of this unit that were set up this turn using the ‘Beastherd Ambush’ ability to be the targets.",
+          "effect": "Each target can immediately move D3\". The targets cannot move into combat during any part of that move.",
+          "points": 0
         },
         {
-          "name": "Propagator of Ruin Effect",
+          "name": "Propagator of Ruin",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "While this unit is on the battlefield, you can use the ‘Rituals of Ruin’ ability twice per turn in your hero phase instead of once per turn. You cannot pick the same effect more than once per turn."
+          "flavor": "This general seethes with anarchic power and with their every action seeks to promulgate the majesty of Chaos.",
+          "effect": "While this unit is on the battlefield, you can use the ‘Rituals of Ruin’ ability twice per turn in your hero phase instead of once per turn. You cannot pick the same effect more than once per turn.",
+          "points": 0
         }
       ]
     }
@@ -1641,22 +1690,30 @@
       "name": "Anarchic Relics",
       "items": [
         {
-          "name": "Slitherwrack Helm Effect",
+          "name": "Slitherwrack Helm",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "Subtract 1 from charge rolls for enemy units while they are within 12\" of this unit."
+          "flavor": "This war-helm was fashioned from the skull of an infamous toad dragon; its pure repulsiveness causes enemies to retch and reel, rendering them helpless in their disgust.",
+          "effect": "Subtract 1 from charge rolls for enemy units while they are within 12\" of this unit.",
+          "points": 0
         },
         {
-          "name": "Gnarlstaff of Morghur Declare",
+          "name": "Gnarlstaff of Morghur",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "effect": "Roll a dice. On a 2+, ward rolls cannot be made for the target for the rest of the turn."
+          "flavor": "Infused with the corrupting taint of the Shadowgave, the hideous mewling sounds emitted by this staff unmake the arcane wards of the enemy.",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target.",
+          "effect": "Roll a dice. On a 2+, ward rolls cannot be made for the target for the rest of the turn.",
+          "points": 0
         },
         {
-          "name": "Brayblast Trumpet Declare",
+          "name": "Brayblast Trumpet",
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "effect": "Roll a dice. On a 4+, set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of a battlefield edge and more than 9\" from all enemy units."
+          "flavor": "Carved from the bone of a Shaggoth, the thunderous blasts of this horn draw the true children of Chaos towards it.",
+          "declare": "Pick a friendly non-UNIQUE BEASTS OF CHAOS INFANTRY or non-CAVALRY unit that started the battle with 2 or more models and that has been destroyed to be the target.",
+          "effect": "Roll a dice. On a 4+, set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of a battlefield edge and more than 9\" from all enemy units.",
+          "points": 0
         }
       ]
     }
@@ -1667,23 +1724,29 @@
       "points": 0,
       "items": [
         {
-          "name": "Viletide Declare",
+          "name": "Viletide",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "A seemingly ceaseless wave of bile, gore and writhing insects crashes into the enemy.",
+          "declare": "Pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Inflict D3 mortal damage on the target. In addition, until the start of your next turn, the target cannot use commands.",
           "spellPoints": 7
         },
         {
-          "name": "Vicious Stranglethorns Declare",
+          "name": "Vicious Stranglethorns",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Twisting, thorn-covered vines erupt from the undergrowth to ensnare the foe.",
+          "declare": "Pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: Halve the target’s Move characteristic.Subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.",
           "spellPoints": 8
         },
         {
-          "name": "Devolve Declare",
+          "name": "Devolve",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Delving into the minds of their enemies, the shaman magnifies the savage and animalistic parts of their foes’ psyches until they are little more than growling beasts.",
+          "declare": "Pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, pick a visible enemy non-HERO unit within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: The target unit has a maximum control score of 1.The target cannot use commands.Each time the target moves, if the caster is on the battlefield, the target must end that move no further from the caster than it was at the start of the move.",
           "spellPoints": 7
         }
@@ -1696,55 +1759,30 @@
       "name": "Bestial Manifestations",
       "items": [
         {
-          "name": "Summon Wildfire Taurus Declare",
+          "name": "Summon Wildfire Taurus",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Wisps of flame develop into a roaring, charging beast of black smoke and wildfire.",
+          "declare": "If there is not a friendly **Wildfire Taurus** on the battlefield, pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Wildfire Taurus** wholly within 18\" of the caster and more than 9\" from all enemy units.",
           "spellPoints": 7
         },
         {
-          "name": "Summon Ravening Direflock Declare",
+          "name": "Summon Ravening Direflock",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Dark feathers borne on the wind coalesce to form the terrible shapes of the Ravening Direflock.",
+          "declare": "If there is not a friendly **Ravening Direflock** on the battlefield, pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Ravening Direflock** wholly within 18\" of the caster and more than 9\" from all enemy units. A **Ravening Direflock** has 3 parts that must each be set up within 1\" of at least 1 other part.",
           "spellPoints": 7
         },
         {
-          "name": "Summon Doomblast Dirgehorn Declare",
+          "name": "Summon Doomblast Dirgehorn",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Drawn from beneath the earth, animal bones are fused into the shape of a giant horn.",
+          "declare": "If there is not a friendly **Doomblast Dirgehorn** on the battlefield, pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Doomblast Dirgehorn** wholly within 18\" of the caster.",
-          "spellPoints": 6
-        },
-        {
-          "name": "Charge Declare",
-          "header": "Your Charge Phase",
-          "phaseColor": "orange",
-          "effect": "That unit can move a distance up to the value of the **charge roll**. That unit **can** move through the combat ranges of any enemy units and **must** end that move within 1/2\" of a visible enemy unit. If it does so, the unit using this ability has **charged**."
-        },
-        {
-          "name": "Ward Save Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "In step 1 of the damage sequence (see 18.0), make a **ward roll** of D6 for each **damage point** in this unit’s **damage pool**. If the roll equals or exceeds this unit’s **ward value**, remove that damage point from the damage pool."
-        },
-        {
-          "name": "Beastherd Ambush Declare",
-          "header": "Your Movement Phase",
-          "phaseColor": "gray",
-          "effect": "Set up that unit on the battlefield wholly within 9\" of a battlefield edge and more than 9\" from all enemy units. For the rest of the turn, add 1 to charge rolls for that unit."
-        },
-        {
-          "name": "Rituals of Ruin Effect",
-          "header": "Once Per Turn (Army), Your Hero Phase",
-          "phaseColor": "amber",
-          "effect": "Pick 1 of the following effects: **Warping Curse:** Pick an enemy unit within 12\" of a friendly BEASTS OF CHAOS HERO or, if there is a friendly BEASTS OF CHAOS HERO in reserve, within 12\" of a battlefield edge to be the target. Then, roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. **Brand of Wild Fury:** Pick a friendly BEASTS OF CHAOS unit wholly within 12\" of a friendly BEASTS OF CHAOS HERO or, if there is a friendly BEASTS OF CHAOS HERO in reserve, wholly within 12\" of a battlefield edge to be the target. Then, roll a dice. On a 2+, the target has WARD (6+) for the rest of the turn. **Bestial Instinct:** Pick a friendly BEASTS OF CHAOS unit wholly within 12\" of a friendly BEASTS OF CHAOS HERO or, if there is a friendly BEASTS OF CHAOS HERO in reserve, wholly within 12\" of a battlefield edge to be the target. Then, roll a dice. On a 2+, add 1 to wound rolls for the target’s combat attacks for the rest of the turn."
-        },
-        {
-          "name": "Mystic Shield Declare",
-          "header": "Your Hero Phase",
-          "phaseColor": "amber",
-          "effect": "The target has WARD (6+) this turn.",
           "spellPoints": 6
         }
       ]

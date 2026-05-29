@@ -1,0 +1,4497 @@
+{
+  "id": "sbgl",
+  "name": "Soulblight Gravelords",
+  "armiesOfRenown": [
+    {
+      "name": "Barrow Legion",
+      "battleTraits": [
+        {
+          "name": "The Royal Crypt Declare",
+          "header": "Once Per Battle, Deployment Phase",
+          "phaseColor": "green",
+          "effect": "Set up 3 **Cursed Sepulchres** wholly within friendly territory, each within ½\" of any of the others and more than 3\" from all objectives and other terrain features. After you have done so, they have been deployed and they are considered to be a single **Cursed Sepulchre** terrain feature that has a Health characteristic of 24 instead of 8."
+        },
+        {
+          "name": "Grave Sentinels Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "The melee weapons used by friendly BARROW LEGION units have Anti-charge (+1 Rend) while they are wholly within 9\" of a friendly **Cursed Sepulchre**."
+        },
+        {
+          "name": "All to Dust Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "In the third and subsequent battle rounds, while a friendly **Cursed Sepulchre** is on the battlefield, subtract 1 from save rolls for enemy units."
+        },
+        {
+          "name": "Gifts to the Petty Kingdoms Declare",
+          "header": "Once Per Battle, Deployment Phase",
+          "phaseColor": "green",
+          "effect": "Give each target 1 artefact of power from the ‘Barrow Legion’ Army of Renown rules. **Designer’s Note:** These artefacts of power are given to the HEROES during the deployment phase, not during army composition."
+        },
+        {
+          "name": "Endless Legions of Bone Declare",
+          "header": "Once Per Battle Round (Army), Any Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of a friendly BARROW LEGION HERO or wholly within 6\" of a friendly **Cursed Sepulchre**. It must be set up more than 9\" from all enemy units. If it is your movement phase, you can set up the replacement unit more than 3\" from all enemy units instead of more than 9\", but if you set it up within 9\" of any enemy units, it cannot use CHARGE abilities this turn."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Restless Tyrant Declare",
+              "header": "Your Movement Phase",
+              "phaseColor": "gray",
+              "effect": "Add 2\" to the target’s Move characteristic for the rest of the turn."
+            },
+            {
+              "name": "Spirit-Eater Effect",
+              "header": "End of Any Turn",
+              "phaseColor": "purple",
+              "effect": "If any models were slain by your general this turn, **Heal (D6)** your general."
+            },
+            {
+              "name": "Lord of the Arcane Aegis Effect",
+              "header": "Deployment Phase",
+              "phaseColor": "green",
+              "effect": "Pick 1 of the following keywords: INFANTRYCAVALRYMONSTERBEASTFor the rest of the battle, each time an attack targets this unit, if the attacking unit has the keyword you picked, an unmodified save roll of 4+ for that attack is always successful."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Ring of Stricken Souls Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "This unit has WARD (5+)."
+            },
+            {
+              "name": "Crown of Cold Command Declare",
+              "header": "Once Per Turn, Any Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Roll a dice. On a 3+: If the target is damaged, **Heal (3)** the target.If the target is not damaged, return a number of slain models to it with a combined Health characteristic of up to 3."
+            },
+            {
+              "name": "Crypt Dagger Declare",
+              "header": "Once Per Battle, End of Any Turn",
+              "phaseColor": "purple",
+              "effect": "Inflict D6 mortal damage on the target."
+            },
+            {
+              "name": "Grave-Sand Pendant Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "If this unit would be destroyed, before removing it from play, roll a dice. On a 3+, this unit is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (1)** this unit. This unit cannot use this ability again for the rest of the battle."
+            },
+            {
+              "name": "Amulet of Nightmares Declare",
+              "header": "Once Per Battle, Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "Roll a dice. On a 2+, the target has STRIKE-LAST this phase."
+            }
+          ]
+        }
+      ],
+      "spellLore": [],
+      "prayerLore": [],
+      "manifestationLore": []
+    },
+    {
+      "name": "Knights of the Crimson Keep",
+      "battleTraits": [
+        {
+          "name": "The Crimson Keep Declare",
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "effect": "Set up that unit in reserve **in the Crimson Keep**. It has now been deployed. You cannot set up more friendly units **in the Crimson Keep** than there are on the battlefield."
+        },
+        {
+          "name": "Carve a Bloody Path Declare",
+          "header": "Your Charge Phase",
+          "phaseColor": "orange",
+          "effect": "That unit can use a CHARGE ability even though it is in combat and even if it has already used a CHARGE ability this turn."
+        },
+        {
+          "name": "From a Quarter Unseen Declare",
+          "header": "Once Per Battle (Army), Any Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Set up each target wholly within 9\" of the battlefield edge and more than 9\" from all enemy units. If you set up any units using this ability in the third or a subsequent battle round, do not spend any command points when using the ‘Carve a Bloody Path’ command this turn."
+        },
+        {
+          "name": "Blood Rampage Declare",
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "This unit can make a move of 2D6\". It must end that move in combat with the target unit. Then, roll a dice. If the roll exceeds the target unit’s Health characteristic, 1 model in the target unit is slain. After this ability has been resolved, this unit cannot use RAMPAGE abilities for the rest of the turn."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Immortal Dedication Effect",
+              "header": "Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "This unit receives D3 **martial prowess tokens**. Each **martial prowess token** can be spent to do 1 of the following: Re-roll a hit roll for this unit.Re-roll a wound roll for this unit.Re-roll a save roll for this unit. At the start of the next turn, remove all this unit’s **martial prowess tokens**."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Chalice of the Blood Dragon Effect",
+              "header": "Once Per Battle, End of Any Turn",
+              "phaseColor": "purple",
+              "effect": "**Heal (3D3)** this unit."
+            }
+          ]
+        }
+      ],
+      "spellLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Siphon Strength Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Inflict D3 mortal damage on the target. For the rest of the turn, add 1 to hit rolls for attacks made by the caster.",
+              "spellPoints": 7
+            },
+            {
+              "name": "Deathly Gale Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for the target, to a maximum of 3.",
+              "spellPoints": 7
+            },
+            {
+              "name": "Awakened Fury Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Add 1 to the Damage characteristic of the target’s Companion melee weapons until the start of your next turn.",
+              "spellPoints": 7
+            }
+          ]
+        }
+      ],
+      "prayerLore": [],
+      "manifestationLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Summon Unholy Reliquary Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Set up an **Unholy Reliquary** wholly within 18\" of the caster.",
+              "spellPoints": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Scions of Nulahmia",
+      "battleTraits": [
+        {
+          "name": "The Rising Dead Effect",
+          "header": "Once Per Battle (Army), Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Set up this unit anywhere on the battlefield wholly within 3\" of a battlefield edge and more than 6\" from all enemy units."
+        },
+        {
+          "name": "Aura of Antiquity Declare",
+          "header": "Once Per Turn (Army), Your Combat Phase",
+          "phaseColor": "red",
+          "effect": "Roll a dice. On a 3+, subtract 1 from the Rend characteristic of the target’s melee weapons until the start of your next turn."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Keeper of the Royal Menagerie Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of this unit and more than 9\" from all enemy units."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Amulet of Leeches Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "While this unit is within the combat range of a friendly Dire Wolves or Fell Bats unit: This unit has WARD (5+).Each time you make a successful ward roll for this unit, allocate 1 damage point to a friendly **Dire Wolves** or **Fell Bats** unit within this unit’s combat range after the damage sequence for this unit has been resolved (ward rolls cannot be made for those damage points)."
+            }
+          ]
+        }
+      ],
+      "spellLore": [
+        {
+          "name": "The Anvil of Apotheosis",
+          "items": []
+        },
+        {
+          "name": "Step 1 - Set a Destiny Point Limit",
+          "items": []
+        },
+        {
+          "name": "Step 2 - Fill Out The Starting Warscroll",
+          "items": []
+        },
+        {
+          "name": "Step 3 - Choose an Archetype",
+          "items": []
+        },
+        {
+          "name": "Step 4 - Pick Your Hero's Origin And/Or Flaw",
+          "items": []
+        },
+        {
+          "name": "Origins",
+          "items": [
+            {
+              "name": "Fabled Heirlooms Effect",
+              "header": "Passive -4DP",
+              "phaseColor": "navy",
+              "effect": "When this unit is added to your Order of Battle, you can immediately give it 1 artefact of power."
+            },
+            {
+              "name": "Acolyte of Necros Effect",
+              "header": "Passive -2DP",
+              "phaseColor": "navy",
+              "effect": "Each time this unit successfully casts a spell in your hero phase and the casting roll was an unmodified 10+, add 1 to this unit’s power level until the start of your next turn."
+            },
+            {
+              "name": "Beast Form Effect",
+              "header": "Your Hero Phase -4DP",
+              "phaseColor": "amber",
+              "effect": "Pick 1 of the following units to be this unit’s **beast form**: A **Dire Wolves** unit with 1 model.A **Fell Bats** unit with 1 model.Set up the **beast form** unit within 1\" of this unit, then remove this unit from the battlefield. The **beast form** unit can use MOVE and CORE abilities in your next movement phase. If the **beast form** unit is destroyed, before it is removed from play, set up this unit on the battlefield once more within 1\" of it. In addition, in any combat phase before FIGHT abilities are used, or at the end of any turn, you can have the **beast form** unit transform back into this unit. If you do so, set up this unit within l\" of the **beast form** unit and remove the **beast form** unit from the battlefield. This ability can only be used by an INFANTRY hero."
+            }
+          ]
+        },
+        {
+          "name": "Flaws",
+          "items": [
+            {
+              "name": "Repulsed by the Sacred Effect",
+              "header": "Passive +4DP",
+              "phaseColor": "navy",
+              "effect": "You cannot make ward rolls for this unit while it is within 12\" of an enemy PRIEST or for damage inflicted on it by a PRAYER ability."
+            },
+            {
+              "name": "Tenuous Grip on Undeath Declare",
+              "header": "End of Your Turn +2DP",
+              "phaseColor": "purple",
+              "effect": "Allocate 1 damage point to this unit (a ward roll cannot be made for that damage point)."
+            },
+            {
+              "name": "Fractured Mind Effect",
+              "header": "Start of Battle Round +2DP",
+              "phaseColor": "navy",
+              "effect": "Roll a dice. On a 1-3, for the rest of the battle round, this unit cannot use commands and any heroic trait they have has no effect."
+            },
+            {
+              "name": "Picky Eater Effect",
+              "header": "Passive +4DP",
+              "phaseColor": "navy",
+              "effect": "This uo it cannot be picked as a target for the ’The Hunger’ ability unless your opponent’s general has the ORDER keyword. This flaw can only be picked for a VAMPIRE hero."
+            }
+          ]
+        },
+        {
+          "name": "Step 5 - Choose a Battle Mount",
+          "items": []
+        },
+        {
+          "name": "Step 6 - Battle Mount Upgrades",
+          "items": [
+            {
+              "name": "Crushing Stomp Declare",
+              "header": "Once Per Turn (Army), Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+            },
+            {
+              "name": "Feed on Sorcery Declare",
+              "header": "Once Per Turn (Army), Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "Roll a dice. On a 3+, for the rest of the turn, ward rolls cannot be made for the target and add 1 to the Damage characteristic of this unit’s Companion melee weapons."
+            },
+            {
+              "name": "Wails of the Damned Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Subtract 3 from the control scores of enemy units while they a re within 12\" of this unit."
+            }
+          ]
+        },
+        {
+          "name": "Step 7 - Pick any Other Upgrades",
+          "items": [
+            {
+              "name": "Undying Companion Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "This unit’s **Undying Companion** is a token. This unit has WARD (5+) while its **Undying Companion** is on the battlefield. If you make an unmodified ward roll of 1 for this unit, remove its **Undying Companion** from the battlefield."
+            },
+            {
+              "name": "Become the Swarm Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "When this unit is destroyed, roll a D3 for each enemy unit in combat with it. On a 2+, infl ict an amount of mortal damage on that enemy unit equal to the roll."
+            },
+            {
+              "name": "Master of Dark Magics Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "While this unit is not in combat, add 1 to casting rolls for this unit."
+            }
+          ]
+        }
+      ],
+      "prayerLore": [],
+      "manifestationLore": []
+    }
+  ],
+  "heroes": [
+    {
+      "id": "belladamma-volga-first-of-the-vyrkos",
+      "name": "Belladamma Volga First of the Vyrkos",
+      "points": 220,
+      "move": "8\"",
+      "health": 9,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "60mm",
+      "meleeWeapons": [
+        {
+          "name": "Timeworn Scimitar",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Lupine Fangs and Claws",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "First of the Vyrkos",
+          "effect": "Add 3 to the control scores of friendly **Radukar the Wolf**, **Radukar the Beast**, **Ivya Volga**, **Lady Annika** and **Kritza** units while they are wholly within 18\" of this unit."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Under a Killing Moon",
+          "declare": "Pick up to 3 visible friendly Dire Wolves units wholly within 18\" of this unit to be the targets, then make a casting roll of 2D6.",
+          "effect": "For the rest of the turn: Add 1 to the Rend characteristic of the targets’ melee weapons (including Companion weapons).The targets can ignore the effect of the ‘Beast’ ability."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Under a Killing Moon",
+          "declare": "Pick up to 3 visible friendly Dire Wolves units wholly within 18\" of this unit to be the targets, then make a casting roll of 2D6.",
+          "effect": "For the rest of the turn: Add 1 to the Rend characteristic of the targets’ melee weapons (including Companion weapons).The targets can ignore the effect of the ‘Beast’ ability."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Wolfguard",
+          "effect": "While this unit is within the combat range of a friendly **Dire Wolves** unit: This unit has WARD (4+).Each time you make a successful ward roll for this unit, allocate 1 damage point to a friendly **Dire Wolves** unit within this unit’s combat range after the damage sequence for this unit has been resolved (ward rolls cannot be made for those damage points)."
+        }
+      ],
+      "regimentOptions": [
+        "Any Vyrkos Retainer",
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Cavalry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/belladamma-volga-first-of-the-vyrkos.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "vampire-lord-on-nightmare-steed",
+      "name": "Vampire Lord on Nightmare Steed",
+      "points": 190,
+      "move": "12\"",
+      "health": 7,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "meleeWeapons": [
+        {
+          "name": "Dynastic Cavalier Weapon",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Nightmare’s Hooves and Teeth",
+          "atk": 3,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Reaction: You declared a CHARGE ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "’for Glory! for Blood!’",
+          "effect": "You can re-roll the charge roll for that CHARGE ability. Then, before the charge move is made, you can pick a friendly **Blood Knights** unit that is not in combat, is wholly within 12\" of this unit and has not used a CHARGE ability this turn to be the target. If this unit charges, then, immediately after the CHARGE ability used by this unit has been resolved, the target can immediately use the ‘Charge’ ability even if it is not your charge phase. In addition, you can re-roll charge rolls for the target this phase."
+        },
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Strike at the Heart",
+          "declare": "Pick a friendly **Blood Knights** unit that charged this turn and is wholly within 12\" of this unit to be the target.",
+          "effect": "Add 1 to the Rend characteristic of that unit’s **Templar Weapons** for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Cavalry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/vampire-lord-on-nightmare-steed.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "wight-king-on-skeleton-steed",
+      "name": "Wight King on Skeleton Steed",
+      "points": 180,
+      "move": "10\"",
+      "health": 8,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "meleeWeapons": [
+        {
+          "name": "King’s Relic Weapon",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)",
+            "Crit (Mortal)"
+          ]
+        },
+        {
+          "name": "Skeletal Steed’s Hooves and Teeth",
+          "atk": 2,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ancient Barrow Curse",
+          "effect": "If an attack made with this unit’s **King’s Relic Weapon** scores a critical hit, the target unit becomes **cursed** for the rest of the battle. Subtract 1 from save rolls for **cursed** units even if this unit has been destroyed. **Designer’s Note:** Multiple enemy units can become cursed by this ability but the same enemy unit cannot become cursed more than once."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Immortal Conqueror",
+          "declare": "Pick an objective or terrain feature within enemy territory.",
+          "effect": "For the rest of the turn, add 1 to hit rolls for attacks made by friendly DEATHRATTLE units while they are wholly within 6\" of that objective or terrain feature."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Deathrattle Overseer",
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Hero",
+        "Cavalry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deathrattle"
+      ],
+      "art": "/heroes/wight-king-on-skeleton-steed.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "wight-lord-on-skeletal-steed",
+      "name": "Wight Lord on Skeletal Steed",
+      "points": 110,
+      "move": "10\"",
+      "health": 7,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "meleeWeapons": [
+        {
+          "name": "Lord’s Tomb Blade",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)",
+            "Crit (Mortal)"
+          ]
+        },
+        {
+          "name": "Skeletal Steed’s Hooves and Teeth",
+          "atk": 2,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Lord of Trampling Bones",
+          "effect": "Add 1 to charge rolls for friendly DEATHRATTLE CAVALRY units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Royal Companions",
+          "effect": "Pick a friendly non-HERO DEATHRATTLE CAVALRY unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
+        }
+      ],
+      "regimentOptions": [
+        "Any DEATHRATTLE"
+      ],
+      "keywords": [
+        "Hero",
+        "Cavalry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deathrattle"
+      ],
+      "art": "/heroes/wight-lord-on-skeletal-steed.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "blades-of-the-hollow-king",
+      "name": "Blades of the Hollow King",
+      "points": 290,
+      "move": "6\"",
+      "health": 6,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 3,
+      "meleeWeapons": [
+        {
+          "name": "Ezechiarian Greatsword",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        },
+        {
+          "name": "Sissendra’s Twin Blades",
+          "atk": 8,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        },
+        {
+          "name": "Kennistrix’s Fangs",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 3,
+          "dmg": "D3",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Retribution or Salvation",
+          "declare": "This unit can cast this spell while its Cado Ezechiar is on the battlefield. Pick a visible unit within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "If the target is an enemy unit, inflict D3 mortal damage on it. If the target is a friendly DEATHRATTLE or DEADWALKERS unit, subtract 1 from wound rolls for combat attacks that target that unit for the rest of the turn."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Aurelias",
+          "declare": "This unit can use this ability while its **Aurelias** is on the battlefield.",
+          "effect": "Pick 1 of the following to apply for the rest of the turn: Add 1 to this unit’s power level.Each time a casting roll is made for this unit, you can re-roll 1 of the dice."
+        },
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Solia, the Tutor",
+          "declare": "This unit can use this ability while its **Cado Ezechiar** is on the battlefield.",
+          "effect": "Pick 1 of the following to apply for the rest of the turn: This unit has WARD (5+).This unit’s **Ezechiarian Greatsword** has Crit (Mortal)."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/blades-of-the-hollow-king.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "ivya-volga-the-outcast",
+      "name": "Ivya Volga The Outcast",
+      "points": 100,
+      "move": "6\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "rangeWeapons": [
+        {
+          "name": "Bat Swarm’s Needling Fangs",
+          "rng": "12\"",
+          "atk": "2D6",
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Heirloom Axe",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Shrieking Swarm",
+          "effect": "Subtract 1 from hit rolls for attacks that target this unit."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Total Dominance",
+          "declare": "Make a casting roll of 2D6.",
+          "effect": "For the rest of the turn, subtract 5 from the control scores of enemy MONSTERS while they are within 12\" of this unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Total Dominance",
+          "declare": "Make a casting roll of 2D6.",
+          "effect": "For the rest of the turn, subtract 5 from the control scores of enemy MONSTERS while they are within 12\" of this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Behemoth’s Bane",
+          "effect": "Subtract 2 from the Attacks characteristic of enemy MONSTERS melee weapons while they are in combat with this unit."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/ivya-volga-the-outcast.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "kritza-the-rat-prince",
+      "name": "Kritza the Rat Prince",
+      "points": 70,
+      "move": "6\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "60 × 35mm",
+      "meleeWeapons": [
+        {
+          "name": "Gnawblade",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Scurrying Retreat",
+          "effect": "If this unit is in combat, roll a dice. On a 3+, this unit can immediately use the ‘Retreat’ ability as if it were your movement phase without any mortal damage being inflicted on it."
+        },
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "The Verminous Court",
+          "declare": "Pick an enemy unit in combat with this unit to be the target, then pick an artefact of power that the target has.",
+          "effect": "Roll a dice. On a 3+, the target no longer has that artefact of power."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/kritza-the-rat-prince.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "lady-annika-the-thirsting-blade",
+      "name": "Lady Annika the Thirsting Blade",
+      "points": 100,
+      "move": "6\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "60 × 35mm",
+      "meleeWeapons": [
+        {
+          "name": "The Blade Proboscian",
+          "atk": 7,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Supernatural Speed",
+          "declare": "Pick this unit if it has not been deployed.",
+          "effect": "Set up this unit in reserve **lying in wait**. It has now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Supernatural Speed",
+          "declare": "Pick this unit if it has not been deployed.",
+          "effect": "Set up this unit in reserve **lying in wait**. It has now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Starving Nightmare",
+          "declare": "Pick this unit if it is **lying in wait**.",
+          "effect": "Set up this unit wholly within enemy territory and more than 9\" from all enemy units."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Kiss of the Blade Proboscian",
+          "declare": "Pick an enemy unit that was allocated any damage points inflicted by this unit’s combat attacks this turn to be the target.",
+          "effect": "Roll a dice. On a 2+, subtract 1 from save rolls for the target for the rest of the battle."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Infantry",
+        "Ward (4+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/lady-annika-the-thirsting-blade.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "necromancer",
+      "name": "Necromancer",
+      "points": 120,
+      "move": "5\"",
+      "health": 5,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Mortis Staff",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Undead Minions",
+          "effect": "While this unit is within the combat range of a friendly DEATHRATTLE or DEADWALKERS unit: This unit has WARD (4+).Each time you make a successful ward roll for this unit, allocate 1 damage point to a friendly DEATHRATTLE or DEADWALKERS unit within this unit’s combat range after the damage sequence for this unit has been resolved (ward rolls cannot be made for those damage points)."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Vanhel’s Danse Macabre",
+          "declare": "Pick a friendly DEATHRATTLE or DEADWALKERS unit wholly within 12\" of this unit to be the target.",
+          "effect": "The target can use 2 FIGHT abilities this phase. After the first is used, the target has STRIKE-LAST for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS",
+        "0-1 Deathrattle Overseer"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords"
+      ],
+      "art": "/heroes/necromancer.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "radukar-the-wolf",
+      "name": "Radukar the Wolf",
+      "points": 130,
+      "move": "6\"",
+      "health": 7,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "meleeWeapons": [
+        {
+          "name": "Vyrkos Barrow-blade",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Master of the Pack",
+          "declare": "Make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, you can re-roll charge rolls for friendly SOULBLIGHT GRAVELORDS INFANTRY units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Master of the Pack",
+          "declare": "Make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, you can re-roll charge rolls for friendly SOULBLIGHT GRAVELORDS INFANTRY units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Call to the Hunt",
+          "effect": "If this unit charged this turn, for the rest of the turn, add 1 to wound rolls for combat attacks made by friendly DEATHRATTLE and DEADWALKERS units while they are wholly within 12\" of this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Vyrkos Retainer",
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/radukar-the-wolf.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "sekhar-fang-of-nulahmia",
+      "name": "Sekhar Fang of Nulahmia",
+      "points": 160,
+      "move": "6\"",
+      "health": 6,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "60 × 35mm",
+      "meleeWeapons": [
+        {
+          "name": "Nulahmian Warglaive",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        },
+        {
+          "name": "Ouboroth’s Godhusk Fangs",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D3",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle, Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "The Time-Swallowers Maw",
+          "declare": "Pick each enemy unit in combat with this unit to be the targets.",
+          "effect": "This unit cannot use the ‘Serpentine Agility’ ability for the rest of the battle. Roll 2D6 for each target. If the roll exceeds the target’s Move characteristic, inflict an amount of mortal damage on the target equal to the difference between the roll and its Move characteristic."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Serpentine Agility",
+          "effect": "If the unmodified hit roll for an attack that targets this unit is 1-4, the attack fails and the attack sequence ends."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Death’s Construction",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, while they are wholly within 6\" of this unit, friendly SOULBLIGHT GRAVELORDS units cannot be picked to be the target of abilities used by the target other than FIGHT abilities."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Death’s Construction",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, while they are wholly within 6\" of this unit, friendly SOULBLIGHT GRAVELORDS units cannot be picked to be the target of abilities used by the target other than FIGHT abilities."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/sekhar-fang-of-nulahmia.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "vampire-lord",
+      "name": "Vampire Lord",
+      "points": 140,
+      "move": "6\"",
+      "health": 5,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "meleeWeapons": [
+        {
+          "name": "Dynastic War-relic",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Anti-HERO (+1 Rend)",
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Sanguine Blur",
+          "effect": "Roll a dice. On a 3+, remove this unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy non-HERO units and more than 3\" from all enemy HEROES."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/vampire-lord.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "wight-king",
+      "name": "Wight King",
+      "points": 80,
+      "move": "4\"",
+      "health": 5,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Baleful Tomb Blade",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "King of Shambling Bones",
+          "declare": "Pick a friendly DEATHRATTLE unit within this unit’s combat range to be the target.",
+          "effect": "Roll a dice. On a 3+, the target’s melee weapons have Crit (2 Hits) for the rest of the turn."
+        },
+        {
+          "header": "Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Ancient Strategies",
+          "effect": "Pick a friendly non-HERO DEATHRATTLE INFANTRY unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved. If it is picked to do so, add 1 to hit rolls for the target’s attacks for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deathrattle"
+      ],
+      "art": "/heroes/wight-king.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "cado-ezechiar-the-hollow-king",
+      "name": "Cado Ezechiar The Hollow King",
+      "points": 150,
+      "move": "6\"",
+      "health": 6,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "meleeWeapons": [
+        {
+          "name": "Ezechiarian Greatsword",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "The Court of the Lost",
+          "effect": "Roll a dice. On a 2+, pick 1 of the following effects to apply until the start of your next turn. This unit has a Move characteristic of 12\".Add 1 to casting rolls, unbinding rolls and banishment rolls for this unit.This unit’s melee weapons have Crit (Mortal)."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Retribution or Salvation",
+          "declare": "Pick a visible unit within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "If the target is an enemy unit, inflict D3 mortal damage on it. If the target is a friendly DEATHRATTLE or DEADWALKERS unit, subtract 1 from wound rolls for combat attacks that target that unit for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Retribution or Salvation",
+          "declare": "Pick a visible unit within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "If the target is an enemy unit, inflict D3 mortal damage on it. If the target is a friendly DEATHRATTLE or DEADWALKERS unit, subtract 1 from wound rolls for combat attacks that target that unit for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/cado-ezechiar-the-hollow-king.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "gorslav-the-gravekeeper",
+      "name": "Gorslav the Gravekeeper",
+      "points": 120,
+      "move": "5\"",
+      "health": 6,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "meleeWeapons": [
+        {
+          "name": "Gravekeeper’s Spade",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Keeper of the Corpse-Gardens",
+          "effect": "While this unit is within the combat range of a friendly **Deadwalker Zombies** unit: This unit has WARD (4+).Each time you make a successful ward roll for this unit, allocate 1 damage point to a friendly **Deadwalker Zombies** unit within this unit’s combat range after the damage sequence for this unit has been resolved (ward rolls cannot be made for those damage points)."
+        },
+        {
+          "header": "Once Per Battle, Reaction: You declared the ‘Endless Legions’ ability and picked a friendly DEADWALKERS unit to be the target",
+          "phaseColor": "navy",
+          "abilityName": "Arise! Arise!",
+          "effect": "When resolving the effect of the ‘Endless Legions’ ability, set up the replacement unit wholly within 3\" of this unit instead of wholly within 12\" and more than 3\" from all enemy units instead of more than 9\", even if it is not your movement phase. The replacement unit can still use CHARGE abilities this turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any DEADWALKERS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deadwalkers"
+      ],
+      "art": "/heroes/gorslav-the-gravekeeper.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "scourge-of-ghyran-sekhar-fang-of-nulahmia",
+      "name": "Scourge of Ghyran Sekhar Fang of Nulahmia",
+      "points": 190,
+      "move": "6\"",
+      "health": 6,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "60 × 35mm",
+      "meleeWeapons": [
+        {
+          "name": "Ouboroth’s Godhusk Fangs",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D3",
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Nulahmian Warglaive",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn, Reaction: Opponent declared a command for a visible enemy unit within 18\" of this unit",
+          "phaseColor": "navy",
+          "abilityName": "Allow Me to Remind You...",
+          "effect": "Roll a dice. On a 5+, that command has no effect, it still counts as having been used and the command points spent to use it are still lost."
+        },
+        {
+          "header": "Once Per Battle Round, Reaction: Opponent declared a SPELL or CHARGE ability for a visible enemy unit within 18\" of this unit",
+          "phaseColor": "navy",
+          "abilityName": "Lest You Forget...",
+          "effect": "Pick 1 dice from the charge roll or casting roll for that ability. Your opponent must re-roll that dice."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Irresistible Demand",
+          "declare": "Pick a visible enemy HERO within 18\" of this unit to be the target. Then, make a casting roll of 2D6.",
+          "effect": "Inflict D3 mortal damage on each other enemy unit within 3\" of the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Irresistible Demand",
+          "declare": "Pick a visible enemy HERO within 18\" of this unit to be the target. Then, make a casting roll of 2D6.",
+          "effect": "Inflict D3 mortal damage on each other enemy unit within 3\" of the target."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/scourge-of-ghyran-sekhar-fang-of-nulahmia.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "torgillius-the-chamberlain",
+      "name": "Torgillius the Chamberlain",
+      "points": 180,
+      "move": "5\"",
+      "health": 5,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "rangeWeapons": [
+        {
+          "name": "Necrotising Bolts",
+          "rng": "18\"",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Familiars’ Fangs and Claws",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Trusted Lieutenant",
+          "effect": "This unit can use the ‘Deathly Invocation’ ability even if a different friendly unit has already used it this turn, but units that have already been picked to be targets of that ability this turn cannot be picked to be targets."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Failing Fortitude",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, subtract 1 from wound rolls for the target’s attacks."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Failing Fortitude",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, subtract 1 from wound rolls for the target’s attacks."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords"
+      ],
+      "art": "/heroes/torgillius-the-chamberlain.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "watch-captain-halgrim",
+      "name": "Watch Captain Halgrim",
+      "points": 110,
+      "move": "4\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Cursed Halberd and Sabre",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Disciplined Advance",
+          "effect": "Each time you make a run roll for a friendly **Deathrattle Skeletons** unit wholly within 12\" of this unit, you can change that roll to a 4."
+        },
+        {
+          "header": "Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Echoes of the Watch",
+          "effect": "Pick a friendly **Deathrattle Skeletons** unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
+        }
+      ],
+      "regimentOptions": [
+        "Any DEATHRATTLE"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deathrattle"
+      ],
+      "art": "/heroes/watch-captain-halgrim.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "lauka-vai-mother-of-nightmares",
+      "name": "Lauka Vai Mother of Nightmares",
+      "points": 220,
+      "move": "10\"",
+      "health": 11,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "meleeWeapons": [
+        {
+          "name": "Gore-drenched Talons",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 3,
+          "dmg": 3
+        },
+        {
+          "name": "Askurga Rapier",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Nightmare’s Miasma",
+          "effect": "Subtract 1 from the Rend characteristic of melee weapons used by enemy units while they are in combat with this unit."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "The Queen’s Dictat",
+          "declare": "Pick a visible friendly non-UNIQUE SOULBLIGHT GRAVELORDS MONSTER wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Pick 1 of the target’s melee weapons. If the target has any Companion melee weapons, you must pick 1 of those. Add D3 to the Attacks characteristic of that weapon for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "The Queen’s Dictat",
+          "declare": "Pick a visible friendly non-UNIQUE SOULBLIGHT GRAVELORDS MONSTER wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Pick 1 of the target’s melee weapons. If the target has any Companion melee weapons, you must pick 1 of those. Add D3 to the Attacks characteristic of that weapon for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Impaling Talons",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a dice. If the roll is equal to or less than the target’s Health characteristic, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Impaling Talons",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a dice. If the roll is equal to or less than the target’s Health characteristic, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS",
+        "0-1 Deathrattle Overseer"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (1)",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/lauka-vai-mother-of-nightmares.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "mannfred-von-carstein-mortarch-of-night",
+      "name": "Mannfred von Carstein Mortarch of Night",
+      "points": 430,
+      "move": "12\"",
+      "health": 14,
+      "save": "3+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Gheistvor, the Sword of Unholy Power",
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Ashigaroth’s Claws",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 3,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of **Ashigaroth’s Claws** is 3."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Wind of Death",
+          "declare": "Pick a point on the battlefield within 18\" of the caster, pick up to 3 enemy units within 6\" of that point and visible to the caster to be the targets, then make a casting roll of 2D6.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Wind of Death",
+          "declare": "Pick a point on the battlefield within 18\" of the caster, pick up to 3 enemy units within 6\" of that point and visible to the caster to be the targets, then make a casting roll of 2D6.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "Reaction: You declared the ‘Redeploy’ command for a SOULBLIGHT GRAVELORDS unit wholly within 12\" of this unit",
+          "phaseColor": "navy",
+          "abilityName": "The Mortarch of Night",
+          "effect": "The unit using the ‘Redeploy’ command can move into combat when using that ability."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "The Sword of Unholy Power",
+          "effect": "If this unit has slain any enemy models this turn, for the rest of the turn, add 1 to the Attacks characteristic of melee weapons used by friendly DEATHRATTLE and DEADWALKERS units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Ashigaroth’s Hunger",
+          "effect": "If this unit charged this turn, roll a dice. On a 3+, this unit has STRIKE-FIRST for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Ashigaroth’s Hunger",
+          "effect": "If this unit charged this turn, roll a dice. On a 3+, this unit has STRIKE-FIRST for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS",
+        "0-1 Deathrattle Overseer"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (2)",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/mannfred-von-carstein-mortarch-of-night.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "nagash-supreme-lord-of-the-undead",
+      "name": "Nagash Supreme Lord of the Undead",
+      "points": 780,
+      "move": "10\"",
+      "health": 18,
+      "save": "3+",
+      "control": 10,
+      "unitSize": 1,
+      "baseSize": "130mm",
+      "meleeWeapons": [
+        {
+          "name": "Zefet-nebtar, the Mortis Blade",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3
+        },
+        {
+          "name": "Alakanash, the Staff of Power",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D6"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, subtract 3 from its power level."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "The Staff of Power",
+          "effect": "Add 2 to casting rolls for this unit while it has not miscast any spells this turn. If this unit miscasts a spell, ignore the restriction that would stop this unit from casting any more spells this turn."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Hand of Dust",
+          "declare": "Pick a visible enemy HERO or MONSTER in combat with this unit to be the target.",
+          "effect": "Hide a dice in one of your hands or under one of two appropriate containers. Your opponent must pick one of your hands or containers. If they pick the one hiding the dice, this ability has no effect. If they pick the empty one, the target is automatically destroyed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Hand of Dust",
+          "declare": "Pick a visible enemy HERO or MONSTER in combat with this unit to be the target.",
+          "effect": "Hide a dice in one of your hands or under one of two appropriate containers. Your opponent must pick one of your hands or containers. If they pick the one hiding the dice, this ability has no effect. If they pick the empty one, the target is automatically destroyed."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Invocation of Nagash",
+          "declare": "This unit can cast this spell more than once per phase. Pick a visible unit wholly within 18\" of this unit that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "If the target is an enemy unit, inflict D3 mortal damage on it. If the target is a friendly DEATH unit, pick 1 of the following effects: Return a number of slain models to the target unit with a combined Health characteristic of up to 3.The target has WARD (5+) until the start of your next turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Invocation of Nagash",
+          "declare": "This unit can cast this spell more than once per phase. Pick a visible unit wholly within 18\" of this unit that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "If the target is an enemy unit, inflict D3 mortal damage on it. If the target is a friendly DEATH unit, pick 1 of the following effects: Return a number of slain models to the target unit with a combined Health characteristic of up to 3.The target has WARD (5+) until the start of your next turn."
+        },
+        {
+          "header": "Once Per Battle, Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Supreme Lord of the Undead",
+          "declare": "Pick a friendly non-HERO NON-UNIQUE DEATH unit that has been destroyed to be the target.",
+          "effect": "Set up a replacement unit identical to the target wholly within 12\" of this unit and more than 9\" from all enemy units."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS",
+        "0-1 Deathrattle Overseer"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (9)",
+        "Fly",
+        "Ward (5+)",
+        "Death",
+        "Soulblight Gravelords"
+      ],
+      "art": "/heroes/nagash-supreme-lord-of-the-undead.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "neferata-mortarch-of-blood",
+      "name": "Neferata Mortarch of Blood",
+      "points": 450,
+      "move": "12\"",
+      "health": 14,
+      "save": "3+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Akmet-har, the Dagger of Jet",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 1,
+          "abilities": [
+            "Anti-HERO (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Aken-seth, the Staff of Pain",
+          "atk": 3,
+          "hit": "2+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2
+        },
+        {
+          "name": "Nagadron’s Claws",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 3,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of Nagadron’s Claws is 3."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "The Adevore",
+          "declare": "Pick an enemy HERO that was allocated any damage points inflicted by this unit’s Akmet-har this turn to be the target.",
+          "effect": "Roll a dice. On a 5+, the target is automatically destroyed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "The Adevore",
+          "declare": "Pick an enemy HERO that was allocated any damage points inflicted by this unit’s Akmet-har this turn to be the target.",
+          "effect": "Roll a dice. On a 5+, the target is automatically destroyed."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Dark Mist",
+          "declare": "Pick a visible friendly non-MONSTER SOULBLIGHT GRAVELORDS unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Ignore modifiers to save rolls for the target (positive and negative) until the start of your next turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Dark Mist",
+          "declare": "Pick a visible friendly non-MONSTER SOULBLIGHT GRAVELORDS unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Ignore modifiers to save rolls for the target (positive and negative) until the start of your next turn."
+        },
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "The Mortarch of Blood",
+          "declare": "Pick up to 3 friendly DEATHRATTLE INFANTRY or DEADWALKERS INFANTRY units to be the targets.",
+          "effect": "Each target can use the ‘Normal Move’ ability as if it were your movement phase."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Twilight’s Allure",
+          "effect": "Subtract 1 from hit rolls for combat attacks that target friendly SOULBLIGHT GRAVELORDS units while they are wholly within 6\" of this unit."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS",
+        "0-1 Deathrattle Overseer"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (2)",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/neferata-mortarch-of-blood.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "prince-vhordrai",
+      "name": "Prince Vhordrai",
+      "points": 470,
+      "move": "12\"",
+      "health": 18,
+      "save": "3+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "160mm",
+      "rangeWeapons": [
+        {
+          "name": "Shordemaire’s Miasma",
+          "rng": "10\"",
+          "atk": "D6",
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Shoot in Combat",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "The Bloodlance",
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Shordemaire’s Claws",
+          "atk": 7,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Shordemaire’s Maw",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of Shordemaire’s Claws is 5."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Saint of Slaughter",
+          "declare": "Pick a friendly non-MONSTER VAMPIRE unit that destroyed a unit this turn using a FIGHT ability and is wholly within 12\" of this unit to be the target.",
+          "effect": "Pick 1 of the following effects to apply for the rest of the battle: Add 2\" to the target’s Move characteristic.Add 1 to the Attacks characteristic of the target’s melee weapons.Add 1 to the Damage characteristic of the target’s melee weapons.More than 1 effect can apply to a unit at the same time; however, each effect can only be applied to a unit once."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Trail of Crimson",
+          "declare": "This unit can make a pile-in move (even if it is not in combat). Then, if this unit is in combat, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a dice. On a 4+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Trail of Crimson",
+          "declare": "This unit can make a pile-in move (even if it is not in combat). Then, if this unit is in combat, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a dice. On a 4+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Quickblood",
+          "declare": "Make a casting roll of 2D6.",
+          "effect": "This unit has STRIKE-FIRST until the start of your next turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Quickblood",
+          "declare": "Make a casting roll of 2D6.",
+          "effect": "This unit has STRIKE-FIRST until the start of your next turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS",
+        "0-1 Deathrattle Overseer"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (1)",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/prince-vhordrai.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "radukar-the-beast",
+      "name": "Radukar the Beast",
+      "points": 250,
+      "move": "8\"",
+      "health": 12,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "60mm",
+      "meleeWeapons": [
+        {
+          "name": "Blood-slick Claws",
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        },
+        {
+          "name": "Vyrkos Blood-born’s Piercing Blades",
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "The Beast Will Out",
+          "effect": "If this unit is not in combat, it can move D6\". It can move into combat."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "The Beast Will Out",
+          "effect": "If this unit is not in combat, it can move D6\". It can move into combat."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Call to the Hunt",
+          "effect": "If this unit charged this turn, for the rest of the turn, add 1 to wound rolls for combat attacks made by friendly DEATHRATTLE and DEADWALKERS units while they are wholly within 12\" of this unit."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Armour of the Night",
+          "declare": "Make a casting roll of 2D6.",
+          "effect": "Subtract 1 from hit rolls and wound rolls for attacks that target this unit for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Armour of the Night",
+          "declare": "Make a casting roll of 2D6.",
+          "effect": "Subtract 1 from hit rolls and wound rolls for attacks that target this unit for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Vyrkos Retainer",
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (1)",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/radukar-the-beast.png",
+      "canBeReinforced": false
+    },
+    {
+      "id": "vengorian-lord",
+      "name": "Vengorian Lord",
+      "points": 220,
+      "move": "10\"",
+      "health": 11,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "meleeWeapons": [
+        {
+          "name": "Nightmare Sabre",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Gore-drenched Talons",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 3,
+          "dmg": 3
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Nightmare’s Miasma",
+          "effect": "Subtract 1 from the Rend characteristic of melee weapons used by enemy units while they are in combat with this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Festering Feast",
+          "effect": "If any damage points were allocated to enemy units by this unit’s attacks this turn, **Heal (D3)** this unit and each other friendly SOULBLIGHT GRAVELORDS MONSTER unit wholly within 12\" of this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Scything Talons",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a dice. On a 3+, roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Scything Talons",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a dice. On a 3+, roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS",
+        "0-1 Deathrattle Overseer"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Wizard (1)",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/vengorian-lord.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "vampire-lord-on-zombie-dragon",
+      "name": "Vampire Lord on Zombie Dragon",
+      "points": 400,
+      "move": "12\"",
+      "health": 16,
+      "save": "3+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "130mm",
+      "rangeWeapons": [
+        {
+          "name": "Pestilential Breath",
+          "rng": "10\"",
+          "atk": "D6",
+          "hit": "2+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Shoot in Combat",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Dynastic Weapon",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Draconic Maw",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Draconic Claws",
+          "atk": 7,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Draconic Claws** is 5."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "That Which Should Not Be",
+          "effect": "If this unit charged this turn, for the rest of the turn, subtract 5 from the control scores of enemy units while they are in combat with this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Bloodthirsty Dominance",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a number of dice equal to the target’s Health characteristic. For each 6, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Bloodthirsty Dominance",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a number of dice equal to the target’s Health characteristic. For each 6, inflict 1 mortal damage on the target."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Wizard (1)",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/vampire-lord-on-zombie-dragon.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "coven-throne",
+      "name": "Coven Throne",
+      "points": 230,
+      "move": "10\"",
+      "health": 12,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Matriarch’s Stiletto",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        },
+        {
+          "name": "Acolytes’ Poniards",
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1
+        },
+        {
+          "name": "Spectral Host’s Blades",
+          "atk": 10,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Tactical Insight",
+          "effect": "Friendly DEATHRATTLE and DEADWALKERS units have WARD (5+) while they are wholly within 6\" of this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Scrying Pool",
+          "effect": "If a friendly SOULBLIGHT GRAVELORDS unit wholly within 12\" of this unit uses the ‘Redeploy’ command, you can pick another friendly SOULBLIGHT GRAVELORDS unit wholly within 12\" of this unit that has not used a command this phase to use the ‘Redeploy’ command immediately after the first has been resolved (this is an exception to Commands, 1.2). No command point is spent the second time that command is used."
+        },
+        {
+          "header": "Once Per Battle (Army), Your Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "A Promising Concoction",
+          "declare": "Pick up to 3 friendly VAMPIRE units wholly within 12\" of this unit to be the targets.",
+          "effect": "Add 1 to the Attacks characteristic of the targets’ melee weapons for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Hero",
+        "War Machine",
+        "Wizard (1)",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/coven-throne.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "mortis-engine",
+      "name": "Mortis Engine",
+      "points": 230,
+      "move": "10\"",
+      "health": 12,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Corpsemaster’s Staff",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3"
+        },
+        {
+          "name": "Spectral Host’s Blades",
+          "atk": 10,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "The Reliquary",
+          "effect": "When this unit is set up for the first time, place a **stored energy dice** beside it with the ‘1’ facing up. Each time a friendly SOULBLIGHT GRAVELORDS WIZARD successfully casts a spell while it is within 12\" of this unit, increase the value of the **stored energy dice** beside this unit by 1 (to a maximum of 6)."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Nexus of Death Energy",
+          "effect": "When a friendly DEATHRATTLE or DEADWALKERS unit wholly within 12\" of this unit is picked to be the target of the ‘Deathly Invocation’ ability, add D3 to the number of damage points that can be healed or the combined Health characteristic of models that can be returned."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Wave of Power",
+          "declare": "Pick up to 3 enemy units within 10\" of this unit to be the targets.",
+          "effect": "Roll a dice for each target. On a 3+, inflict an amount of mortal damage on the target equal to the value of this unit’s **stored energy dice**. Then, change the value of the **stored energy dice** back to 1."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Hero",
+        "War Machine",
+        "Wizard (1)",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords"
+      ],
+      "art": "/heroes/mortis-engine.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "bloodseeker-palanquin",
+      "name": "Bloodseeker Palanquin",
+      "points": 220,
+      "move": "10\"",
+      "health": 12,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Sanguinarch’s Stiletto",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        },
+        {
+          "name": "Spectral Host’s Blades",
+          "atk": 10,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Wails of the Damned",
+          "effect": "Subtract 3 from the control scores of enemy units while they are within 12\" of this unit."
+        },
+        {
+          "header": "Once Per Battle (Army), Your Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "A Promising Concoction",
+          "declare": "Pick up to 3 friendly VAMPIRE units wholly within 12\" of this unit to be the targets.",
+          "effect": "Add 1 to the Attacks characteristic of the targets’ melee weapons for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any SOULBLIGHT GRAVELORDS"
+      ],
+      "keywords": [
+        "Hero",
+        "War Machine",
+        "Wizard (1)",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/bloodseeker-palanquin.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "dire-wolves",
+      "name": "Dire Wolves",
+      "points": 150,
+      "move": "10\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "60 × 35mm",
+      "meleeWeapons": [
+        {
+          "name": "Rotting Fangs and Claws",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Beast",
+          "effect": "This unit has a maximum control score of 1."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "On the Hunt",
+          "effect": "This unit can use a RUN ability and still use CHARGE abilities later in the turn."
+        }
+      ],
+      "keywords": [
+        "Beast",
+        "Champion (1/10)",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deadwalkers"
+      ],
+      "art": "/heroes/dire-wolves.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "fell-bats",
+      "name": "Fell Bats",
+      "points": 80,
+      "move": "12\"",
+      "health": 3,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 3,
+      "meleeWeapons": [
+        {
+          "name": "Chiropteran Fangs",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Fleet and Fell",
+          "effect": "This unit can use CHARGE abilities even if it used a RETREAT ability in the same turn. In addition, no mortal damage is inflicted on this unit by RETREAT abilities."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Beast",
+          "effect": "This unit has a maximum control score of 1."
+        }
+      ],
+      "keywords": [
+        "Beast",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deadwalkers"
+      ],
+      "art": "/heroes/fell-bats.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "vargskyr",
+      "name": "Vargskyr",
+      "points": 140,
+      "move": "8\"",
+      "health": 8,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 1,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Lacerating Fangs",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Raking Talons",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Beast",
+          "effect": "This unit has a maximum control score of 1."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Bounding Haste",
+          "effect": "Add 1 to the number of dice rolled when making charge rolls for this unit, to a maximum of 3. In addition, when this unit uses a CHARGE ability, it can pass through terrain features and enemy models as if it had FLY."
+        }
+      ],
+      "keywords": [
+        "Beast",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/vargskyr.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "barrow-knights",
+      "name": "Barrow Knights",
+      "points": 200,
+      "move": "10\"",
+      "health": 3,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "60 × 35mm",
+      "meleeWeapons": [
+        {
+          "name": "Barrow Lance",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)",
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Skeletal Steed’s Hooves and Teeth",
+          "atk": 2,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Knights of the King",
+          "effect": "While any friendly DEATHRATTLE CAVALRY HEROES are within this unit’s combat range, both this unit and those friendly units have WARD (5+)."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Cursed to Rise Once More",
+          "effect": "You can return 1 slain model to this unit."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Musician (1/5)",
+        "Standard Bearer (1/5)",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deathrattle"
+      ],
+      "art": "/heroes/barrow-knights.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "blood-knights",
+      "name": "Blood Knights",
+      "points": 220,
+      "move": "12\"",
+      "health": 3,
+      "save": "3+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "75 × 42mm",
+      "meleeWeapons": [
+        {
+          "name": "Nightmare’s Hooves and Teeth",
+          "atk": 3,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Templar Weapon",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Charge (+1 Damage)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Riders of Ruin",
+          "effect": "When this unit moves, it can pass through models in enemy INFANTRY units and can pass through the combat ranges of enemy INFANTRY units, but it cannot end a move in combat unless specified in the ability used."
+        },
+        {
+          "header": "Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Trampled to Dust",
+          "declare": "Pick an enemy unit that this unit passed across this turn to be the target.",
+          "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Standard Bearer (1/5)",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/blood-knights.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "askurgan-trueblades",
+      "name": "Askurgan Trueblades",
+      "points": 140,
+      "move": "6\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 8,
+      "meleeWeapons": [
+        {
+          "name": "Askurgan Weapons",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Anti-MONSTER (+1 Rend)",
+            "Crit (2 Hits)"
+          ]
+        },
+        {
+          "name": "Elongated Claws and Slavering Maw",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Gut-Wrenching Howl",
+          "declare": "Pick an enemy unit in combat with this unit’s **Curseblood** to be the target.",
+          "effect": "Roll a dice. On a 4+, the target has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Creed of the Askurga Renkai",
+          "effect": "Subtract 1 from hit rolls for combat attacks made by enemy MONSTERS that target this unit. Add 1 to hit rolls for combat attacks made by this unit that target enemy MONSTERS."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion (1/8)",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/askurgan-trueblades.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "barrow-guard",
+      "name": "Barrow Guard",
+      "points": 130,
+      "move": "4\"",
+      "health": 1,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "28.5mm",
+      "meleeWeapons": [
+        {
+          "name": "Wight Blade",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Guardians of the King",
+          "effect": "While any friendly SOULBLIGHT GRAVELORDS INFANTRY HEROES are within this unit’s combat range, both this unit and those friendly units have WARD (5+)."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Musician (1/5)",
+        "Standard Bearer (1/5)",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deathrattle"
+      ],
+      "art": "/heroes/barrow-guard.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "deadwalker-zombies",
+      "name": "Deadwalker Zombies",
+      "points": 130,
+      "move": "4\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 20,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Crude Weapon or Infectious Bite",
+          "atk": 1,
+          "hit": "5+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Mindless Ferocity",
+          "effect": "Each time a model in this unit is slain by a combat attack and that model was in combat with the attacking unit, roll a dice. On a 6+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deadwalkers"
+      ],
+      "art": "/heroes/deadwalker-zombies.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "deathrattle-skeletons",
+      "name": "Deathrattle Skeletons",
+      "points": 90,
+      "move": "4\"",
+      "health": 1,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Ancient Weapon",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Skeleton Legion",
+          "effect": "You can return D3 slain models to this unit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Standard Bearer (1/10)",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deathrattle"
+      ],
+      "art": "/heroes/deathrattle-skeletons.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "vargheists",
+      "name": "Vargheists",
+      "points": 120,
+      "move": "12\"",
+      "health": 4,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Murderous Fangs and Talons",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Death’s Descent",
+          "effect": "If this unit is not in combat, remove it from the battlefield and set it up again on the battlefield more than 9\" from all enemy units."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Death’s Descent",
+          "effect": "If this unit is not in combat, remove it from the battlefield and set it up again on the battlefield more than 9\" from all enemy units."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/vargheists.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "kosargi-nightguard",
+      "name": "Kosargi Nightguard",
+      "points": 110,
+      "move": "6\"",
+      "health": 4,
+      "save": "5+",
+      "control": 3,
+      "unitSize": 2,
+      "baseSize": "40mm",
+      "meleeWeapons": [
+        {
+          "name": "Kosargi Bardiche",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "A Pact Maintained",
+          "effect": "While a friendly **Radukar the Wolf** or **Radukar the Beast** is within this unit’s combat range, both that unit and this unit have WARD (5+)."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deadwalkers"
+      ],
+      "art": "/heroes/kosargi-nightguard.webp",
+      "canBeReinforced": false
+    },
+    {
+      "id": "vyrkos-blood-born",
+      "name": "Vyrkos Blood-born",
+      "points": 150,
+      "move": "8\"",
+      "health": 3,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Piercing Blade",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Cling to the Shadows",
+          "effect": "While each model in this unit is within 1\" of any terrain features, this unit cannot be targeted by shooting attacks unless the attacking model is within 9\" of it."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Enemy Turn",
+          "phaseColor": "navy",
+          "abilityName": "Shadowfast",
+          "effect": "is unit can use a MOVE ability as if it were your movement phase."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/vyrkos-blood-born.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "the-crimson-court",
+      "name": "The Crimson Court",
+      "points": 210,
+      "move": "6\"",
+      "health": 3,
+      "save": "3+",
+      "control": 1,
+      "unitSize": 4,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Courtly Weapon",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Anti-HERO (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Come Then, Amuse Us",
+          "effect": "If this unit is in combat with any enemy HEROES, roll a D3 and then pick a number of effects from the list below equal to the roll: Add 1 to save rolls for this unit for the rest of the turn.Add 1 to the Attacks characteristic of this unit’s melee weapons for the rest of the turn.Add 1 to the Rend characteristic of this unit’s melee weapons for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Wizard (1)",
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Vampire"
+      ],
+      "art": "/heroes/the-crimson-court.jpg",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "the-exiled-dead",
+      "name": "The Exiled Dead",
+      "points": 140,
+      "move": "4\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 7,
+      "meleeWeapons": [
+        {
+          "name": "Arco-electric Weapons",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Deintalos the Exile",
+          "effect": "While this unit’s **Deintalos the Exile** is on the battlefield, it has WIZARD (1). While this unit’s Prentice Marcov is on the battlefield, add 1 to casting rolls for this unit."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Unfeeling Fortitude",
+          "effect": "Roll a dice. On a 3+, this unit has WARD (5+) until the start of your next turn."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deadwalkers"
+      ],
+      "art": "/heroes/the-exiled-dead.jpg",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "the-sepulchral-guard",
+      "name": "The Sepulchral Guard",
+      "points": 110,
+      "move": "4\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 7,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Ancient Weapon",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Restless Dead",
+          "effect": "You can return D3 slain models to this unit."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deathrattle"
+      ],
+      "art": "/heroes/the-sepulchral-guard.jpg",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "the-sons-of-velmorn",
+      "name": "The Sons of Velmorn",
+      "points": 130,
+      "move": "4\"",
+      "health": 2,
+      "save": "3+",
+      "control": 1,
+      "unitSize": 5,
+      "meleeWeapons": [
+        {
+          "name": "Royal Weapons",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Rise Again",
+          "effect": "If this unit’s **King Morlak Velmorn** is on the battlefield, roll a dice for each slain model from this unit. On a 4+, you can return 1 slain model to this unit."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deathrattle"
+      ],
+      "art": "/heroes/the-sons-of-velmorn.jpg",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "zondaras-gravebreakers",
+      "name": "Zondara’s Gravebreakers",
+      "points": 120,
+      "move": "4\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "meleeWeapons": [
+        {
+          "name": "Rending Claws",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Graverobber’s Tools",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Zondara Rivenheart",
+          "effect": "While this unit’s **Zondara Rivenheart** is on the battlefield, it has WIZARD (1)."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Wrest from the Realms",
+          "effect": "If this unit is in a **Soulblight Gravelords** army, pick a terrain feature within 3\" of this unit, then roll a dice and apply the corresponding effect. You cannot pick the same terrain feature more than once per battle. 1 **Cruel Hope**: No effect. 2-4 **Cursed Flesh**: You can return D3 slain models to this unit. 5-6 **Borrowed Power**: Pick a friendly SOULBLIGHT GRAVELORDS HERO wholly within 12\" of this unit that does not have an artefact of power. You can pick an artefact of power from the Soulblight Gravelords faction rules that no other friendly HERO has and give it to that HERO."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deadwalkers"
+      ],
+      "art": "/heroes/zondaras-gravebreakers.jpg",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "revenant-draconith",
+      "name": "Revenant Draconith",
+      "points": 190,
+      "move": "12\"",
+      "health": 16,
+      "save": "5+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "160mm",
+      "rangeWeapons": [
+        {
+          "name": "Pestilential Miasma",
+          "rng": "10\"",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Shoot in Combat",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Draconic Maw",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Draconic Claws",
+          "atk": 7,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Draconic Claws** is 5."
+        },
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Death on Tattered Wings",
+          "declare": "Pick this unit if it has not been deployed.",
+          "effect": "Set up this unit in reserve **high above the battlefield**. It has now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Death on Tattered Wings",
+          "declare": "Pick this unit if it has not been deployed.",
+          "effect": "Set up this unit in reserve **high above the battlefield**. It has now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Loathsome Descent",
+          "declare": "Pick this unit if it is **high above the battlefield**.",
+          "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Red Ruin",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a D3. On a 2+, resolve the following effects: Inflict an amount of mortal damage on the target equal to the roll.**Heal (X)** this unit where X is an amount equal to the roll.This unit can be removed from the battlefield and set up in reserve high above the battlefield."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Red Ruin",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a D3. On a 2+, resolve the following effects: Inflict an amount of mortal damage on the target equal to the roll.**Heal (X)** this unit where X is an amount equal to the roll.This unit can be removed from the battlefield and set up in reserve high above the battlefield."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords"
+      ],
+      "art": "/heroes/revenant-draconith.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "terrorgheist",
+      "name": "Terrorgheist",
+      "points": 220,
+      "move": "12\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "130mm",
+      "rangeWeapons": [
+        {
+          "name": "Death Shriek",
+          "rng": "10\"",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": "D6",
+          "abilities": [
+            "Shoot in Combat",
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Fanged Maw",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": "D6",
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Skeletal Talons",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Skeletal Talons** is 4."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Gaping Maw",
+          "effect": "Each time an attack made with this unit’s **Fanged Maw** scores a critical hit, that attack inflicts 6 mortal damage on the target unit and the attack sequence ends."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Sonic Assault",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a dice for each model in the target unit. If 3 or more of the dice have the same value, for the rest of the turn, this unit has STRIKE-FIRST. If 6 or more of the dice have the same value, for the rest of the turn, this unit has STRIKE-FIRST and the target cannot use commands."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Sonic Assault",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a dice for each model in the target unit. If 3 or more of the dice have the same value, for the rest of the turn, this unit has STRIKE-FIRST. If 6 or more of the dice have the same value, for the rest of the turn, this unit has STRIKE-FIRST and the target cannot use commands."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords"
+      ],
+      "art": "/heroes/terrorgheist.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "corpse-cart",
+      "name": "Corpse Cart",
+      "points": 70,
+      "move": "4\"",
+      "health": 7,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "105 × 70mm",
+      "meleeWeapons": [
+        {
+          "name": "Corpsemaster’s Weapon",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        },
+        {
+          "name": "Zombies’ Rusty Blades",
+          "atk": "2D6",
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Locus of Undeath",
+          "effect": "Melee weapons used by other friendly DEADWALKERS units have Crit (Auto-wound) while they are wholly within 12\" of this unit."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deadwalkers"
+      ],
+      "art": "/heroes/corpse-cart.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "scourge-of-ghyran-corpse-cart",
+      "name": "Scourge of Ghyran Corpse Cart",
+      "points": 80,
+      "move": "4\"",
+      "health": 7,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "105 × 70mm",
+      "meleeWeapons": [
+        {
+          "name": "Corpsemaster’s Tools and Zombies’ Bites",
+          "atk": "D6+6",
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Unholy Lodestone",
+          "declare": "Pick a friendly **Deadwalker Zombies** unit within this unit’s combat range to be the target.",
+          "effect": "Until the start of your next turn, while the target is wholly within 12\" of this unit, its ‘Mindless Ferocity’ ability inflicts mortal damage on rolls of 5+ instead of 6+."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Necromantic Goad",
+          "declare": "Pick a friendly **Deadwalker Zombies** unit that is wholly within 12\" of this unit and not in combat to be the target.",
+          "effect": "The target can move up to 3\". It can move into combat."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords",
+        "Deadwalkers"
+      ],
+      "art": "/heroes/scourge-of-ghyran-corpse-cart.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "cursed-sepulchre",
+      "name": "Cursed Sepulchre",
+      "points": 0,
+      "move": "-",
+      "health": 8,
+      "save": "4+",
+      "control": 0,
+      "unitSize": 1,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Locus of Shyish",
+          "effect": "Each time a friendly SOULBLIGHT GRAVELORDS WIZARD casts a SUMMON SPELL from the ‘Manifestations of the Grave’ lore, you can measure the range and visibility from this terrain feature instead."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Leeching Soil",
+          "effect": "Each time a model (friendly or enemy) is slain while it is within 9\" of this terrain feature, **Heal (1)** this terrain feature."
+        }
+      ],
+      "keywords": [
+        "Faction Terrain",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords"
+      ],
+      "art": "/heroes/cursed-sepulchre.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "hand-of-nagash",
+      "name": "Hand of Nagash",
+      "move": "8\"",
+      "health": 10,
+      "save": "5+",
+      "control": 8,
+      "meleeWeapons": [
+        {
+          "name": "Grasping Talon",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Chill Grasp",
+          "declare": "Pick an enemy unit in combat with this MANIFESTATION to be the target.",
+          "effect": "Roll a dice. On a 4+, the following effects apply until the start of your next turn: While the target is within 3\" of this MANIFESTATION, the target has a maximum control score of 1 that cannot be modified.While the target is within 3\" of this MANIFESTATION, the target cannot use MOVE abilities."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Inescapable Reach",
+          "declare": "This MANIFESTATION can only use this ability if it has not been set up this turn.",
+          "effect": "Remove this MANIFESTATION from the battlefield and set it up anywhere on the battlefield more than 9\" from all enemy units. Then, roll a D3. On a 2+, this MANIFESTATION can move a number of inches equal to the roll."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords"
+      ],
+      "art": "/heroes/hand-of-nagash.jpg"
+    },
+    {
+      "id": "sanguine-swarm",
+      "name": "Sanguine Swarm",
+      "move": "12\"",
+      "health": 6,
+      "save": "6+",
+      "control": 7,
+      "meleeWeapons": [
+        {
+          "name": "Leeching Bites",
+          "atk": 10,
+          "hit": "5+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Multiple Parts",
+          "effect": "When a number of damage points equal to this MANIFESTATION’s Health characteristic are allocated to it, this MANIFESTATION is destroyed and both its parts are removed from play. Each time this MANIFESTATION moves, both its parts must end within 9\" of each other. Each part of this MANIFESTATION is armed with **Leeching Bites**."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Leeching Bites",
+          "effect": "Each time an attack made by this MANIFESTATION scores a critical hit, **Heal (1)** this MANIFESTATION."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords"
+      ],
+      "art": "/heroes/sanguine-swarm.jpg"
+    },
+    {
+      "id": "unholy-reliquary",
+      "name": "Unholy Reliquary",
+      "move": "-",
+      "health": 8,
+      "save": "5+",
+      "control": 7,
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Draw on Power",
+          "declare": "Pick a friendly SOULBLIGHT GRAVELORDS HERO wholly within 12\" of this MANIFESTATION to be the target.",
+          "effect": "Pick 1 of the following: **Heal (D3)** the target.Add 1 to the Attacks characteristic of the target’s melee weapons for the rest of the turn and banish this MANIFESTATION."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Ward (6+)",
+        "Death",
+        "Soulblight Gravelords"
+      ],
+      "art": "/heroes/unholy-reliquary.jpg"
+    },
+    {
+      "id": "big-drogg-fort-kicka",
+      "name": "Big Drogg Fort-Kicka",
+      "points": 450,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Grievous Halitosis",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice for each model in the target unit. For each 6, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Grievous Halitosis",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice for each model in the target unit. For each 6, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Timberrrrr!",
+          "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/big-drogg-fort-kicka.jpg"
+    },
+    {
+      "id": "casket-of-resurrections",
+      "name": "Casket of Resurrections",
+      "points": 200,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Dark Resurrection",
+          "declare": "If any damage points were allocated to an enemy unit by this unit’s combat attacks this turn and that enemy unit was destroyed this turn, pick a friendly non-UNIQUE DEATH INFANTRY HERO that has been destroyed to be the target.",
+          "effect": "Set up a replacement unit identical to the target wholly within 12\" of this unit. The replacement unit can only be set up in combat with enemy units that are in combat with this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ethereal",
+          "effect": "Ignore negative modifiers to save rolls for units in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/casket-of-resurrections.jpg"
+    },
+    {
+      "id": "craventhrone-executioners",
+      "name": "Craventhrone Executioners",
+      "points": 290,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Enemy of the Throne",
+          "effect": "Add 1 to hit rolls and wound rolls for units in this Regiment of Renown for attacks that target a SENTENCED unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ethereal",
+          "effect": "Ignore negative modifiers to save rolls for units in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/craventhrone-executioners.jpg"
+    },
+    {
+      "id": "enforcers-of-the-tithe",
+      "name": "Enforcers of the Tithe",
+      "points": 470,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Collect the Tithe",
+          "declare": "Pick the GOTHIZZAR HARVESTER in this Regiment of Renown to use this ability, then pick a NON-HERO INFANTRY unit (friendly or enemy) within its combat range to be the target.",
+          "effect": "Roll a dice. If the roll equals or exceeds the target’s Health characteristic, 1 model in the target unit is slain, then give the unit using this ability 1 **bone-tithe point**."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Soul Tax",
+          "declare": "Pick the **Mortisan Ossifector** in this Regiment of Renown to cast this spell, then: Pick a friendly unit, excluding units in this Regiment of Renown, to be the target.Pick a unit in this Regiment of Renown to be the **recipient**.The target and the **recipient** must be wholly within 12\" of and visible to the caster. Then, make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: The target has a maximum control score of 1.Add 1 to hit rolls and wound rolls for the **recipient**’s combat attacks."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Soul Tax",
+          "declare": "Pick the **Mortisan Ossifector** in this Regiment of Renown to cast this spell, then: Pick a friendly unit, excluding units in this Regiment of Renown, to be the target.Pick a unit in this Regiment of Renown to be the **recipient**.The target and the **recipient** must be wholly within 12\" of and visible to the caster. Then, make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: The target has a maximum control score of 1.Add 1 to hit rolls and wound rolls for the **recipient**’s combat attacks."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Rebuild on the March",
+          "declare": "Pick the **Gothizzar Harvester** in this Regiment of Renown to use this ability if it has 6 **bone-tithe points**. Then, pick another unit in this Regiment of Renown that has been destroyed to be the target.",
+          "effect": "Reset the **Gothizzar Harvester**’s **bone-tithe points** to 0. Then, set up a replacement of the target unit with half the number of models (rounding up) wholly within 9\" of the **Gothizzar Harvester** and more than 9\" from all enemy units."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/enforcers-of-the-tithe.jpg"
+    },
+    {
+      "id": "exile-scavengers",
+      "name": "Exile Scavengers",
+      "points": 410,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
+          "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
+          "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Swoop in",
+          "declare": "Pick the **Grundstok Gunhauler** in this Regiment of Renown to use this ability if it is **studying the battlefield**.",
+          "effect": "Set up the **Grundstok Gunhauler** on the battlefield more than 6\" from all enemy units that have an artefact of power and more than 9\" from all other enemy units. Then, set up all other units in this Regiment of Renown wholly within 3\" of the **Grundstok Gunhauler** and more than 6\" from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "What’s Yours Is Mine",
+          "declare": "Pick an enemy unit in combat with a unit in this Regiment of Renown to be the target. Then, pick an artefact of power the target has.",
+          "effect": "Roll a dice. Add 1 to the roll for each unit in this Regiment of Renown that is in combat with the target. On a 6+, the target no longer has that artefact of power."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/exile-scavengers.jpg"
+    },
+    {
+      "id": "heralds-of-the-bone-tithe",
+      "name": "Heralds of the Bone-tithe",
+      "points": 510,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "The Decree of Nagash",
+          "declare": "Pick the friendly **Vokmortian** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "For the rest of the turn, each time your opponent declares a FIGHT ability for the target, unless they spend 1 command point as a reaction, that FIGHT ability has no effect. **Designer’s Note:** That FIGHT ability does not count as a command."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "The Decree of Nagash",
+          "declare": "Pick the friendly **Vokmortian** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "For the rest of the turn, each time your opponent declares a FIGHT ability for the target, unless they spend 1 command point as a reaction, that FIGHT ability has no effect. **Designer’s Note:** That FIGHT ability does not count as a command."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/heralds-of-the-bone-tithe.jpg"
+    },
+    {
+      "id": "karahtets-siege-breaker",
+      "name": "Karahtet’s Siege Breaker",
+      "points": 360,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Reinforce Pavise",
+          "declare": "If the **Mortek Crawler** in this Regiment of Renown is wholly within 12\" of and visible to the friendly **Mortisan Ossifector** in this Regiment of Renown, pick that **Mortisan Ossifector** to cast this spell, pick that **Mortek Crawler** to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, the target has WARD (5+)."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Reinforce Pavise",
+          "declare": "If the **Mortek Crawler** in this Regiment of Renown is wholly within 12\" of and visible to the friendly **Mortisan Ossifector** in this Regiment of Renown, pick that **Mortisan Ossifector** to cast this spell, pick that **Mortek Crawler** to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, the target has WARD (5+)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/karahtets-siege-breaker.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of the Deceiver",
+      "points": 170,
+      "keywords": [],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of The Deceiver",
+      "move": "5\"",
+      "health": 6,
+      "save": "5+",
+      "control": 2,
+      "meleeWeapons": [
+        {
+          "name": "The Trickster’s Staff",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Bait and Switch",
+          "declare": "This unit can use this ability if it is **incognito**. Pick this unit and a friendly INFANTRY HERO to be the targets. One target must be incognito and the other must be on the battlefield.",
+          "effect": "Set up the **incognito** target wholly within 6\" of the other target and not in combat. Then, remove the other target from the battlefield and set it up in reserve **incognito**. If this unit is destroyed, before removing it from play, set up the friendly **incognito** unit wholly within 6\" of a battlefield edge and not in combat."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (5+)",
+        "Chaos",
+        "Disciples Of Tzeentch",
+        "Daemon"
+      ],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "scions-of-the-necropolis",
+      "name": "Scions of the Necropolis",
+      "points": 770,
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Bulwark of the Necropolis",
+          "declare": "Pick an enemy unit in combat with a unit in this Regiment of Renown to be the target.",
+          "effect": "Subtract 2D6 from the target’s control score for the rest of the turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/scions-of-the-necropolis.jpg"
+    },
+    {
+      "id": "sky-port-profiteers",
+      "name": "Sky-Port Profiteers",
+      "points": 350,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Supplies Dont Come Cheap",
+          "declare": "Pick a visible terrain feature within 18\" of the **Codewright** in this Regiment of Renown. Each friendly unit wholly within 3\" of that terrain feature is a target.",
+          "effect": "Roll a D3 for each target. On a 2+, **Heal (X)** the target, where X is an amount equal to the roll."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "No One Rides for Free",
+          "declare": "Pick a friendly INFANTRY unit with up to 10 models that is wholly within 9\" of the **Codewright** in this Regiment of Renown and not in combat to be the target.",
+          "effect": "Remove the target from the battlefield, then set it up again on the battlefield more than 9\" from all enemy units."
+        },
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Long-Range Support",
+          "declare": "Pick an objective within 15\" of the **Codewright** in this Regiment of Renown and that no friendly units are contesting. Each unit contesting that objective is a target.",
+          "effect": "Roll a dice for each target. If the roll exceeds the target’s Health characteristic, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/sky-port-profiteers.jpg"
+    },
+    {
+      "id": "the-horror-of-hallows-watch",
+      "name": "The Horror of Hallow’s Watch",
+      "points": 230,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Dark Hunt",
+          "effect": "In your charge phase, if this unit is not in combat and has not used a RUN or RETREAT ability in the same turn, it must use the ‘Charge’ ability, and if the charge roll would allow it to end the move within ½\" of a visible enemy unit, it must do so."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ravenous Shrieks",
+          "effect": "Each time an enemy unit is destroyed by this unit’s shooting attacks, add 1 to the Attacks characteristic of this unit’s **Death Shriek** for the rest of the battle (this effect is cumulative)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-horror-of-hallows-watch.jpg"
+    },
+    {
+      "id": "the-liches-hand",
+      "name": "The Liche’s Hand",
+      "points": 790,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Skeletal Splintering",
+          "declare": "This spell can be cast by the same WIZARD more than once per phase. Pick the **Arkhan the Black** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 18\" of them that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "Roll a number of dice equal to the number of models in the target unit. For each 5+, inflict 1 mortal damage on that unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Skeletal Splintering",
+          "declare": "This spell can be cast by the same WIZARD more than once per phase. Pick the **Arkhan the Black** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 18\" of them that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "Roll a number of dice equal to the number of models in the target unit. For each 5+, inflict 1 mortal damage on that unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Unholy Sacraments",
+          "effect": "Add 1 to the number of dice rolled when making banishment rolls for the **Arkhan the Black** in this Regiment of Renown, to a maximum of 3."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-liches-hand.webp"
+    },
+    {
+      "id": "the-lost-song-spirits",
+      "name": "The Lost-Song Spirits",
+      "points": 370,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Enemy Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Endless Wandering",
+          "declare": "Pick a unit in this Regiment of Renown that is not in combat to use this ability.",
+          "effect": "That unit can use the ‘Normal Move’ ability as if it were your movement phase."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ominous Fog",
+          "effect": "Units in this Regiment of Renown are not visible to enemy units more than 12\" from them while they are wholly within 9\" of the **Treelord** in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-lost-song-spirits.jpg"
+    },
+    {
+      "id": "the-scarlet-jury",
+      "name": "The Scarlet Jury",
+      "points": 300,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Punishment Fits the Crime",
+          "effect": "You believe the ‘Accusations of Regicide’ DELUSION (see Grand Justice Gormayne’s warscroll)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-scarlet-jury.jpg"
+    },
+    {
+      "id": "jerrions-delegation",
+      "name": "Jerrion’s Delegation",
+      "points": 480,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Urgent Missive",
+          "effect": "Units in this Regiment of Renown can use CHARGE abilities even if they used a RETREAT ability in the same turn. In addition, no mortal damage is inflicted on units in this Regiment of Renown by RETREAT abilities."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/jerrions-delegation.jpg"
+    },
+    {
+      "id": "snerks-trogg-fer-hire",
+      "name": "Snerk’s Trogg-Fer-Hire",
+      "points": 220,
+      "abilities": [
+        {
+          "header": "Your Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Go Dat Way!",
+          "declare": "Pick the **Dankhold Troggoth** in this Regiment of Renown to be the target if it is within 12\" of the **Loonboss** in this Regiment of Renown.",
+          "effect": "For the rest of the turn, the target can still use CHARGE abilities even if it used a RETREAT ability in the same turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Taktikal Cowering",
+          "effect": "While the **Loonboss** in this Regiment of Renown is within the combat range of the **Dankhold Troggoth** in this Regiment of Renown: That **Loonboss** has WARD (4+).Each time you make a successful ward roll for that **Loonboss**, allocate 1 damage point to that **Dankhold Troggoth** after the damage sequence for that **Loonboss** has been resolved (ward rolls cannot be made for those damage points)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/snerks-trogg-fer-hire.jpg"
+    },
+    {
+      "id": "stumblefoot-gargant",
+      "name": "Stumblefoot Gargant",
+      "points": 140,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/stumblefoot-gargant.jpg"
+    },
+    {
+      "id": "the-sorrowmourn-choir",
+      "name": "The Sorrowmourn Choir",
+      "points": 590,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Ghostly Paths",
+          "declare": "This spell can be cast by the same WIZARD more than once per phase. Pick the Lady Olynder in this Regiment of Renown to cast this spell, pick a visible friendly unit in this Regiment of Renown that is wholly within 12\" of them, that is not in combat and that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "Remove the target from the battlefield and set it up again more than 9\" from all enemy units."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Ghostly Paths",
+          "declare": "This spell can be cast by the same WIZARD more than once per phase. Pick the Lady Olynder in this Regiment of Renown to cast this spell, pick a visible friendly unit in this Regiment of Renown that is wholly within 12\" of them, that is not in combat and that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "Remove the target from the battlefield and set it up again more than 9\" from all enemy units."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Insubstantial",
+          "effect": "Ignore negative modiers to save rolls for units in this Regiment of Renown"
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Harvesters of Sorrow",
+          "declare": "Pick an enemy unit in combat with a unit in this Regiment of Renown to be the target.",
+          "effect": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-sorrowmourn-choir.jpg"
+    },
+    {
+      "id": "the-summerkings-entourage",
+      "name": "The Summerking’s Entourage",
+      "points": 640,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Deranged Transformation",
+          "declare": "Pick the **Ushoran** in this Regiment of Renown to cast this spell, pick another visible unit in this Regiment of Renown wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: Add 2\" to the target’s Move characteristic.Add 1 to wound rolls for the target’s combat attacks."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Deranged Transformation",
+          "declare": "Pick the **Ushoran** in this Regiment of Renown to cast this spell, pick another visible unit in this Regiment of Renown wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: Add 2\" to the target’s Move characteristic.Add 1 to wound rolls for the target’s combat attacks."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Maddening Radiance",
+          "effect": "Add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown while they are wholly within 12\" of the **Ushoran** in this Regiment of Renown."
+        },
+        {
+          "header": "Once Per Battle (Army), Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Summon Deluded Throngs",
+          "declare": "Pick the **Ushoran** in this Regiment of Renown to use this ability, then pick another unit in this Regiment of Renown that has been destroyed to be the target.",
+          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 6\" of a battlefield edge and more than 9\" from all enemy units. The replacement unit is part of this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-summerkings-entourage.jpg"
+    }
+  ],
+  "battleTraits": [
+    {
+      "name": "Ancient Burial Sites Effect",
+      "header": "Once Per Battle (Army), Deployment Phase",
+      "phaseColor": "green",
+      "effect": "If there is a friendly **Cursed** **Sepulchre** on the battlefield, you can set up up to 2 additional **Cursed Sepulchres** on the battlefield. The first must be set up more than 3\" from all units, objectives and other terrain features. The second must be set up wholly outside enemy territory and more than 3\" from all units, objectives and other terrain features. **Designer’s Note:** The original **Cursed Sepulchre** is set up in Step 1 of the deployment phase using the ‘Deploy Faction Terrain’ ability. This ability allows you to set up a second and third such terrain feature and is used in Step 3 of the deployment phase, after armies have been deployed."
+    },
+    {
+      "name": "The Unquiet Dead Declare",
+      "header": "Deployment Phase",
+      "phaseColor": "green",
+      "effect": "Set up that unit in reserve **in the grave**. It has now been deployed. You cannot set up more friendly units **in the grave** than there are on the battlefield."
+    },
+    {
+      "name": "The Rising Dead Declare",
+      "header": "Your Movement Phase",
+      "phaseColor": "gray",
+      "effect": "Set up that unit wholly within 6\" of a friendly **Cursed** **Sepulchre** and more than 9\" from all enemy units, or wholly within 6\" of the edge of the battlefield, wholly within friendly territory and more than 9\" from all enemy units."
+    },
+    {
+      "name": "Deathly Invocation Declare",
+      "header": "Once Per Turn (Army), Any Hero Phase",
+      "phaseColor": "amber",
+      "effect": "For each target: If the target is damaged, **Heal (3)** the target.If the target is not damaged, return a number of slain models to it with a combined Health characteristic of up to 3."
+    },
+    {
+      "name": "Endless Legions Declare",
+      "header": "Once Per Battle Round (Army), Any Movement Phase",
+      "phaseColor": "gray",
+      "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of a friendly SOULBLIGHT GRAVELORDS HERO or wholly within 6\" of a friendly **Cursed Sepulchre**. It must be set up more than 9\" from all enemy units. If it is your movement phase, you can set up the replacement unit more than 3\" from all enemy units instead of more than 9\", but if you set it up within 9\" of any enemy units, it cannot use CHARGE abilities this turn."
+    },
+    {
+      "name": "The Hunger Declare",
+      "header": "Once Per Turn (Army), End of Any Turn",
+      "phaseColor": "purple",
+      "effect": "**Heal (D3)** each target. **Heal (2D3)** the target instead if it destroyed an enemy unit this turn using a FIGHT ability."
+    }
+  ],
+  "heroicTraits": [
+    {
+      "name": "The Cursed Bloodlines",
+      "items": [
+        {
+          "name": "Lash of the Sire Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Roll a dice. On a 2+: If the target is not in combat, it can move D6\" but cannot move into combat during any part of that move.If the target is in combat, it can make a pile-in move."
+        },
+        {
+          "name": "Unbending Will Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Add D6 to the target’s control score for the rest of the turn."
+        },
+        {
+          "name": "Unhinged Rampager Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "You can re-roll charge rolls for this unit in your charge phase."
+        }
+      ]
+    },
+    {
+      "name": "Undying Tyrants",
+      "items": [
+        {
+          "name": "Immortal Ego Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Each phase, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit."
+        },
+        {
+          "name": "Frightening Vitality Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Each time an ability would heal exactly 1 or 2 of this unit’s damage points, heal 3 damage points instead."
+        },
+        {
+          "name": "A Wastrel and a Vagabond Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "While a friendly **Deadwalker Zombies** or **Deathrattle Skeletons** unit is wholly within 12\" of this unit: Add 2 to run rolls for that unit.Add 3\" to the distance that unit can move when it piles in."
+        }
+      ]
+    }
+  ],
+  "artefactsOfPower": [
+    {
+      "name": "Deathly Heirlooms",
+      "items": [
+        {
+          "name": "Terminus Clock Effect",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Roll a dice. On a 3+, until the start of your next turn, subtract 1 from casting rolls for enemy WIZARDS while they are within 18\" of this unit."
+        },
+        {
+          "name": "Shard of Night Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Ignore modifiers to save rolls for shooting attacks that target this unit (positive and negative)."
+        },
+        {
+          "name": "Amulet of Graves Effect",
+          "header": "Once Per Battle, Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "If there are fewer than 3 friendly **Cursed** **Sepulchres** on the battlefield, set up a **Cursed Sepulchre** on the battlefield more than 9\" from all enemy units, more than 1\" from all friendly units and more than 3\" from all objectives and other terrain features."
+        }
+      ]
+    }
+  ],
+  "spellLore": [
+    {
+      "name": "Lore of Undeath",
+      "points": 0,
+      "items": [
+        {
+          "name": "Vile Transference",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "The caster siphons the animus from nearby enemies and uses it to restore their deathless form.",
+          "declare": "Pick a friendly SOULBLIGHT GRAVELORDS WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Roll a number of dice equal to the number of models in the target unit. For each 6, inflict 1 mortal damage on that unit. If any enemy models were slain by this spell, **Heal (D3)** the caster.",
+          "spellPoints": 7
+        },
+        {
+          "name": "Prison of Grief",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "Victims of this curse relive their tragedies, their will to fight replaced by overwhelming self-pity.",
+          "declare": "Pick a friendly SOULBLIGHT GRAVELORDS WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "The target has STRIKE-LAST until the start of your next turn.",
+          "spellPoints": 7
+        },
+        {
+          "name": "Waste Away",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "The wizard causes the muscles of the foe to atrophy, robbing them of their strength.",
+          "declare": "Pick a friendly SOULBLIGHT GRAVELORDS WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "For the rest of the turn, subtract 1 from the Damage characteristic of the target’s melee weapons.",
+          "spellPoints": 7
+        }
+      ]
+    }
+  ],
+  "prayerLore": [],
+  "manifestationLore": [
+    {
+      "name": "Manifestations of the Grave",
+      "points": 0,
+      "items": [
+        {
+          "name": "Summon Hand of Nagash Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Hand of Nagash** wholly within 12\" of and visible to the caster and more than 9\" from all enemy units.",
+          "spellPoints": 7
+        },
+        {
+          "name": "Summon Sanguine Swarm Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Sanguine Swarm** wholly within 12\" of and visible to the caster and more than 9\" from all enemy units. A **Sanguine Swarm** spell has 2 parts that must be set up within 9\" of each other.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Summon Unholy Reliquary Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up an **Unholy Reliquary** wholly within 18\" of the caster, visible to them and more than 3\" from all enemy units.",
+          "spellPoints": 6
+        }
+      ]
+    }
+  ]
+}

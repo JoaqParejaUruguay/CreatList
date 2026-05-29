@@ -6,27 +6,33 @@
       "name": "Champions of the Arena",
       "battleTraits": [
         {
-          "name": "Arena of Slaughter Effect",
+          "name": "Arena of Slaughter",
           "header": "Passive",
           "phaseColor": "navy",
+          "flavor": "This battlefield is dedicated to the havoc and murder beloved of Khaine, and his acolytes seek to drench it in arterial sprays of the most elaborate kind.",
           "effect": "If the number of units (friendly or enemy) that have been destroyed this battle equals or exceeds any of the numbers below, the corresponding effect applies to friendly CHAMPIONS OF THE ARENA units for the rest of the battle. More than 1 effect can apply to a unit at the same time. **1**Add 1 to run rolls for those units.**2**Add 1 to charge rolls for those units.**3**Add 1 to hit rolls for those units’ combat attacks.**4**Add 1 to wound rolls for those units’ combat attacks.**5**Add 1 to the Attacks characteristic of those units’ melee weapons."
         },
         {
-          "name": "Let the Blood Flow Effect",
+          "name": "Let the Blood Flow",
           "header": "Passive",
           "phaseColor": "navy",
+          "flavor": "As the bloodshed escalates, the power of the Shrine of Dark Tribute waxes stronger and stronger, ushering in communal and murderous rage.",
           "effect": "All effects of the ‘Arena of Slaughter’ ability apply to friendly CHAMPIONS OF THE ARENA units while they are wholly within **X**\" of a friendly **Shrine of Dark Tribute**, where **X** is determined by the current battle round, as follows: **Battle Round****X**19\"212\"315\"418\"521\""
         },
         {
-          "name": "Frenzied Restoration Declare",
+          "name": "Frenzied Restoration",
           "header": "End of Any Turn",
           "phaseColor": "purple",
+          "flavor": "The powerful magics that emanate from a Shrine of Dark Tribute cause even gravely wounded aelves to stagger to their feet, gore pouring from open wounds and dripping from features made feral with frenzy.",
+          "declare": "Pick a friendly CHAMPIONS OF THE ARENA HERO that has been destroyed to be the target.",
           "effect": "Set up a replacement unit identical to the target wholly within 12\" of a friendly **Shrine of Dark Tribute** and more than 9\" from all enemy units."
         },
         {
-          "name": "Explosive Fury Declare",
+          "name": "Explosive Fury",
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
+          "flavor": "Led by their Slaughter Queens and the Blood Hags, these aelves rush into battle with astounding speed.",
+          "declare": "Pick a friendly **Slaughter Queen** to use this ability, then pick each friendly **Blood Hags** unit on the battlefield and each visible friendly CHAMPIONS OF THE ARENA unit wholly within 12\" of that Slaughter Queen to be the targets.",
           "effect": "For the rest of the turn, each time a target makes a pile-in move, add 3\" to the distance it can move."
         }
       ],
@@ -35,9 +41,10 @@
           "name": "Default",
           "items": [
             {
-              "name": "Hero of the Killing Games Effect",
+              "name": "Hero of the Killing Games",
               "header": "Any Combat Phase",
               "phaseColor": "red",
+              "flavor": "This hero has an infamous winning streak in the Khainite arenas and delights in eviscerating worthy foes.",
               "effect": "For the rest of the turn, while this unit is in combat with any enemy HEROES: Add 1 to the Attacks, Rend and Damage characteristics of this unit’s melee weapons.All of its combat attacks must target the same enemy HERO."
             }
           ]
@@ -48,9 +55,10 @@
           "name": "Default",
           "items": [
             {
-              "name": "Death Razor Effect",
+              "name": "Death Razor",
               "header": "Reaction: You declared a FIGHT ability for this unit",
               "phaseColor": "navy",
+              "flavor": "This blade absorbs the souls of those it kills, converting their energy into divine power.",
               "effect": "After that FIGHT ability has been resolved, if any enemy models were slain by this unit’s attacks made as part of that FIGHT ability, you can pick a friendly CHAMPIONS OF THE ARENA PRIEST wholly within 12\" of this unit to be the target. Instead of making a chanting roll for the next PRAYER ability used by the target, you can use a value of 10 for the roll that cannot be modified, even if this unit has been destroyed."
             }
           ]
@@ -62,21 +70,27 @@
           "name": "Default",
           "items": [
             {
-              "name": "Divine Rush Declare",
+              "name": "Divine Rush",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "The priestess’s oratory serves to invigorate their flock, lending them speed and agility in equal measure.",
+              "declare": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick a visible friendly CHAMPIONS OF THE ARENA unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
               "effect": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. For each target: If the target is not in combat, it can move D6\". It cannot end that move in combat.If the target is in combat, it can make a pile-in move."
             },
             {
-              "name": "Call of the Arena Declare",
+              "name": "Call of the Arena",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "The priestess urges their followers to sprint headlong into danger, all the better to savour the contest for as long as possible.",
+              "declare": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, then make a chanting roll of D6.",
               "effect": "For the rest of the turn, add 1 to run rolls for friendly CHAMPIONS OF THE ARENA units while they are wholly within 12\" of the chanter. In addition, if the chanting roll was 6+, for the rest of the turn, add 1 to charge rolls for friendly CHAMPIONS OF THE ARENA units while they are wholly within 12\" of the chanter."
             },
             {
-              "name": "Shield of Blood Declare",
+              "name": "Shield of Blood",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "A literal targe of dripping gore interposes itself between the aelven gladiators and incoming attacks.",
+              "declare": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick a visible friendly CHAMPIONS OF THE ARENA unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
               "effect": "If the chanting roll was 10+, you can pick up to 2 other eligible units to be additional targets. Each target has WARD (5+) until the start of your next turn."
             }
           ]
@@ -87,9 +101,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Violent Consecration Declare",
+              "name": "Violent Consecration",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "The priestess cries out to their divine patron, beseeching her to grace the arena with a display of bloodthirsty power.",
+              "declare": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a chanting roll of D6. **Bloodwrack Viper****Bladewind****Heart of Fury**",
               "effect": "If you picked a **Bloodwrack Viper** or **Bladewind**, set it up wholly within 12\" of the chanter, visible to them and more than 9\" from all enemy units. If you picked a **Heart of Fury**, set it up wholly within 18\" of the chanter and visible to them. If the chanting roll was 10+, you can pick a second MANIFESTATION from the list above that is not on the battlefield and set it up as described above."
             }
           ]
@@ -100,33 +116,41 @@
       "name": "The Croneseer’s Pariahs",
       "battleTraits": [
         {
-          "name": "Plumes of Auspicious Smoke Effect",
+          "name": "Plumes of Auspicious Smoke",
           "header": "Passive",
           "phaseColor": "navy",
+          "flavor": "The mists that spill from the Croneseer’s cauldrons are thick with augury and omen, and those who inhale them are forewarned of imminent danger.",
           "effect": "Friendly CAULDRON OF BLOOD units are either **empty** or **full**. They start the battle **empty**. While a friendly CAULDRON OF BLOOD unit is **full**: That CAULDRON OF BLOOD has WARD (4+) against damage points inflicted by shooting attacks.Subtract 1 from hit rolls for shooting attacks that target friendly CRONESEER’S PARIAHS units while they are wholly within 9\" of that CAULDRON OF BLOOD."
         },
         {
-          "name": "Laden with Prophecy Declare",
+          "name": "Laden with Prophecy",
           "header": "End of Any Turn",
           "phaseColor": "purple",
+          "flavor": "The viscera collected in a Cauldron of Blood and burned to enhance Krethusa’s haruspicy shroud all those nearby in a blood-tinged pall.",
+          "declare": "Pick a friendly **empty** CAULDRON OF BLOOD.",
           "effect": "If any enemy models were slain this turn by that CAULDRON OF BLOOD’s combat attacks, it becomes **full**."
         },
         {
-          "name": "Guided by Morai-Heg Effect",
+          "name": "Guided by Morai-Heg",
           "header": "Passive",
           "phaseColor": "navy",
+          "flavor": "Morai-Heg guides her followers’ weapons into subtle chinks in the enemy’s armour.",
           "effect": "Add 1 to the Rend characteristic of combat attacks made by friendly non-HERO INFANTRY units while they are wholly within 9\" of a friendly **Krethusa**."
         },
         {
-          "name": "Skilled Skirmishers Declare",
+          "name": "Skilled Skirmishers",
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
+          "flavor": "Doomfire Warlocks excel in strike-and-fade warfare, evading their foes while unleashing a hail of death.",
+          "declare": "Pick a friendly CRONESEER’S PARIAHS CAVALRY unit that has not charged this turn and is in combat with an enemy unit that charged this turn to be the target.",
           "effect": "Roll a dice. On 3+, the target can immediately use a RETREAT ability as if it were your movement phase. In addition, no mortal damage is inflicted on the target by that RETREAT ability."
         },
         {
-          "name": "The Blood Reveals All Declare",
+          "name": "The Blood Reveals All",
           "header": "Once Per Battle (Army), Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "It matters not from which body the entrails are taken.",
+          "declare": "Pick a friendly CRONESEER’S PARIAHS HERO within the combat range of a friendly **empty** CAULDRON OF BLOOD. Then, pick another unit within the combat range of that HERO to be the target.",
           "effect": "Roll a dice. Allocate a number of damage points to the target equal to the roll (ward rolls cannot be made for those damage points). Then, that CAULDRON OF BLOOD becomes **full**."
         }
       ],
@@ -135,9 +159,10 @@
           "name": "Default",
           "items": [
             {
-              "name": "Proselyte of Morai-Heg Effect",
+              "name": "Proselyte of Morai-Heg",
               "header": "Passive",
               "phaseColor": "navy",
+              "flavor": "This general has heeded the words imparted by Morai-Heg’s vessel and can see the predicted patterns of battle.",
               "effect": "Enemy units cannot use commands while they are in combat with this unit."
             }
           ]
@@ -148,9 +173,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Blade of Prophetic Doom Declare",
+              "name": "Blade of Prophetic Doom",
               "header": "Once Per Turn, End of Any Turn",
               "phaseColor": "purple",
+              "flavor": "Some weapons are in thrall to the grimmest prophecies imaginable, and are fated to cause untold disaster with a single strike.",
+              "declare": "Pick an enemy unit in combat with this unit to be the target.",
               "effect": "Roll a dice. On a 2+: If the target is not damaged, inflict 1 mortal damage on it.If the target is damaged, inflict an amount of mortal damage on it equal to the roll."
             }
           ]
@@ -162,21 +189,27 @@
           "name": "Default",
           "items": [
             {
-              "name": "Wings of the Crone Goddess Declare",
+              "name": "Wings of the Crone Goddess",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "Morai-Heg grants the blessing of flight to her faithful as sable feathers burst from their limbs.",
+              "declare": "Pick a friendly CRONESEER’S PARIAHS PRIEST to chant this prayer, pick a visible friendly CRONESEER’S PARIAHS unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
               "effect": "Until the start of your next turn: The target has FLY.Add 2\" to the target’s Move characteristic. If the chanting roll was 8+, add 6\" to the target’s Move characteristic instead."
             },
             {
-              "name": "Augury of Battle Declare",
+              "name": "Augury of Battle",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "Perhaps Morai-Heg has foreseen the deaths of these warriors today. Or perhaps she has not.",
+              "declare": "Pick a friendly CRONESEER’S PARIAHS PRIEST to chant this prayer, pick a visible friendly CRONESEER’S PARIAHS unit wholly within 18\" of them to be the target, then make a chanting roll of D6.",
               "effect": "Until the start of your next turn, the target has WARD (5+). If the chanting roll was 10+, you can pick up to 2 friendly CRONESEER’S PARIAHS units wholly within 18\" of the caster instead of 1."
             },
             {
-              "name": "Auspicious Strike Declare",
+              "name": "Auspicious Strike",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "Morai-Heg imparts a brief vision of a deadly weapon thrust.",
+              "declare": "Pick a friendly CRONESEER’S PARIAHS PRIEST to chant this prayer, pick a visible friendly CRONESEER’S PARIAHS unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
               "effect": "Until the start of your next turn, each time the unmodified hit roll for an attack made against the target is 1, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved. If the chanting roll was 10+, inflict 1 mortal damage for each unmodified hit roll of 1-2 instead."
             }
           ]
@@ -188,10 +221,34 @@
       "name": "Zainthar Kai",
       "battleTraits": [
         {
-          "name": "Shadowmasked Declare",
-          "header": "Once Per Turn, Any Charge Phase",
-          "phaseColor": "orange",
-          "effect": "Subtract 1 from hit rolls and wound rolls for combat attacks that target that friendly unit for the rest of the turn."
+          "name": "Dark Majesty",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "flavor": "Morathi-Khaine’s charm, allure and sheer authority is near impossible to resist; to so much as raise a blade against such an exalted creature requires an effort of willpower beyond most mortals.",
+          "effect": "If the unmodified hit roll for an attack made by a non-HERO unit that targets the friendly **Morathi-Khaine** is 1-4, the attack fails and the attack sequence ends."
+        },
+        {
+          "name": "The Blood Saints",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "flavor": "As the first and most revered of the Scáthborn, the loyalty of these creatures towards Morathi-Khaine is ironclad.",
+          "effect": "While the friendly **Shadow Queen** is wholly within 6\" of a friendly non-HERO ZAINTHAR KAI unit, both that **Shadow Queen** and that non-HERO unit have WARD (5+)."
+        },
+        {
+          "name": "Matriarch of the Zainthar Kai",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "Surrounded by beings soul-crafted to be her perfect bodyguards, Morathi-Khaine can unleash her true power, safe in the knowledge that no jealous rival nor so-called ally will seek to do her harm.",
+          "declare": "Pick the friendly Morathi-Khaine to use this ability.",
+          "effect": "Pick 1 of the following effects: Until the start of your next turn, this unit has a Move characteristic of 12\" and has FLY.This unit can use the ‘Iron Heart of Khaine’ ability as if you had performed a blood rite.Pick a visible enemy unit within 18\" of this unit to be the target. For the rest of the turn, the target’s attacks cannot score critical hits (treat them as regular hits instead).Pick a friendly non-UNIQUE ZAINTHAR KAI HERO that has been destroyed to be the target. Set up a replacement unit identical to the target within 3\" of this unit."
+        },
+        {
+          "name": "Cursed Heritage",
+          "header": "Once Per Turn (Army), End of Your Turn",
+          "phaseColor": "purple",
+          "flavor": "Each Zainthar Kai warrior carries at least three drops of Khaine’s potent ichor in their veins, and they can call upon its simmering power to send boiling blood erupting from their foes’ eyes in an agonising torrent.",
+          "declare": "Pick each enemy unit in combat with any NON-UNIQUE ZAINTHAR KAI units to be the targets.",
+          "effect": "Inflict D3 mortal damage on each target."
         }
       ],
       "heroicTraits": [
@@ -199,9 +256,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Khaine’s Inheritor Declare",
+              "name": "Khaine’s Inheritor",
               "header": "Your Shooting Phase",
               "phaseColor": "blue",
+              "flavor": "Those imbued with Khaine’s potent blood who survive the ordeal soon learn to wield that power as a weapon, causing waves of unbearable agony in their foes.",
+              "declare": "Pick a visible enemy unit within 12\" of this unit to be the target.",
               "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll.Halve the target’s Move characteristic until the start of your next turn."
             }
           ]
@@ -212,9 +271,10 @@
           "name": "Default",
           "items": [
             {
-              "name": "Amulet of the Bladed Queen Effect",
+              "name": "Amulet of the Bladed Queen",
               "header": "Passive",
               "phaseColor": "navy",
+              "flavor": "This prodigy has earned the blessing of Morathi-Khaine: a magnificent serpentine amulet through the goddess can both protect and keep a watchful eye on her subordinate.",
               "effect": "This unit has WARD (5+). Add 1 to save rolls for this unit."
             }
           ]
@@ -222,125 +282,34 @@
       ],
       "spellLore": [
         {
-          "name": "The Anvil of Apotheosis",
-          "items": []
-        },
-        {
-          "name": "Step 1 - Set a Destiny Point Limit",
-          "items": []
-        },
-        {
-          "name": "Step 2 - Fill Out The Starting Warscroll",
-          "items": []
-        },
-        {
-          "name": "Step 3 - Pick an Archetype",
-          "items": []
-        },
-        {
-          "name": "Step 4 - Pick Your Hero's Origin And/Or Flaw",
-          "items": []
-        },
-        {
-          "name": "Origins",
+          "name": "Default",
           "items": [
             {
-              "name": "Beloved of the Crowd Effect",
-              "header": "Passive -1DP",
-              "phaseColor": "navy",
-              "effect": "Add 10 to this unit’s control score while it is in combat."
-            },
-            {
-              "name": "Shadowed Cultist Effect",
-              "header": "Passive -2DP",
-              "phaseColor": "navy",
-              "effect": "No mortal damage is inflicted on this unit by RETREAT abilities."
-            },
-            {
-              "name": "Murderous Paragon Effect",
-              "header": "Passive -2DP",
-              "phaseColor": "navy",
-              "effect": "This unit’s **Cult Blade** has Crit (Auto-wound)."
-            },
-            {
-              "name": "Divine Favour Declare",
-              "header": "Deployment Phase -6DP",
-              "phaseColor": "green",
-              "effect": "For the rest of the battle, each time the target uses the ‘All-out Attack’ command while it is wholly within 12\" of this unit, no command points are spent."
-            }
-          ]
-        },
-        {
-          "name": "Flaws",
-          "items": [
-            {
-              "name": "**sca̓th-Cursed** Effect",
-              "header": "Passive +1DP",
-              "phaseColor": "navy",
-              "effect": "Ignore the effect of the ‘Cover’ ability on this unit."
-            },
-            {
-              "name": "Bitter Rival Effect",
-              "header": "Passive +2DP",
-              "phaseColor": "navy",
-              "effect": "This unit cannot use commands while it is within 12\" of another friendly HERO."
-            },
-            {
-              "name": "Whispering Voices Effect",
-              "header": "Passive +3DP",
-              "phaseColor": "navy",
-              "effect": "This unit has a maximum control score of 1."
-            },
-            {
-              "name": "Heretical Beliefs Effect",
-              "header": "Passive +4DP",
-              "phaseColor": "navy",
-              "effect": "EXALTED abilities have no effect on this unit and this unit cannot use EXALTED abilities."
-            }
-          ]
-        },
-        {
-          "name": "Step 5 - Pick a Battle Mount",
-          "items": []
-        },
-        {
-          "name": "Step 6 - Pick any Battle Mount Upgrades",
-          "items": [
-            {
-              "name": "Brand of Khaine Effect",
-              "header": "Any Combat Phase",
-              "phaseColor": "red",
-              "effect": "If this unit is in combat, roll a dice. On a 3+, for the rest of the turn: Add the roll to the Attacks characteristic of this unit’s **Companion** weapons.Add 1 to the Rend characteristic of this unit’s **Companion** weapons."
-            },
-            {
-              "name": "Steed of Dark Flames Effect",
-              "header": "Once Per Battle, Enemy Movement Phase",
-              "phaseColor": "gray",
-              "effect": "This unit can use the ‘Normal Move’ ability as if it were your movement phase."
-            },
-            {
-              "name": "Born of Slaughter Declare",
+              "name": "Ethereal Grace",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
-              "effect": "Set up an **Avatar of Khaine** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
-              "spellPoints": 7
-            }
-          ]
-        },
-        {
-          "name": "Step 7 - Pick any Other Upgrades",
-          "items": [
-            {
-              "name": "Masterful Executioner Declare",
-              "header": "Any Combat Phase",
-              "phaseColor": "red",
-              "effect": "Roll a dice. If the roll is less than the number of damage points the target has, inflict an amount of mortal damage on the target equal to the roll."
+              "flavor": "The sorceress grants their fellow Scáthborn the swiftness of a fleeting shadow.",
+              "declare": "Pick a friendly ZAINTHAR KAI WIZARD to cast this spell, pick a visible friendly ZAINTHAR KAI unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+              "effect": "Add 2\" to the target’s Move characteristic for the rest of the turn.",
+              "spellPoints": 6
             },
             {
-              "name": "Masterful Executioner Effect",
-              "header": "Enemy Combat Phase",
-              "phaseColor": "red",
-              "effect": "If this unit is in combat, roll a dice. On a 3+, this unit can immediately use the ‘Retreat’ ability as if it were your movement phase without any mortal damage being inflicted on it."
+              "name": "On Wings of Shadow",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "flavor": "With a flick of their wrist, the caster summons umbral tendrils that carry their allies away along paths unseen.",
+              "declare": "Pick a friendly ZAINTHAR KAI WIZARD to cast this spell, pick a visible friendly ZAINTHAR KAI unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+              "effect": "Remove the target from the battlefield and set it up again on the battlefield more than 9\" from all enemy units.",
+              "spellPoints": 7
+            },
+            {
+              "name": "Speed of the Scáthborn",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "flavor": "The potential lurking in the blood of the Zainthar Kai can be unleashed with a sorcerous word.",
+              "declare": "Pick a friendly ZAINTHAR KAI WIZARD to cast this spell, pick a visible friendly ZAINTHAR KAI unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+              "effect": "The target has STRIKE-FIRST for the rest of the turn.",
+              "spellPoints": 7
             }
           ]
         }
@@ -351,9 +320,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Manifestations of Murder Declare",
+              "name": "Manifestations of Murder",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "The wizard channels their power and calls one of the sacred manifestations of Khaine to the battlefield.",
+              "declare": "Pick a friendly ZAINTHAR KAI WIZARD to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6. Bloodwrack ViperBladewindHeart of Fury",
               "effect": "If you picked a **Bloodwrack Viper** or **Bladewind**, set it up wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units. If you picked a **Heart of Fury**, set it up wholly within 18\" of the caster and visible to them.",
               "spellPoints": 7
             }
@@ -376,11 +347,11 @@
       "meleeWeapons": [
         {
           "name": "Bloodwrack Spear and Whisperclaw",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -390,19 +361,20 @@
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Exsanguinating Glare Declare",
+          "abilityName": "Exsanguinating Glare",
+          "declare": "If this unit is in combat, pick an enemy unit in combat with it to be the target. If this unit is not in combat, pick a visible enemy unit within 12\" of it to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Then, if any enemy models were slain by that mortal damage, inflict an amount of mortal damage on the target equal to its Health characteristic."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Arcane Resonance Effect",
+          "abilityName": "Arcane Resonance",
           "effect": "Add 1 to casting rolls for this unit when it uses a SUMMON ability and add 1 to banishment rolls for this unit."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Arcane Resonance Effect",
+          "abilityName": "Arcane Resonance",
           "effect": "Add 1 to casting rolls for this unit when it uses a SUMMON ability and add 1 to banishment rolls for this unit."
         }
       ],
@@ -433,24 +405,24 @@
       "meleeWeapons": [
         {
           "name": "Blade of Khaine",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
         }
       ],
       "abilities": [
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Catechisms of Violence Effect",
+          "abilityName": "Catechisms of Violence",
           "effect": "For the rest of the turn, each time a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit uses a FIGHT ability, after that ability has been resolved, you can pick a visible friendly DAUGHTERS OF KHAINE PRIEST wholly within 12\" of this unit. That PRIEST gains 1 ritual point."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Catechisms of Violence Effect",
+          "abilityName": "Catechisms of Violence",
           "effect": "For the rest of the turn, each time a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit uses a FIGHT ability, after that ability has been resolved, you can pick a visible friendly DAUGHTERS OF KHAINE PRIEST wholly within 12\" of this unit. That PRIEST gains 1 ritual point."
         }
       ],
@@ -483,24 +455,26 @@
       "meleeWeapons": [
         {
           "name": "Barbed Whip and Gladiatrix’s Blade",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
         }
       ],
       "abilities": [
         {
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Paragon of Slaughter Declare",
+          "abilityName": "Paragon of Slaughter",
+          "declare": "Pick a visible friendly DAUGHTERS OF KHAINE INFANTRY unit wholly within 12\" of this unit to be the target.",
           "effect": "If this unit is in combat, add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn. If this unit is not in combat, roll a dice. On a 3+, add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Paragon of Slaughter Declare",
+          "abilityName": "Paragon of Slaughter",
+          "declare": "Pick a visible friendly DAUGHTERS OF KHAINE INFANTRY unit wholly within 12\" of this unit to be the target.",
           "effect": "If this unit is in combat, add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn. If this unit is not in combat, roll a dice. On a 3+, add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn."
         }
       ],
@@ -531,30 +505,32 @@
       "meleeWeapons": [
         {
           "name": "Staff of Morai-Heg",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": ""
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "The Croneseer Effect",
+          "abilityName": "The Croneseer",
           "effect": "Each time you perform a blood rite, immediately after the ability that destroyed a unit has been resolved, give this unit 1 **prophecy token**. While this unit has 2 or more **prophecy tokens**, this unit cannot be picked to be the target of shooting attacks or SPELL abilities used by enemy units.While this unit has 3 or more **prophecy tokens**, you can re-roll unmodified chanting rolls of 1 for this unit.While this unit has 4 or more **prophecy tokens**, if the unmodified hit roll for an attack that targets this unit is 1-4, the attack fails and the attack sequence ends."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Omens of Doom Declare",
+          "abilityName": "Omens of Doom",
+          "declare": "Make a chanting roll of D6.",
           "effect": "Pick 1 of the following effects. If the chanting roll was 10+, pick up to 2 different effects instead. **Prophecy of Exile:** Pick a visible enemy WIZARD or PRIEST within 18\" of this unit. Subtract 1 from that unit’s power level until the start of your next turn. **Prophecy of Dark Wings:** Pick a visible friendly DAUGHTERS OF KHAINE INFANTRY unit wholly within 12\" of this unit. That unit can immediately use the ‘Normal Move’ ability as if it were your movement phase and counts as having used a RUN ability this turn. **Prophecy of Futile Endeavours:** Pick a visible enemy unit within 12\" of this unit. Until the start of your next turn, that unit’s attacks cannot score critical hits (treat them as regular hits instead)."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Omens of Doom Declare",
+          "abilityName": "Omens of Doom",
+          "declare": "Make a chanting roll of D6.",
           "effect": "Pick 1 of the following effects. If the chanting roll was 10+, pick up to 2 different effects instead. **Prophecy of Exile:** Pick a visible enemy WIZARD or PRIEST within 18\" of this unit. Subtract 1 from that unit’s power level until the start of your next turn. **Prophecy of Dark Wings:** Pick a visible friendly DAUGHTERS OF KHAINE INFANTRY unit wholly within 12\" of this unit. That unit can immediately use the ‘Normal Move’ ability as if it were your movement phase and counts as having used a RUN ability this turn. **Prophecy of Futile Endeavours:** Pick a visible enemy unit within 12\" of this unit. Until the start of your next turn, that unit’s attacks cannot score critical hits (treat them as regular hits instead)."
         }
       ],
@@ -589,11 +565,11 @@
       "meleeWeapons": [
         {
           "name": "Keldrisaíth",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -601,16 +577,18 @@
       ],
       "abilities": [
         {
-          "header": "Passive",
-          "phaseColor": "navy",
-          "abilityName": "Ironscale’s Fury Effect",
-          "effect": "Each time a model in a friendly non-HERO DAUGHTERS OF KHAINE unit is slain by a combat attack, if that friendly unit is within this unit’s combat range and that model was in combat with the attacking unit, roll a dice. If that friendly unit is a **Blood Sisters** or a **Blood Stalkers** unit, roll 2 dice instead. For each 5+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Ironscale’s Fury",
+          "declare": "Pick each friendly DAUGHTERS OF KHAINE unit within this unit’s combat range to be the targets.",
+          "effect": "For the rest of the phase, each time a model in a target unit is slain by a combat attack, roll a dice. If that unit is a **Blood Sisters** or **Blood Stalkers** unit, roll 2 dice instead. For each 5+, inflict 1 mortal damage on the attacking unit."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Ironscale’s Fury Effect",
-          "effect": "Each time a model in a friendly non-HERO DAUGHTERS OF KHAINE unit is slain by a combat attack, if that friendly unit is within this unit’s combat range and that model was in combat with the attacking unit, roll a dice. If that friendly unit is a **Blood Sisters** or a **Blood Stalkers** unit, roll 2 dice instead. For each 5+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+          "abilityName": "Ironscale’s Fury",
+          "declare": "Pick each friendly DAUGHTERS OF KHAINE unit within this unit’s combat range to be the targets.",
+          "effect": "For the rest of the phase, each time a model in a target unit is slain by a combat attack, roll a dice. If that unit is a **Blood Sisters** or **Blood Stalkers** unit, roll 2 dice instead. For each 5+, inflict 1 mortal damage on the attacking unit."
         }
       ],
       "regimentOptions": [
@@ -639,36 +617,39 @@
       "meleeWeapons": [
         {
           "name": "Heartrender and Bladed Wings",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "2",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
           "rnd": 2,
-          "dmg": ""
+          "dmg": 2
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "The Iron Heart of Khaine Effect",
-          "effect": "Each time you perform a blood rite, immediately after the ability that destroyed a unit has been resolved, pick 1 of the following effects: Until the start of your next turn, this unit is only visible to enemy units while those units are within its combat range.**Heal (D6)** this unit or a friendly **Shadow Queen**.A friendly **Shadow Queen** can immediately use the ‘Normal Move’ or ‘Retreat’ ability as if it was your movement phase.Remove this unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy units.For the rest of the turn, set this unit’s Control characteristic to 5 and a friendly **Shadow Queen**’s Control characteristic to 15."
+          "abilityName": "The Iron Heart of Khaine",
+          "effect": "Each time you perform a blood rite, immediately after the ability that destroyed a unit has been resolved, pick 1 of the following effects: Until the start of your next turn, this unit is only visible to enemy units while those units are within its combat range.**Heal (D6)** this unit or a friendly **Shadow Queen**.A friendly **Shadow Queen** can immediately use the ‘Normal Move’ or ‘Retreat’ ability as if it was your movement phase even if it has already used that ability or another CORE ability this phase. **Designer’s Note:** If the Shadow Queen retreats with the ‘Iron Heart of Khaine’ ability, she cannot subsequently use the ‘Fight’ ability in the same combat phase.Remove this unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy units.For the rest of the turn, set this unit’s Control characteristic to 5 and a friendly **Shadow Queen**’s Control characteristic to 15."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Divine Matriarch Declare",
+          "abilityName": "Divine Matriarch",
+          "declare": "Pick a visible friendly DAUGHTERS OF KHAINE PRIEST or WIZARD wholly within 12\" of this unit to be the target.",
           "effect": "Add 1 to casting rolls and chanting rolls for the target until the start of your next turn."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Surge of Hatred Declare",
+          "abilityName": "Surge of Hatred",
+          "declare": "Pick either a friendly **Shadow Queen** wholly within 12\" of this unit and in combat or a visible friendly non-HERO DAUGHTERS OF KHAINE unit wholly within 12\" of this unit and in combat to be the target, then make a casting roll of 2D6.",
           "effect": "If the target is a friendly **Shadow Queen**, it can immediately use a FIGHT ability as if it were your combat phase. Otherwise, inflict D3 mortal damage on each enemy unit in combat with the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Surge of Hatred Declare",
+          "abilityName": "Surge of Hatred",
+          "declare": "Pick either a friendly **Shadow Queen** wholly within 12\" of this unit and in combat or a visible friendly non-HERO DAUGHTERS OF KHAINE unit wholly within 12\" of this unit and in combat to be the target, then make a casting roll of 2D6.",
           "effect": "If the target is a friendly **Shadow Queen**, it can immediately use a FIGHT ability as if it were your combat phase. Otherwise, inflict D3 mortal damage on each enemy unit in combat with the target."
         }
       ],
@@ -704,24 +685,26 @@
       "meleeWeapons": [
         {
           "name": "Deathsword and Blade of Khaine",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
         }
       ],
       "abilities": [
         {
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Fanatical Blademaster Declare",
+          "abilityName": "Fanatical Blademaster",
+          "declare": "Pick a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit to be the target.",
           "effect": "Roll a dice. On a 3+, pick a blessing from the ‘Blessings of Khaine’ ability that is not active. The effect of that blessing applies to the target until the start of your next turn as if it were active. If you have used the ‘Blessings of Khaine’ ability 3 or more times this battle, you can pick 2 blessings instead of 1."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Fanatical Blademaster Declare",
+          "abilityName": "Fanatical Blademaster",
+          "declare": "Pick a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit to be the target.",
           "effect": "Roll a dice. On a 3+, pick a blessing from the ‘Blessings of Khaine’ ability that is not active. The effect of that blessing applies to the target until the start of your next turn as if it were active. If you have used the ‘Blessings of Khaine’ ability 3 or more times this battle, you can pick 2 blessings instead of 1."
         }
       ],
@@ -783,25 +766,26 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Vial of Secrets Effect",
+          "abilityName": "Vial of Secrets",
           "effect": "If the unmodified hit roll for an attack that targets this unit is 1-4, the attack fails and the attack sequence ends."
         },
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Hidden Agent Effect",
+          "abilityName": "Hidden Agent",
           "effect": "If this unit has not been deployed, set up this unit in reserve **in hiding**. It has now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Hidden Agent Effect",
+          "abilityName": "Hidden Agent",
           "effect": "If this unit has not been deployed, set up this unit in reserve **in hiding**. It has now been deployed."
         },
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Strike from the Shadows Declare",
+          "abilityName": "Strike from the Shadows",
+          "declare": "Pick this unit if it is **in hiding**. Then, pick a friendly INFANTRY unit that has 5 or more models to be the target.",
           "effect": "Roll a dice. On a 3+, set up this unit anywhere on the battlefield wholly within 6\" of the target. If you do so, this unit must be set up in combat and has STRIKE-FIRST for the rest of the turn. On a failed roll, this unit remains **in hiding** but you automatically pass the roll the next time you use this ability."
         }
       ],
@@ -818,8 +802,8 @@
         "Aelf"
       ],
       "art": "/heroes/maleneth-witchblade.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "the-shadow-queen",
@@ -834,22 +818,22 @@
       "meleeWeapons": [
         {
           "name": "Heartrender",
-          "atk": "3+",
+          "atk": 8,
           "hit": "3+",
-          "wnd": "2",
-          "rnd": 3,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3,
           "abilities": [
             "Crit (Mortal)"
           ]
         },
         {
           "name": "Envenomed Tail",
-          "atk": "3+",
+          "atk": 1,
           "hit": "3+",
-          "wnd": "2",
-          "rnd": 6,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 6,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -859,31 +843,35 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Heartrender** is 5."
         },
         {
           "header": "Once Per Battle (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Two Bodies, One Soul Declare",
+          "abilityName": "Two Bodies, One Soul",
+          "declare": "This unit can use this ability even if it has been destroyed. If you have used the Blessings of Khaine ability 3 or more times this battle, pick a friendly **Morathi-Khaine** or Shadow Queen that has been destroyed to be the target.",
           "effect": "Set up a replacement unit identical to the target within 3\" of a friendly **Morathi-Khaine** or **Shadow Queen**."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Coils of the Shadow Queen Declare",
+          "abilityName": "Coils of the Shadow Queen",
+          "declare": "If any enemy units are **constricted**, they are no longer **constricted**. Pick an enemy HERO or MONSTER in combat with this unit to be the target.",
           "effect": "Roll a dice. On a 3+, until the start of your next turn, the target is **constricted** while it is in combat with this unit. This unit’s combat attacks that target a **constricted** enemy unit score critical hits on unmodified hit rolls of 5+."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Coils of the Shadow Queen Declare",
+          "abilityName": "Coils of the Shadow Queen",
+          "declare": "If any enemy units are **constricted**, they are no longer **constricted**. Pick an enemy HERO or MONSTER in combat with this unit to be the target.",
           "effect": "Roll a dice. On a 3+, until the start of your next turn, the target is **constricted** while it is in combat with this unit. This unit’s combat attacks that target a **constricted** enemy unit score critical hits on unmodified hit rolls of 5+."
         },
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Crown of Serpents Declare",
+          "abilityName": "Crown of Serpents",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll 5 dice. Add 2 to each roll if the target is **constricted**. For each 5+, pick 1 of the following effects. You cannot pick the same effect more than once per turn. Subtract 1 from hit rolls for the target’s combat attacks for the rest of the turn.Subtract 1 from wound rolls for the target’s combat attacks for the rest of the turn.Random characteristic rolls for the Damage characteristic of the target’s melee weapons are treated as unmodified rolls of 1 for the rest of the turn.Inflict D3 mortal damage on the target.The target cannot be healed or have slain models returned to it for the rest of the turn."
         }
       ],
@@ -938,31 +926,33 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Born of Slaughter Declare",
+          "abilityName": "Born of Slaughter",
+          "declare": "If there are fewer friendly **Avatars of Khaine** on the battlefield than there are friendly **Bloodwrack Shrines** on the battlefield, make a casting roll of 2D6.",
           "effect": "Set up an **Avatar of Khaine** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Born of Slaughter Declare",
+          "abilityName": "Born of Slaughter",
+          "declare": "If there are fewer friendly **Avatars of Khaine** on the battlefield than there are friendly **Bloodwrack Shrines** on the battlefield, make a casting roll of 2D6.",
           "effect": "Set up an **Avatar of Khaine** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units."
         },
         {
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Aura of Agony Effect",
+          "abilityName": "Aura of Agony",
           "effect": "Until the start of your next turn: Enemy MANIFESTATIONS cannot be set up within 12\" of this unit.This unit has WARD (4+) against mortal damage inflicted by SPELL abilities, PRAYER abilities and abilities used by MANIFESTATIONS."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Aura of Agony Effect",
+          "abilityName": "Aura of Agony",
           "effect": "Until the start of your next turn: Enemy MANIFESTATIONS cannot be set up within 12\" of this unit.This unit has WARD (4+) against mortal damage inflicted by SPELL abilities, PRAYER abilities and abilities used by MANIFESTATIONS."
         },
         {
           "header": "Reaction: You declared a SHOOT ability for this unit",
           "phaseColor": "navy",
-          "abilityName": "Agonising Spasms Effect",
+          "abilityName": "Agonising Spasms",
           "effect": "After that SHOOT ability has been resolved, if all of this unit’s attacks made as part of that SHOOT ability targeted the same enemy unit and any enemy models were slain by those attacks, roll a dice. On a 3+, that enemy unit has a maximum control score of 1 for the rest of the turn."
         }
       ],
@@ -993,19 +983,19 @@
       "meleeWeapons": [
         {
           "name": "Shrine Guardians’ Blades",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "atk": 9,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
         },
         {
           "name": "Avatar’s Sword",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "2",
-          "rnd": 3,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3,
           "abilities": [
             "Companion"
           ]
@@ -1015,19 +1005,22 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Wrathful Repulsion Declare",
+          "abilityName": "Wrathful Repulsion",
+          "declare": "Pick a visible friendly DAUGHTERS OF KHAINE unit that is wholly within 12\" of this unit and is in combat with an enemy unit that charged this turn to be the target. If there are any friendly **Slaughter Queens on Cauldrons of Blood** on the battlefield, you can pick another eligible unit to be a second target.",
           "effect": "The targets have WARD (5+) for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Wrathful Repulsion Declare",
+          "abilityName": "Wrathful Repulsion",
+          "declare": "Pick a visible friendly DAUGHTERS OF KHAINE unit that is wholly within 12\" of this unit and is in combat with an enemy unit that charged this turn to be the target. If there are any friendly **Slaughter Queens on Cauldrons of Blood** on the battlefield, you can pick another eligible unit to be a second target.",
           "effect": "The targets have WARD (5+) for the rest of the turn."
         },
         {
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Roaring Idol Declare",
+          "abilityName": "Roaring Idol",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE MANIFESTATION wholly within 12\" of this unit to be the target.",
           "effect": "Roll a dice. On a 3+, the target cannot be picked to be the target of BANISH abilities used by enemy units until the start of your next turn."
         }
       ],
@@ -1060,19 +1053,19 @@
       "meleeWeapons": [
         {
           "name": "Shrine Guardians’ Blades",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "atk": 9,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
         },
         {
           "name": "Avatar’s Sword",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "2",
-          "rnd": 3,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3,
           "abilities": [
             "Companion"
           ]
@@ -1082,19 +1075,19 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Consecrated Revulsion Effect",
+          "abilityName": "Consecrated Revulsion",
           "effect": "Add 1 to save rolls for visible friendly DAUGHTERS OF KHAINE INFANTRY units while they are wholly within 12\" of this unit."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Icon of Slaughter Effect",
+          "abilityName": "Icon of Slaughter",
           "effect": "Each time a friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6. In addition, if there are any friendly **Hag Queens on Cauldrons of Blood** on the battlefield when that command is used, you receive D3 additional rally points."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Icon of Slaughter Effect",
+          "abilityName": "Icon of Slaughter",
           "effect": "Each time a friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6. In addition, if there are any friendly **Hag Queens on Cauldrons of Blood** on the battlefield when that command is used, you receive D3 additional rally points."
         }
       ],
@@ -1160,7 +1153,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Outmanoeuvre Effect",
+          "abilityName": "Outmanoeuvre",
           "effect": "When this unit uses the ‘Redeploy’ command, if you roll a 1-3 when determining the distance this unit can move, you can use a value of 4 instead."
         }
       ],
@@ -1211,13 +1204,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Wicked Wardens Effect",
+          "abilityName": "Wicked Wardens",
           "effect": "While this unit is wholly within 12\" of a friendly **Hag Queen on Cauldron of Blood**, **Slaughter Queen on Cauldron of Blood** or **Shrine of Dark Tribute**, this unit’s melee weapons have **Anti-charge**** (+1 Rend)**."
         },
         {
           "header": "Once Per Turn (Army), Reaction: You declared the ‘Blessings of Khaine’ ability",
           "phaseColor": "navy",
-          "abilityName": "Crimson Offerings Effect",
+          "abilityName": "Crimson Offerings",
           "effect": "If an enemy unit was destroyed by this unit’s combat attacks this turn, when resolving that ability, you can pick 2 blessings instead of 1."
         }
       ],
@@ -1246,11 +1239,11 @@
       "meleeWeapons": [
         {
           "name": "Heartshard Glaive",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -1260,7 +1253,8 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Crystal Touch Declare",
+          "abilityName": "Crystal Touch",
+          "declare": "Pick an enemy INFANTRY or CAVALRY unit in combat with this unit to be the target.",
           "effect": "Roll a dice. If the roll is equal to or less than the target’s Health characteristic, the target has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -1312,7 +1306,7 @@
         {
           "header": "Once Per Turn (Army), Reaction: You declared a SHOOT ability for this unit",
           "phaseColor": "navy",
-          "abilityName": "Barbed Arrows Effect",
+          "abilityName": "Barbed Arrows",
           "effect": "After that SHOOT ability has been resolved, if all of this unit’s attacks targeted the same enemy unit, roll a dice. Add 1 to the roll if any other friendly **Blood Stalkers** units picked that enemy unit to be the target of all of their shooting attacks this turn. On a 3+, until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1."
         }
       ],
@@ -1360,7 +1354,7 @@
         {
           "header": "Once Per Turn (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Shadow Leap Effect",
+          "abilityName": "Shadow Leap",
           "effect": "Remove this unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy units."
         }
       ],
@@ -1410,7 +1404,7 @@
         {
           "header": "Once Per Turn (Army), Reaction: You declared a SHOOT ability for this unit",
           "phaseColor": "navy",
-          "abilityName": "Fire and Flight Effect",
+          "abilityName": "Fire and Flight",
           "effect": "After that SHOOT ability has been resolved, this unit can move 2D6\". It cannot move into combat during any part of that move."
         }
       ],
@@ -1438,24 +1432,24 @@
       "meleeWeapons": [
         {
           "name": "Barbed Sickle",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "4+",
           "rnd": 1,
-          "dmg": ""
+          "dmg": 1
         }
       ],
       "abilities": [
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Fight and Flight Effect",
+          "abilityName": "Fight and Flight",
           "effect": "If this unit is in combat, it can move 12\". It can pass through the combat ranges of enemy units but cannot end that move in combat. Then, roll a D3 for each enemy unit that this unit passed across during that move. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Fight and Flight Effect",
+          "abilityName": "Fight and Flight",
           "effect": "If this unit is in combat, it can move 12\". It can pass through the combat ranges of enemy units but cannot end that move in combat. Then, roll a D3 for each enemy unit that this unit passed across during that move. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll."
         }
       ],
@@ -1483,18 +1477,19 @@
       "meleeWeapons": [
         {
           "name": "Kruiplash",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": ""
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
         }
       ],
       "abilities": [
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Dance of Death Declare",
+          "abilityName": "Dance of Death",
+          "declare": "Pick an enemy unit that charged this turn and is in combat with this unit to be the target.",
           "effect": "Subtract 1 from hit rolls and wound rolls for the target’s combat attacks for the rest of the turn."
         }
       ],
@@ -1524,18 +1519,18 @@
       "meleeWeapons": [
         {
           "name": "Sciansá",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": ""
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Frenzied Fervour Effect",
+          "abilityName": "Frenzied Fervour",
           "effect": "Add 1 to the Rend characteristic of this unit’s melee weapons if it charged in the same turn."
         }
       ],
@@ -1564,11 +1559,11 @@
       "meleeWeapons": [
         {
           "name": "Gladiatorial Weapons",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Crit (Auto-wound)"
           ]
@@ -1578,7 +1573,8 @@
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Acrobatic Bloodshed Declare",
+          "abilityName": "Acrobatic Bloodshed",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "For the rest of the turn, while this unit is in combat with the target, its combat attacks must target that enemy unit. In addition, if any of this unit’s attacks score a critical hit on the target this phase, the target has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -1592,8 +1588,8 @@
         "Aelf"
       ],
       "art": "/heroes/gryselles-arenai.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "knives-of-the-crone",
@@ -1632,7 +1628,7 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Rituals of Prophecy Effect",
+          "abilityName": "Rituals of Prophecy",
           "effect": "Roll 6 dice: For each 1, add 1 to the Attacks characteristic of this unit’s melee weapons until the start of your next turn.For each 3, add 1\" to this unit’s Move characteristic until the start of your next turn.If any of the rolls are a 6, add 1 to save rolls for this unit until the start of your next turn."
         }
       ],
@@ -1687,13 +1683,14 @@
         {
           "header": "Once Per Turn (Army), Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Witchbrew Declare",
+          "abilityName": "Witchbrew",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit to be the target.",
           "effect": "Roll a dice. On a 3+, the target has WARD (5+) for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Morgwaeth the Bloodied Effect",
+          "abilityName": "Morgwaeth the Bloodied",
           "effect": "While this unit’s **Morgwaeth the Bloodied** is on the battlefield, it has PRIEST (1)."
         }
       ],
@@ -1707,8 +1704,8 @@
         "Aelf"
       ],
       "art": "/heroes/morgwaeths-blade-coven.webp",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "the-shadeborn",
@@ -1744,13 +1741,14 @@
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Shadow Leap Effect",
+          "abilityName": "Shadow Leap",
           "effect": "Remove this unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy units."
         },
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Mask of Shadowed Mirrors Declare",
+          "abilityName": "Mask of Shadowed Mirrors",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn."
         }
       ],
@@ -1764,8 +1762,8 @@
         "Aelf"
       ],
       "art": "/heroes/the-shadeborn.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "shrine-of-dark-tribute",
@@ -1781,13 +1779,14 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Call to Murder Effect",
+          "abilityName": "Call to Murder",
           "effect": "Pick a blessing from the ‘Blessings of Khaine’ ability that is active. That blessing is no longer active. Then, pick a blessing that is not active. That blessing is now active. **Designer’s Note:** When you use this ability, you are not using the ‘Blessings of Khaine’ ability."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "In Dark Communion Declare",
+          "abilityName": "In Dark Communion",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE WIZARD or PRIEST within 3\" of this terrain feature to be the target.",
           "effect": "The target is in **dark communion** until this terrain feature uses this ability again or until this terrain feature is removed from the battlefield, whichever comes first. While the target is **in dark communion**, you can re-roll 1 casting roll or 1 chanting roll for the target each turn."
         }
       ],
@@ -1810,24 +1809,24 @@
       "meleeWeapons": [
         {
           "name": "Blade of the Bloody‑Handed God",
-          "atk": "3+",
+          "atk": 3,
           "hit": "3+",
-          "wnd": "2",
-          "rnd": 3,
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Lord of Murder Incarnate Effect",
+          "abilityName": "Lord of Murder Incarnate",
           "effect": "This MANIFESTATION is affected by the ‘Blessings of Khaine’ ability as if it were a unit."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Wrath of Khaine Effect",
+          "abilityName": "Wrath of Khaine",
           "effect": "Add **X** to the Attacks characteristic of this MANIFESTATION’s melee weapons, where **X** is the number of times you have used the ‘Blessings of Khaine’ ability this battle, to a maximum of 3."
         }
       ],
@@ -1850,18 +1849,19 @@
       "meleeWeapons": [
         {
           "name": "Bladed Vortex",
-          "atk": "3+",
+          "atk": 9,
           "hit": "3+",
-          "wnd": "1",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": ""
+          "dmg": 1
         }
       ],
       "abilities": [
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Unnatural Edge Declare",
+          "abilityName": "Unnatural Edge",
+          "declare": "If this MANIFESTATION charged this turn, pick an enemy unit in combat with it to be the target.",
           "effect": "If any damage points are allocated to the target this phase by this MANIFESTATION’s combat attacks, ward rolls cannot be made for the target for the rest of the battle."
         }
       ],
@@ -1885,11 +1885,11 @@
       "meleeWeapons": [
         {
           "name": "Fanged Strikes",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 3,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
           "abilities": [
             "Anti-HERO (+1 Rend)",
             "Crit (Mortal)"
@@ -1900,13 +1900,14 @@
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Crushing Coils Declare",
+          "abilityName": "Crushing Coils",
+          "declare": "Pick an enemy HERO or MONSTER in combat with this MANIFESTATION to be the target.",
           "effect": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Bind and Bite Effect",
+          "abilityName": "Bind and Bite",
           "effect": "This unit’s combat attacks score critical hits on unmodified hit rolls of 4+ if the target of those attacks has STRIKE-LAST."
         }
       ],
@@ -1930,7 +1931,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Locus of the Murder God Effect",
+          "abilityName": "Locus of the Murder God",
           "effect": "Subtract 1 from wound rolls for attacks that target friendly DAUGHTERS OF KHAINE INFANTRY units while they are wholly within 12\" of this MANIFESTATION."
         }
       ],
@@ -1951,7 +1952,7 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Hunt of the Bloodthirsty Shiver Effect",
+          "abilityName": "Hunt of the Bloodthirsty Shiver",
           "effect": "If both units in this Regiment of Renown are within each other’s combat range, pick 1 of the following effects to apply until the start of your next turn: **Evasive Approach:** While both units in this Regiment of Renown are within each other’s combat range, subtract 1 from hit rolls for attacks that target them. **Ferocious Attack:** While both units in this Regiment of Renown are within each other’s combat range, their **Allopex’s Ferocious Bites** have Crit (2 Hits)."
         }
       ],
@@ -1966,19 +1967,19 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "abilityName": "Dead Cunning, for a Gargant",
           "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "abilityName": "Dead Cunning, for a Gargant",
           "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**timberrrrr!** Effect",
+          "abilityName": "Timberrrrr!",
           "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
         }
       ],
@@ -1993,13 +1994,14 @@
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Blinding Charge Declare",
+          "abilityName": "Blinding Charge",
+          "declare": "Pick a unit in this Regiment of Renown that charged this turn. Then, pick an enemy INFANTRY unit within 1\" of that unit to be the target.",
           "effect": "For the rest of the turn, ignore positive modifiers to save rolls for the target."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Masters of All Terrain Effect",
+          "abilityName": "Masters of All Terrain",
           "effect": "Ignore negative modifiers to run rolls and charge rolls for units in this Regiment of Renown and to their Move characteristic."
         }
       ],
@@ -2014,31 +2016,34 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Cruising Into Position Declare",
+          "abilityName": "Cruising Into Position",
+          "declare": "Pick all units in this Regiment of Renown that have not been deployed.",
           "effect": "Set up all of those units in reserve plying the winds. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Cruising Into Position Declare",
+          "abilityName": "Cruising Into Position",
+          "declare": "Pick all units in this Regiment of Renown that have not been deployed.",
           "effect": "Set up all of those units in reserve plying the winds. They have now been deployed."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "You Call It Yours, I Call It Mine Effect",
+          "abilityName": "You Call It Yours, I Call It Mine",
           "effect": "Add 1 to hit rolls and wound rolls for shooting attacks made by units in this Regiment of Renown that target an enemy unit that is within 6\" of an enemy unit that has an enhancement."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Daredevil Deployment Declare",
+          "abilityName": "Daredevil Deployment",
+          "declare": "Pick the **Arkanaut Frigate** in this Regiment of Renown to use this ability if it is plying the winds.",
           "effect": "Set up the **Arkanaut Frigate** anywhere on the battlefield more than 9\" from all enemy units. Then, set up all other units in this Regiment of Renown wholly within 6\" of the **Arkanaut Frigate** and more than 9\" from all enemy units."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "The Good Ship Aelsling Effect",
+          "abilityName": "The Good Ship Aelsling",
           "effect": "The Aelsling in this Regiment of Renown has a Health characteristic of 17 instead of 14."
         }
       ],
@@ -2053,13 +2058,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Bitter Roots Effect",
+          "abilityName": "Bitter Roots",
           "effect": "If they do not otherwise have one, terrain features have a friendly **overgrown token** while they are contested by a **Spite-Revenants** unit in this Regiment of Renown."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Concealed in the Shadows Effect",
+          "abilityName": "Concealed in the Shadows",
           "effect": "While they are wholly within 3\" of a terrain feature, the **Spite-Revenants** units in this Regiment of Renown are not visible to enemy units more than 12\" away from them."
         }
       ],
@@ -2074,13 +2079,14 @@
         {
           "header": "Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Gossamid Champion Declare",
+          "abilityName": "Gossamid Champion",
+          "declare": "Pick the **Arch-Revenant** in this Regiment of Renown to use this ability, the pick a visible enemy unit within 12\" of them to be the target.",
           "effect": "Until the start of your next turn, subtract X from charge rolls for the target, where X is the number of damage points allocated to the target this phase by shooting attacks made by the **Gossamid Archers** unit in the Regiment of Renown, to a maximum of 6."
         },
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Flight of the Zephyrspites Effect",
+          "abilityName": "Flight of the Zephyrspites",
           "effect": "If both units in this Regiment of Renown are within each other’s combat range and neither unit is in combat, roll a dice. On a 3+, remove both units from the battlefield, then set them up again within each other’s combat range, wholly within 3\" of a terrain feature and more than 9\" from all enemy units."
         }
       ],
@@ -2095,25 +2101,29 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Collect the Tithe Declare",
+          "abilityName": "Collect the Tithe",
+          "declare": "Pick the GOTHIZZAR HARVESTER in this Regiment of Renown to use this ability, then pick a NON-HERO INFANTRY unit (friendly or enemy) within its combat range to be the target.",
           "effect": "Roll a dice. If the roll equals or exceeds the target’s Health characteristic, 1 model in the target unit is slain, then give the unit using this ability 1 **bone-tithe point**."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Soul Tax Declare",
+          "abilityName": "Soul Tax",
+          "declare": "Pick the **Mortisan Ossifector** in this Regiment of Renown to cast this spell, then: Pick a friendly unit, excluding units in this Regiment of Renown, to be the target.Pick a unit in this Regiment of Renown to be the **recipient**.The target and the **recipient** must be wholly within 12\" of and visible to the caster. Then, make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: The target has a maximum control score of 1.Add 1 to hit rolls and wound rolls for the **recipient**’s combat attacks."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Soul Tax Declare",
+          "abilityName": "Soul Tax",
+          "declare": "Pick the **Mortisan Ossifector** in this Regiment of Renown to cast this spell, then: Pick a friendly unit, excluding units in this Regiment of Renown, to be the target.Pick a unit in this Regiment of Renown to be the **recipient**.The target and the **recipient** must be wholly within 12\" of and visible to the caster. Then, make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: The target has a maximum control score of 1.Add 1 to hit rolls and wound rolls for the **recipient**’s combat attacks."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Rebuild on the March Declare",
+          "abilityName": "Rebuild on the March",
+          "declare": "Pick the **Gothizzar Harvester** in this Regiment of Renown to use this ability if it has 6 **bone-tithe points**. Then, pick another unit in this Regiment of Renown that has been destroyed to be the target.",
           "effect": "Reset the **Gothizzar Harvester**’s **bone-tithe points** to 0. Then, set up a replacement of the target unit with half the number of models (rounding up) wholly within 9\" of the **Gothizzar Harvester** and more than 9\" from all enemy units."
         }
       ],
@@ -2128,25 +2138,29 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "An Eye for Loot Declare",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "An Eye for Loot Declare",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Swoop in Declare",
+          "abilityName": "Swoop in",
+          "declare": "Pick the **Grundstok Gunhauler** in this Regiment of Renown to use this ability if it is **studying the battlefield**.",
           "effect": "Set up the **Grundstok Gunhauler** on the battlefield more than 6\" from all enemy units that have an artefact of power and more than 9\" from all other enemy units. Then, set up all other units in this Regiment of Renown wholly within 3\" of the **Grundstok Gunhauler** and more than 6\" from all enemy units."
         },
         {
           "header": "Once Per Turn (Army), Your Combat Phase",
           "phaseColor": "red",
-          "abilityName": "What’s Yours Is Mine Declare",
+          "abilityName": "What’s Yours Is Mine",
+          "declare": "Pick an enemy unit in combat with a unit in this Regiment of Renown to be the target. Then, pick an artefact of power the target has.",
           "effect": "Roll a dice. Add 1 to the roll for each unit in this Regiment of Renown that is in combat with the target. On a 6+, the target no longer has that artefact of power."
         }
       ],
@@ -2160,13 +2174,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Stronger Together Effect",
+          "abilityName": "Stronger Together",
           "effect": "While each unit in this Regiment of Renown is wholly within 6\" of each other unit in this Regiment of Renown, add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Waters of the Everspring Effect",
+          "abilityName": "Waters of the Everspring",
           "effect": "**Heal (1)** each unit in this Regiment of Renown."
         }
       ],
@@ -2190,42 +2204,47 @@
       "meleeWeapons": [
         {
           "name": "The Trickster’s Staff",
-          "atk": "3+",
+          "atk": 3,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Masked in Plain Sight Declare",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
           "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Masked in Plain Sight Declare",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
           "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
         },
         {
           "header": "Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Bait and Switch Declare",
+          "abilityName": "Bait and Switch",
+          "declare": "This unit can use this ability if it is **incognito**. Pick this unit and a friendly INFANTRY HERO to be the targets. One target must be incognito and the other must be on the battlefield.",
           "effect": "Set up the **incognito** target wholly within 6\" of the other target and not in combat. Then, remove the other target from the battlefield and set it up in reserve **incognito**. If this unit is destroyed, before removing it from play, set up the friendly **incognito** unit wholly within 6\" of a battlefield edge and not in combat."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Forceful Command Declare",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Forceful Command Declare",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
         }
       ],
@@ -2249,19 +2268,22 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "In the Shadow of the Ethersea Declare",
+          "abilityName": "In the Shadow of the Ethersea",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **in the ethersea**. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "In the Shadow of the Ethersea Declare",
+          "abilityName": "In the Shadow of the Ethersea",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **in the ethersea**. They have now been deployed."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Launch the Attack Declare",
+          "abilityName": "Launch the Attack",
+          "declare": "Pick each unit in this Regiment of Renown that is **in the ethersea**.",
           "effect": "Set up each unit on the battlefield wholly within 7\" of a battlefield edge, more than 9\" from all enemy units and within the combat range of another unit in this Regiment of Renown. Then, each unit can immediately move D3\". The units cannot move into combat during any part of that move."
         }
       ],
@@ -2276,25 +2298,27 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Cycle Manifestation Declare",
+          "abilityName": "Cycle Manifestation",
+          "declare": "Pick the **Scinari Calligrave** in this Regiment of Renown to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6. **Sanctum of Amyntok****Hyshian Twinstones****Rune of Petrification**",
           "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Sanctum of Amyntok**, it must instead be set up wholly within 12\" of the caster, more than 3\" from all enemy units, and with its 3 parts touching each other so that they form a ring."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Cycle Manifestation Declare",
+          "abilityName": "Cycle Manifestation",
+          "declare": "Pick the **Scinari Calligrave** in this Regiment of Renown to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6. **Sanctum of Amyntok****Hyshian Twinstones****Rune of Petrification**",
           "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Sanctum of Amyntok**, it must instead be set up wholly within 12\" of the caster, more than 3\" from all enemy units, and with its 3 parts touching each other so that they form a ring."
         },
         {
           "header": "Reaction: Opponent declared a SPELL ability",
           "phaseColor": "navy",
-          "abilityName": "Swift Erasure Effect",
+          "abilityName": "Swift Erasure",
           "effect": "Roll a dice for each friendly unit that was picked to be a target of that SPELL ability and that is wholly within 12\" of the **Scinari Calligrave** in this Regiment of Renown. On a 4+, that SPELL ability has no effect on that unit."
         },
         {
           "header": "Once Per Turn, Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Arcane Taxonomy Effect",
+          "abilityName": "Arcane Taxonomy",
           "effect": "Remove the **Scinari Calligrave** in this Regiment of Renown from the battlefield and set it up again on the battlefield wholly within 3\" of a friendly MANIFESTATION and more than 7\" from all enemy units."
         }
       ],
@@ -2309,19 +2333,22 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Supplies Dont Come Cheap Declare",
+          "abilityName": "Supplies Dont Come Cheap",
+          "declare": "Pick a visible terrain feature within 18\" of the **Codewright** in this Regiment of Renown. Each friendly unit wholly within 3\" of that terrain feature is a target.",
           "effect": "Roll a D3 for each target. On a 2+, **Heal (X)** the target, where X is an amount equal to the roll."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "No One Rides for Free Declare",
+          "abilityName": "No One Rides for Free",
+          "declare": "Pick a friendly INFANTRY unit with up to 10 models that is wholly within 9\" of the **Codewright** in this Regiment of Renown and not in combat to be the target.",
           "effect": "Remove the target from the battlefield, then set it up again on the battlefield more than 9\" from all enemy units."
         },
         {
           "header": "Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Long-Range Support Declare",
+          "abilityName": "Long-Range Support",
+          "declare": "Pick an objective within 15\" of the **Codewright** in this Regiment of Renown and that no friendly units are contesting. Each unit contesting that objective is a target.",
           "effect": "Roll a dice for each target. If the roll exceeds the target’s Health characteristic, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -2336,7 +2363,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Hunter’s Cohesion Effect",
+          "abilityName": "Hunter’s Cohesion",
           "effect": "Each time this Regiment of Renown’s **Lord-Aquilor** uses its ’Ride the Winds Aetheric’ ability, you can pick all units in this Regiment of Renown that are not in combat to be the targets. In addition, add 1 to hit rolls for attacks made by this Regiment of Renown’s **Lord-Aquilor** and VANGUARD-PALLADORS units that target a HUNTED enemy unit. **Designer’s Note:** See the ’Astral Compass’ ability on the Vanguard-Hunters warscroll to see how an enemy unit can become Hunted."
         }
       ],
@@ -2351,19 +2378,21 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Searching for Remedies Effect",
+          "abilityName": "Searching for Remedies",
           "effect": "Remove each unit in this Regiment of Renown from the battlefield and set them up again wholly within 6\" of a terrain feature and more than 9\" from all enemy units."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Soothing Pulse Declare",
+          "abilityName": "Soothing Pulse",
+          "declare": "Pick the **Branchwych** in this Regiment of Renown to cast this spell, pick a visible friendly unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "**Heal (3)** the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Soothing Pulse Declare",
+          "abilityName": "Soothing Pulse",
+          "declare": "Pick the **Branchwych** in this Regiment of Renown to cast this spell, pick a visible friendly unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "**Heal (3)** the target."
         }
       ],
@@ -2378,7 +2407,7 @@
         {
           "header": "Once Per Battle (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Hour of Retribution Effect",
+          "abilityName": "Hour of Retribution",
           "effect": "For the rest of the turn: Add 1 to wound rolls for attacks made by units in this Regiment of Renown.Add 1 to save rolls for units in this Regiment of Renown."
         }
       ],
@@ -2393,13 +2422,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Toe to Toe Effect",
+          "abilityName": "Toe to Toe",
           "effect": "Subtract 10 from the control scores of enemy MONSTERS while they are in combat with any units in this Regiment of Renown."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Grimnir’s Defiance Effect",
+          "abilityName": "Grimnir’s Defiance",
           "effect": "Units in this Regiment of Renown cannot be picked to be the target of RAMPAGE abilities used by enemy units."
         }
       ],
@@ -2423,11 +2452,11 @@
       "meleeWeapons": [
         {
           "name": "Zangrom-az",
-          "atk": "2+",
+          "atk": 8,
           "hit": "2+",
-          "wnd": "2",
-          "rnd": 3,
-          "dmg": "",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -2437,13 +2466,13 @@
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Unstoppable Battle Fury Effect",
+          "abilityName": "Unstoppable Battle Fury",
           "effect": "is unit can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**‘i’ll Get There Myself!’** Effect",
+          "abilityName": "‘i’ll Get There Myself!’",
           "effect": "This unit cannot be set up in reserve and cannot be targeted by abilities that would remove it from the battleeld."
         }
       ],
@@ -2465,19 +2494,21 @@
         {
           "header": "Once Per Battle (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Rune of Restored Hearth Effect",
+          "abilityName": "Rune of Restored Hearth",
           "effect": "If the **Runelord** in the Regiment of Renown is contesting an objective, for the rest of the battle, units in this Regiment of Renown have WARD (5+) while they are contesting that objective."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Wrath and Ruin Declare",
+          "abilityName": "Wrath and Ruin",
+          "declare": "Pick the **Runelord** in this Regiment of Renown to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Roll 6 dice. If the chanting roll was 8+, roll 9 dice instead. For each 5+, inflict 1 mortal damage on the target. If 3 or more damage points are allocated to the target as a result of those dice rolls, ignore positive modifiers to save rolls for the target until the start of your next turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Wrath and Ruin Declare",
+          "abilityName": "Wrath and Ruin",
+          "declare": "Pick the **Runelord** in this Regiment of Renown to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Roll 6 dice. If the chanting roll was 8+, roll 9 dice instead. For each 5+, inflict 1 mortal damage on the target. If 3 or more damage points are allocated to the target as a result of those dice rolls, ignore positive modifiers to save rolls for the target until the start of your next turn."
         }
       ],
@@ -2492,19 +2523,21 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Incubation Period Declare",
+          "abilityName": "Incubation Period",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Incubation Period Declare",
+          "abilityName": "Incubation Period",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Bursting with Life Effect",
+          "abilityName": "Bursting with Life",
           "effect": "If a friendly non-NURGLE’S GIFT unit would be destroyed, before the last model is removed from play, roll a dice. Add 1 to the roll for each other friendly non-NURGLE’S GIFT unit that has been destroyed this battle. On a 5+, pick a friendly unit that is festering within and set it up wholly within 6\" of that model. It can be set up in combat."
         }
       ],
@@ -2519,13 +2552,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Duty Bound Effect",
+          "abilityName": "Duty Bound",
           "effect": "While every model in the same unit in the Regiment of Renown is contesting the same objective, add 1 to save rolls and ward rolls for that unit."
         },
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Sigmar’s Justice Declare",
+          "abilityName": "Sigmar’s Justice",
+          "declare": "Pick an enemy unit to be **marked for justice**. You can pick a unit that is in reserve.",
           "effect": "For the rest of the battle, add 1 to wound rolls for combat attacks made by units in this Regiment of Renown that target a unit that is **marked for justice**."
         }
       ],
@@ -2540,13 +2574,14 @@
         {
           "header": "Your Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**go Dat Way!** Declare",
+          "abilityName": "Go Dat Way!",
+          "declare": "Pick the **Dankhold Troggoth** in this Regiment of Renown to be the target if it is within 12\" of the **Loonboss** in this Regiment of Renown.",
           "effect": "For the rest of the turn, the target can still use CHARGE abilities even if it used a RETREAT ability in the same turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Taktikal Cowering Effect",
+          "abilityName": "Taktikal Cowering",
           "effect": "While the **Loonboss** in this Regiment of Renown is within the combat range of the **Dankhold Troggoth** in this Regiment of Renown: That **Loonboss** has WARD (4+).Each time you make a successful ward roll for that **Loonboss**, allocate 1 damage point to that **Dankhold Troggoth** after the damage sequence for that **Loonboss** has been resolved (ward rolls cannot be made for those damage points)."
         }
       ],
@@ -2561,37 +2596,43 @@
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         }
       ],
@@ -2606,7 +2647,8 @@
         {
           "header": "Once Per Battle (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Justice Will Be Served Declare",
+          "abilityName": "Justice Will Be Served",
+          "declare": "Pick the **Neave Blacktalon** in this Regiment of Renown to be the target if it is in combat with an enemy HERO.",
           "effect": "The target can use 2 FIGHT abilities this phase. Each time it does so, if it is in combat with an enemy HERO, all of its attacks must target an enemy HERO. In addition, after the first FIGHT ability is used, the target has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -2616,33 +2658,40 @@
   ],
   "battleTraits": [
     {
-      "name": "Anointed Ritualist Declare",
+      "name": "Anointed Ritualist",
       "header": "Start of First Battle Round",
       "phaseColor": "navy",
+      "flavor": "The skin of a worthy champion is smeared with oil and daubed with sacred blood runes, and they are granted the honour of leading those gory rituals beloved of Morathi-Khaine.",
+      "declare": "If there are no friendly **anointed** units on the battlefield, pick a friendly non-UNIQUE DAUGHTERS OF KHAINE HERO on the battlefield to be the target.",
       "effect": "The target is **anointed** for the rest of the battle, even if it has been destroyed. Friendly **anointed** units on the battlefield treat EXALTED abilities on the warscrolls of friendly **anointed** units that have been destroyed as if they were on their warscrolls."
     },
     {
-      "name": "Bloody Succession Effect",
+      "name": "Bloody Succession",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "As one anointed champion falls, the runes painted on their skin fade away, only to reappear upon the body of another faithful soul.",
       "effect": "Each time a friendly **anointed** unit is destroyed, after removing it from play, you can immediately use the ‘Anointed Ritualist’ ability as if it were the start of the first battle round."
     },
     {
-      "name": "Strident War Cry **used by",
+      "name": "Strident War Cry",
       "header": "Once Per Turn (Army), Reaction: You declared a CHARGE ability for an anointed unit",
       "phaseColor": "navy",
+      "flavor": "As the anointed champion unleashes a piercing battle cry, her faithful rush to join her in the crucible of combat.",
       "effect": "Pick a friendly non-HERO DAUGHTERS OF KHAINE unit that is not in combat, is wholly within 12\" of that anointed unit and has not charged this turn to be the target. If that anointed unit charges, after that CHARGE ability has been resolved, the target can immediately use the ‘Charge’ ability even if it is not your charge phase. In addition, you can re-roll charge rolls for the target for the rest of the phase."
     },
     {
-      "name": "Blood Rites Effect",
+      "name": "Blood Rites",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "Manifold are the Khainite blood rituals, but no offering holds greater weight than the spilling of gore in a ritualistic bacchanal.",
       "effect": "You perform a blood rite each time: An enemy unit is destroyed and any damage points were allocated to that unit by a friendly **anointed** unit’s combat attacks in the same turn.A friendly **anointed** unit is destroyed.A friendly unit contesting an objective you control is destroyed.An enemy unit is destroyed by a friendly DAUGHTERS OF KHAINE unit’s attacks and any models in that enemy unit were contesting an objective you do not control in the same phase.A unit (friendly or enemy) is destroyed and it was within 3\" of a **Place**** of Power** at the start of the phase."
     },
     {
-      "name": "Blessings of Khaine Declare",
+      "name": "Blessings of Khaine",
       "header": "Once Per Turn (Army), End of Any Turn",
       "phaseColor": "purple",
+      "flavor": "As ever more blood is spilt in tribute, so too are the Khainites lavished with ever more blessings from their deity.",
+      "declare": "You can only use this ability if you performed any blood rites this turn.",
       "effect": "Pick 1 of the following blessings that is not **active**. That blessing is **active**. While a blessing is **active**, its effect applies to friendly DAUGHTERS OF KHAINE units. The effects of more than 1 blessing can apply to a unit at the same time. **Blessing of Ruthlessness:** Add 1 to hit rolls for those units’ combat attacks.**Blessing of Hatred:** Add 1 to wound rolls for those units’ combat attacks.**Blessing of Haste:** Add 3\" to those units’ Move characteristic.**Blessing of Zeal:** If those units charged in the same turn, they have WARD (5+) for the rest of the turn.**Blessing of Shadow:** Subtract 1 from hit rolls for shooting attacks that target those units.**Blessing of Cruelty:** Those units can use CHARGE and/or SHOOT abilities even if they have used a RETREAT ability in the same turn.**Blessing of Clarity:** Add 1 to chanting rolls and casting rolls for those units."
     }
   ],
@@ -2651,22 +2700,30 @@
       "name": "Paragons of Murder",
       "items": [
         {
-          "name": "Shadow-Blooded Effect",
+          "name": "Shadow-Blooded",
           "header": "Reaction: You declared the ‘Redeploy’ command for a DAUGHTERS OF KHAINE unit wholly within 12\" of this unit",
           "phaseColor": "navy",
-          "effect": "If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead."
+          "flavor": "This hero hails from one of the darkest parts of Ulgu, and their heritage grants them a significant aptitude for deception.",
+          "effect": "If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead.",
+          "points": 0
         },
         {
-          "name": "Hand of Khaine Declare",
+          "name": "Hand of Khaine",
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "effect": "Roll 2D6. If the roll exceeds the target’s Health characteristic, it is automatically destroyed. If the target is destroyed by this ability, this unit can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn."
+          "flavor": "This murderer has mastered Khaine’s killing touch, a move so lethal it can sunder plate, body and soul in equal measure.",
+          "declare": "Pick an enemy HERO in combat with this unit to be the target.",
+          "effect": "Roll 2D6. If the roll exceeds the target’s Health characteristic, it is automatically destroyed. If the target is destroyed by this ability, this unit can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn.",
+          "points": 0
         },
         {
-          "name": "Murderous Duellist Declare",
+          "name": "Murderous Duellist",
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "effect": "Roll 2D6. If the roll equals or exceeds the target’s Control characteristic, for the rest of the turn, if this unit is in combat with the target when the target is picked to use a FIGHT ability, all of the target’s attacks must target this unit."
+          "flavor": "This hero has trained extensively in gladiatorial arenas across the realms and is utterly dedicated to the art of single combat.",
+          "declare": "Pick an enemy unit that has no more than 1 model and is in combat with this unit to be the target.",
+          "effect": "Roll 2D6. If the roll equals or exceeds the target’s Control characteristic, for the rest of the turn, if this unit is in combat with the target when the target is picked to use a FIGHT ability, all of the target’s attacks must target this unit.",
+          "points": 0
         }
       ]
     }
@@ -2676,22 +2733,30 @@
       "name": "Gifts of Morathi",
       "items": [
         {
-          "name": "Crimson Draught Effect",
+          "name": "Crimson Draught",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "You can re-roll charge rolls for this unit."
+          "flavor": "This vile mixture grants the drinker incredible bursts of speed. Fatal in all but the most controlled of doses, it is often 'gifted' to those whom Morathi is keeping an eye on.",
+          "effect": "You can re-roll charge rolls for this unit.",
+          "points": 0
         },
         {
-          "name": "Darkling Elixir Declare",
+          "name": "Darkling Elixir",
           "header": "End of Your Turn",
           "phaseColor": "purple",
-          "effect": "Roll a dice. On a 3+, the target can immediately use the ‘Retreat’ ability as if it were your movement phase."
+          "flavor": "Crafted from the blood of creatures best left unnamed, this wicked brew lends the imbiber’s outline a smoky, wispy appearance.",
+          "declare": "Pick a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit to be the target.",
+          "effect": "Roll a dice. On a 3+, the target can immediately use the ‘Retreat’ ability as if it were your movement phase.",
+          "points": 0
         },
         {
-          "name": "Witchbrew Declare",
+          "name": "Witchbrew",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "effect": "Roll a dice. On a 3+, ignore negative modifiers to save rolls for the target until the start of your next turn."
+          "flavor": "This holy potion drives the imbiber into such an ecstasy of destruction that they will fight on in the face of impossible odds.",
+          "declare": "Pick a visible friendly non-UNIQUE DAUGHTERS OF KHAINE unit wholly within 12\" of this unit to be the target.",
+          "effect": "Roll a dice. On a 3+, ignore negative modifiers to save rolls for the target until the start of your next turn.",
+          "points": 0
         }
       ]
     }
@@ -2702,23 +2767,29 @@
       "points": 0,
       "items": [
         {
-          "name": "Steed of Shadows Declare",
+          "name": "Steed of Shadows",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "A coal-black creature with wings of night materialises from the darkness and swoops across the battlefield, hastening the movement of the Khainites below.",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE WIZARD to cast this spell, pick a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "The target can use CHARGE abilities this turn even if it used a RUN ability in the same turn.",
           "spellPoints": 6
         },
         {
-          "name": "Mindrazor Declare",
+          "name": "Mindrazor",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The wizard summons spectral blades into their allies’ hands, weapons whose edges are honed by the wielder’s faith as much as the victim’s fear.",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE WIZARD to cast this spell, pick a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "The target’s melee weapons have **Charge**** (+1 Damage)** until the start of your next turn.",
           "spellPoints": 7
         },
         {
-          "name": "Black Horror of Ulgu Declare",
+          "name": "Black Horror of Ulgu",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "A writhing mass of shadowy tentacles emerges though a conjured portal to coil around the limbs of nearby foes, who suddenly feel as if they are wading through mud.",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE WIZARD to cast this spell, pick a point on the battlefield within 18\" of them, pick up to 3 enemy units within 3\" of that point to be the targets, then make a casting roll of 2D6.",
           "effect": "The targets cannot use RUN abilities until the start of your next turn.",
           "spellPoints": 6
         }
@@ -2731,21 +2802,27 @@
       "points": 0,
       "items": [
         {
-          "name": "Catechism of Murder Declare",
+          "name": "Catechism of Murder",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Khaine’s followers enter a killing frenzy that knows no bounds, lashing out in a slicing storm of razor‑sharp steel.",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE PRIEST to chant this prayer, pick a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "The target’s melee weapons have **Crit**** (Auto-wound)** until the start of your next turn. In addition, if the chanting roll was 7+, the target’s combat attacks score critical hits on unmodified hit rolls of 5+ until the start of your next turn."
         },
         {
-          "name": "Covenant of the Iron Heart Declare",
+          "name": "Covenant of the Iron Heart",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The hearts of the Murder God’s followers become as cold and hard as iron, crushing their fears and doubts with a chilling contempt.",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE PRIEST to chant this prayer, pick a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Add 10 to the target’s control score until the start of your next turn. In addition, if the chanting roll was 6+, ignore the first damage point that would be allocated to the target in each phase until the start of your next turn."
         },
         {
-          "name": "Dance of Doom Declare",
+          "name": "Dance of Doom",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The priest exhorts their followers to launch themselves into the fray and cut down the enemy in a display of lethal acrobatics.",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE PRIEST to chant this prayer, pick a visible friendly non-UNIQUE DAUGHTERS OF KHAINE unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Add 1 to the Attacks characteristic of the target’s melee weapons for the rest of the turn. In addition, if the chanting roll was 10+, the target can use 2 FIGHT abilities this turn. After the first is used, however, the target has STRIKE-LAST for the rest of the turn."
         }
       ]
@@ -2755,21 +2832,27 @@
       "points": 20,
       "items": [
         {
-          "name": "Shadowstep Declare",
+          "name": "Shadowstep",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Imbibing the blood of a sacrificed leathanam, the priestess calls upon the shadows themselves to speed her flock to where they are needed most.",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE PRIEST to chant this prayer, pick a visible friendly DAUGHTERS OF KHAINE AELF INFANTRY unit wholly within 12\" of them and that has not been picked to be the target of this prayer this turn to be the target, then make a chanting roll of D6.",
           "effect": "The target can move up to 6\". It can move through the combat ranges of enemy units but cannot end that move in combat. If the chanting roll was 8+, you can pick another eligible unit to be a second target."
         },
         {
-          "name": "**scáthscale** Declare",
+          "name": "Scáthscale",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Hissing syllables of vicious intent, the priestess causes the bare flesh of her sisters to shimmer with serpentine scales the hue of iron that turn the blades of their foes.",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE PRIEST to chant this prayer, pick a friendly DAUGHTERS OF KHAINE AELF INFANTRY unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Until the start of your next turn, subtract 1 from wound rolls for combat attacks that target that friendly unit. If the chanting roll was 8+, until the start of your next turn, subtract 1 from wound rolls for combat attacks that target friendly DAUGHTERS OF KHAINE AELF INFANTRY units while they are wholly within 12\" of the target of this ability instead."
         },
         {
-          "name": "Exultation of Murder Declare",
+          "name": "Exultation of Murder",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Shrieking to the skies, the priestess draws upon a divine bloodlust that drives her sisters into a murderous rapture.",
+          "declare": "Pick a friendly DAUGHTERS OF KHAINE PRIEST to chant this prayer, pick a friendly DAUGHTERS OF KHAINE AELF INFANTRY unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Until the start of your next turn, add 1 to wound rolls for the target’s combat attacks. In addition, if the chanting roll was 9+, until the start of your next turn, add 1 to the Attacks characteristic of the target’s melee weapons."
         }
       ]
@@ -2781,23 +2864,29 @@
       "points": 0,
       "items": [
         {
-          "name": "Summon Bloodwrack Viper Declare",
+          "name": "Summon Bloodwrack Viper",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Weaving their outstretched hand in a fluid serpentine gesture, the caster calls forth a monstrous snake drenched in blood",
+          "declare": "If there is not a friendly **Bloodwrack Viper** on the battlefield, pick a friendly DAUGHTERS OF KHAINE WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Bloodwrack Viper** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
           "spellPoints": 6
         },
         {
-          "name": "Summon Heart of Fury Declare",
+          "name": "Summon Heart of Fury",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The skies turn crimson as this bleeding icon descends upon the battle.",
+          "declare": "If there is not a friendly **Heart of Fury** on the battlefield, pick a friendly DAUGHTERS OF KHAINE PRIEST to chant this prayer, then make a chanting roll of D6.",
           "effect": "Set up a **Heart of Fury** wholly within 18\" of the chanter and visible to them.",
           "spellPoints": 6
         },
         {
-          "name": "Summon Bladewind Declare",
+          "name": "Summon Bladewind",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The caster calls upon their mastery of blood magic to conjure a twirling quartet of giant, blood-slick blades.",
+          "declare": "If there is not a friendly **Bladewind** on the battlefield, pick a friendly DAUGHTERS OF KHAINE WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Bladewind** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
           "spellPoints": 6
         }

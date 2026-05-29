@@ -23,6 +23,7 @@ import {
 } from './battleTactics'
 import { eligibleForRegiment, isHeroUnit } from './regiment'
 import { UNIVERSAL_MANIFESTATION_LORES, type Manifestation } from './manifestationLores'
+import { ProfileView } from './auth/ProfileView'
 
 type Tab = 'reference' | 'forge' | 'profile'
 
@@ -109,14 +110,14 @@ export default function App() {
                     />
                   )}
                   {tab === 'reference' && <Placeholder text="Próximamente: referencia de unidades" />}
-                  {tab === 'profile' && <Placeholder text="Próximamente: tu perfil" />}
+                  {tab === 'profile' && <ProfileView />}
                 </main>
 
                 {tab === 'forge' && (
                   <button
                     onClick={() => setCreating(true)}
                     aria-label="Crear lista"
-                    className="fixed bottom-20 right-4 z-30 w-14 h-14 rounded-full bg-slate-200 text-slate-900 shadow-xl flex items-center justify-center text-3xl font-light hover:bg-white transition active:scale-95 sm:right-[calc(50%-220px)]"
+                    className="fixed bottom-[calc(5rem+env(safe-area-inset-bottom))] right-4 z-30 w-14 h-14 rounded-full bg-slate-200 text-slate-900 shadow-xl flex items-center justify-center text-3xl font-light hover:bg-white transition active:scale-95 sm:right-[calc(50%-220px)]"
                   >
                     +
                   </button>
@@ -397,9 +398,6 @@ function ListEditor({
   const [battleTraitsOpen, setBattleTraitsOpen] = useState(false)
   const [aorOpen, setAorOpen] = useState(false)
   const [auxOpen, setAuxOpen] = useState(false)
-  const [loresOpen, setLoresOpen] = useState(false)
-  const [tacticsOpen, setTacticsOpen] = useState(false)
-  const [terrainOpen, setTerrainOpen] = useState(false)
   const [loreSelectorOpen, setLoreSelectorOpen] = useState(false)
   const [tacticsPageOpen, setTacticsPageOpen] = useState(false)
   const [terrainPageOpen, setTerrainPageOpen] = useState(false)
@@ -541,8 +539,7 @@ function ListEditor({
 
         <TanSection
           title="LORES"
-          expanded={loresOpen}
-          onToggle={() => setLoresOpen((v) => !v)}
+          disableToggle
           action="gear"
           onAction={() => setLoreSelectorOpen(true)}
         >
@@ -551,8 +548,7 @@ function ListEditor({
 
         <TanSection
           title="BATTLE TACTICS"
-          expanded={tacticsOpen}
-          onToggle={() => setTacticsOpen((v) => !v)}
+          disableToggle
           action="gear"
           onAction={() => setTacticsPageOpen(true)}
         >
@@ -561,8 +557,7 @@ function ListEditor({
 
         <TanSection
           title="FACTION TERRAIN"
-          expanded={terrainOpen}
-          onToggle={() => setTerrainOpen((v) => !v)}
+          disableToggle
           action="gear"
           onAction={() => setTerrainPageOpen(true)}
         >
@@ -1514,37 +1509,35 @@ function TanSection({
   action,
   onAction,
   actionDisabled,
+  disableToggle,
   children,
 }: {
   title: string
-  expanded: boolean
-  onToggle: () => void
+  expanded?: boolean
+  onToggle?: () => void
   action: 'add' | 'gear'
   onAction?: () => void
   actionDisabled?: boolean
-  children: React.ReactNode
+  // Si es true, la sección no se expande/colapsa: la fila del título no es
+  // clickeable y no muestra chevron; solo queda activo el botón de acción.
+  disableToggle?: boolean
+  children?: React.ReactNode
 }) {
   return (
     <section>
       <div className="bg-[#c9a86b] flex items-center">
-        <button
-          onClick={onToggle}
-          className="flex-1 flex items-center gap-2 px-4 py-3 text-slate-900 active:bg-black/5"
-        >
-          <svg
-            className={`w-4 h-4 shrink-0 transition-transform ${expanded ? 'rotate-180' : ''}`}
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden
+        {disableToggle ? (
+          <div className="flex-1 flex items-center gap-2 px-4 py-3 text-slate-900">
+            <span className="font-serif font-extrabold tracking-wider text-base">{title}</span>
+          </div>
+        ) : (
+          <button
+            onClick={onToggle}
+            className="flex-1 flex items-center gap-2 px-4 py-3 text-slate-900 active:bg-black/5"
           >
-            <path d="M6 9l6 6 6-6" />
-          </svg>
-          <span className="font-serif font-extrabold tracking-wider text-base">{title}</span>
-        </button>
+            <span className="font-serif font-extrabold tracking-wider text-base">{title}</span>
+          </button>
+        )}
         <button
           onClick={onAction}
           disabled={actionDisabled}
@@ -1608,7 +1601,9 @@ function RegimentBlock({
       <RegimentCard
         name={`Regiment ${number}`}
         points={total}
-        units={regimentUnits}
+        // Solo los HEROES pueden ser general (keyword 'Hero'); las manifestations
+        // y unidades normales no son elegibles.
+        units={regimentUnits.filter(isHero)}
         onSetGeneral={onSetGeneral}
         onMenu={() => alert('Menú de regimiento — próximamente')}
       />
@@ -1769,7 +1764,7 @@ function RegimentCard({
               Elegir general
             </p>
             {units.length === 0 ? (
-              <p className="px-4 py-3 text-sm text-slate-500">Sin unidades aún</p>
+              <p className="px-4 py-3 text-sm text-slate-500">Sin héroes en el regimiento</p>
             ) : (
               units.map((u) => (
                 <button
@@ -2034,15 +2029,47 @@ function LoresPage({
 }) {
   const [expanded, setExpanded] = useState<string | null>(null)
 
-  // Lores propias de la facción: por ahora solo guardamos los hechizos de
-  // invocación (FactionAbility), así que mostramos los nombres como lista.
-  const ownLores = (faction?.manifestationLore ?? []).map((cat) => ({
-    name: cat.name,
-    points: cat.points ?? 0,
-    members: cat.items.map((i) => i.name),
-    cards: undefined as Manifestation[] | undefined,
-    own: true,
-  }))
+  // El warscroll de cada manifestación propia (stats/armas/abilities) vive en el
+  // roster de heroes de la facción marcado con el keyword "Manifestation". Lo
+  // indexamos por nombre para enlazarlo con su hechizo de invocación.
+  const manifestationByName = new Map(
+    (faction?.heroes ?? [])
+      .filter((h) => h.keywords?.some((k) => k.toLowerCase() === 'manifestation'))
+      .map((h) => [h.name.toLowerCase(), h] as const),
+  )
+  // "Summon Everblaze Comet" -> warscroll "Everblaze Comet" (+ su hechizo como summon).
+  const toCard = (item: FactionAbility): Manifestation | undefined => {
+    const warscrollName = item.name.replace(/^summon\s+/i, '').trim().toLowerCase()
+    const h = manifestationByName.get(warscrollName)
+    if (!h) return undefined
+    return {
+      name: h.name,
+      move: h.move,
+      health: h.health,
+      control: h.control,
+      save: h.save,
+      rangeWeapons: h.rangeWeapons,
+      meleeWeapons: h.meleeWeapons,
+      abilities: h.abilities,
+      keywords: h.keywords,
+      summon: item,
+    }
+  }
+
+  // Lores propias de la facción: si encontramos el warscroll de cada manifestación,
+  // mostramos la tarjeta completa; si no, caemos a la lista de nombres.
+  const ownLores = (faction?.manifestationLore ?? []).map((cat) => {
+    const cards = cat.items
+      .map(toCard)
+      .filter((c): c is Manifestation => c !== undefined)
+    return {
+      name: cat.name,
+      points: cat.points ?? 0,
+      members: cat.items.map((i) => i.name),
+      cards: cards.length > 0 ? cards : undefined,
+      own: true,
+    }
+  })
   // Lores universales: traen la manifestación completa (stats, armas, abilities y
   // el hechizo de invocación), así que renderizamos una tarjeta por cada una.
   const universal = UNIVERSAL_MANIFESTATION_LORES.map((l) => ({
@@ -2778,7 +2805,7 @@ function BottomNav({
   onChange: (t: Tab) => void
 }) {
   return (
-    <nav className="sticky bottom-0 z-20 bg-slate-950 border-t border-slate-800 flex">
+    <nav className="sticky bottom-0 z-20 bg-slate-950 border-t border-slate-800 flex pb-[env(safe-area-inset-bottom)]">
       <NavBtn label="REFERENCE" active={active === 'reference'} onClick={() => onChange('reference')}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
           <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />

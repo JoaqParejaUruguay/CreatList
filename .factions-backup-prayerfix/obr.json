@@ -1,0 +1,2964 @@
+{
+  "id": "obr",
+  "name": "Ossiarch Bonereapers",
+  "armiesOfRenown": [
+    {
+      "name": "The Lance of Ossia",
+      "battleTraits": [
+        {
+          "name": "Praetorian Elite Declare",
+          "header": "Once Per Battle Round (Army), Start of Battle Round",
+          "phaseColor": "navy",
+          "effect": "You gain a number of **relentless discipline** points equal to the number shown after the target’s RELENTLESS DISCIPLINE keyword. At the end of the battle round, any unspent **relentless discipline** points are lost."
+        },
+        {
+          "name": "Vengeful Outriders Declare",
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Spend 1 **relentless discipline** point. If the target is reinforced and has more than half of its starting models, spend 2 **relentless discipline** points instead. Add 2\" to the target’s Move characteristic for the rest of the phase."
+        },
+        {
+          "name": "Kavalos Lance Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "When a friendly LANCE OF OSSIA unit uses the ‘Power Through’ command, the target does not have to have a lower Health characteristic than that friendly unit."
+        },
+        {
+          "name": "Silent Menace Declare",
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Spend 1 **relentless discipline** point. If the target is reinforced and has more than half of its starting models, spend 2 **relentless discipline** points instead. The target cannot use the ‘Redeploy’ command for the rest of the turn."
+        },
+        {
+          "name": "Fury of Zandtos Declare",
+          "header": "Any Charge Phase",
+          "phaseColor": "orange",
+          "effect": "Spend 1 **relentless discipline** point. If the target is reinforced and has more than half of its starting models, spend 2 **relentless discipline** points instead. The target’s melee weapons, including Companion weapons, have **Crit**** (2 Hits)** for the rest of the turn."
+        },
+        {
+          "name": "Blood-Smeared Hooves Declare",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Spend 1 **relentless discipline** point. If the target is reinforced and has more than half of its starting models, spend 2 **relentless discipline** points instead. Add 1 to the Rend characteristic of the target’s weapons, including **Companion** weapons, for the rest of the turn."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Prevailing Tactician Effect",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "If a friendly **Arch-Kavalos Zandtos** is not wholly within 12\" of this unit, you gain 2 **relentless discipline** points."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Helm of Tyranny Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Subtract 3 from the control scores of enemy units while they are within 12\" of this unit."
+            }
+          ]
+        }
+      ],
+      "spellLore": [],
+      "prayerLore": [],
+      "manifestationLore": []
+    },
+    {
+      "name": "The Null Myriad",
+      "battleTraits": [
+        {
+          "name": "Dread Descent Effect",
+          "header": "Once Per Turn (Army), Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "Set up this unit anywhere on the battlefield more than 6\" from all enemy units."
+        },
+        {
+          "name": "Relentless Discipline Declare",
+          "header": "Once Per Phase (Army)",
+          "phaseColor": "navy",
+          "effect": "Make a discipline roll of D6. Add 1 to the roll if the target is wholly within 12\" of your general. On a 4+, pick 1 of the effects below: **Your Movement Phase:** Add 2\" to the target’s Move characteristic for the rest of the phase.**Your Charge Phase:** Add 1 to charge rolls for the target for the rest of the phase.**Any Combat Phase:** Add 1 to wound rolls for combat attacks made by the target for the rest of the phase.**Any Combat Phase:** The target has WARD (5+) for the rest of the phase."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Aura of Enervation Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Subtract 1 from wound rolls for shooting attacks that target friendly NULL MYRIAD units while they are wholly within 12\" of this unit."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Gothizzar Cartouche Declare",
+              "header": "Your Combat Phase",
+              "phaseColor": "red",
+              "effect": "Roll a dice. On a 3+, add 1 to hit rolls for combat attacks made by friendly NULL MYRIAD units that target that unit for the rest of the turn."
+            }
+          ]
+        }
+      ],
+      "spellLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Unearthly Aura Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Add 1 to wound rolls for the target’s combat attacks until the start of your next turn.",
+              "spellPoints": 5
+            },
+            {
+              "name": "Reinforce Construct Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "The target has WARD (5+) until the start of your next turn.",
+              "spellPoints": 6
+            }
+          ]
+        }
+      ],
+      "prayerLore": [],
+      "manifestationLore": [
+        {
+          "name": "The Anvil of Apotheosis",
+          "items": []
+        },
+        {
+          "name": "Step 1 - Set a Destiny Point Limit",
+          "items": []
+        },
+        {
+          "name": "Step 2 - Fill Out The Starting Warscroll",
+          "items": []
+        },
+        {
+          "name": "Step 3 - Pick an Archetype",
+          "items": []
+        },
+        {
+          "name": "Step 4 - Pick Your Hero's Origin And/Or Flaw",
+          "items": []
+        },
+        {
+          "name": "Origins",
+          "items": [
+            {
+              "name": "Precision Duellist Effect",
+              "header": "Passive -1DP",
+              "phaseColor": "navy",
+              "effect": "This unit’s melee weapons have Anti-HERO (+1 Rend)."
+            },
+            {
+              "name": "Meticulously Crafted Effect",
+              "header": "Passive -3DP",
+              "phaseColor": "navy",
+              "effect": "This unit has WARD (5+)."
+            },
+            {
+              "name": "Walking Death Effect",
+              "header": "Passive -4DP",
+              "phaseColor": "navy",
+              "effect": "Add 2 to charge rolls for this unit."
+            },
+            {
+              "name": "Katakrosian Dynast Effect",
+              "header": "Passive -6DP",
+              "phaseColor": "navy",
+              "effect": "Add 2 to the number after this unit’s RELENTLESS DISCIPLINE keyword."
+            }
+          ]
+        },
+        {
+          "name": "Flaws",
+          "items": [
+            {
+              "name": "Hastily Repaired Effect",
+              "header": "Passive +2DP",
+              "phaseColor": "navy",
+              "effect": "In your charge phase, if this unit is not in combat and there are any enemy units within 12\" of it, this unit must use the ‘Charge’ ability, and if the charge roll would allow it to finish within ½\" of any enemy units, it must do so."
+            },
+            {
+              "name": "Ostracised Effect",
+              "header": "Passive +3DP",
+              "phaseColor": "navy",
+              "effect": "The number after this unit’s RELENTLESS DISCIPLINE keyword is 0."
+            },
+            {
+              "name": "Petty Rival Effect",
+              "header": "Passive +4DP",
+              "phaseColor": "navy",
+              "effect": "Ward rolls cannot be made for this unit."
+            },
+            {
+              "name": "Fond Memories Effect",
+              "header": "Passive +6DP",
+              "phaseColor": "navy",
+              "effect": "You must spend 1 additional command point for this unit to use a command."
+            }
+          ]
+        },
+        {
+          "name": "Step 5 - Pick a War Form",
+          "items": []
+        },
+        {
+          "name": "Step 6 - Pick any War Form Upgrades",
+          "items": [
+            {
+              "name": "Impossible Precision Effect",
+              "header": "Any Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Pick 1 of the following weapon abilit ies for this unit’s melee weapons to have for the rest of the turn: Anti-INFANTRY (+1 Rend)Anti-CAVALRY (+1 Rend)Anti-MONSTER (+1 Rend)Anti-WAR MACHINE (+1 Rend)Anti-BEAST (+1 Rend)"
+            },
+            {
+              "name": "Unliving Regeneration Effect",
+              "header": "End of Any Turn",
+              "phaseColor": "purple",
+              "effect": "**Heal (D3)** this unit."
+            },
+            {
+              "name": "Hasty Advance Effect",
+              "header": "Deployment Phase",
+              "phaseColor": "green",
+              "effect": "This unit can use the ‘Normal Move’ ability as if it were your movement phase."
+            },
+            {
+              "name": "Grasping Limbs Declare",
+              "header": "Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "Roll a dice for each target. On a 3+, the target has STRIKE-LAST for the rest of the turn."
+            }
+          ]
+        },
+        {
+          "name": "Step 7 - Pick any Other Upgrades",
+          "items": [
+            {
+              "name": "Aggressive Commander Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Add 1 to charge rolls for this unit."
+            },
+            {
+              "name": "Peerless Leader Effect",
+              "header": "Once Per Turn, Reaction: You declared a RELENTLESS DISCIPLINE ability for this unit",
+              "phaseColor": "navy",
+              "effect": "No **relentless discipline** points are spent to use that ability."
+            },
+            {
+              "name": "Counter-Strike Declare",
+              "header": "Any Charge Phase",
+              "phaseColor": "orange",
+              "effect": "Spend 1 **relentless discipline** point for each target. The targets’ melee weapons have **Anti-charge**** (+1 Rend)** for the rest of the turn."
+            },
+            {
+              "name": "Nadirite Blademaster Declare",
+              "header": "Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+            },
+            {
+              "name": "Disturbing Stillness Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Subtract 1 from wound rolls for combat attacks that target this unit if it did not charge in the same turn."
+            },
+            {
+              "name": "Remorseless Conqueror Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Add 2 to run rolls for visible friendly OSSIARCH BONEREAPER units while they are wholly within 12\" of this unit."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "art": "/OssiarchBonereapers.webp",
+  "heroes": [
+    {
+      "id": "arch-kavalos-zandtos",
+      "name": "Arch-Kavalos Zandtos",
+      "points": 220,
+      "move": "10\"",
+      "health": 8,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "meleeWeapons": [
+        {
+          "name": "The Dark Lance",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Kavalos Steed’s Hooves, Teeth and Barbed Tails",
+          "atk": 4,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle, Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Unstoppable Charge",
+          "declare": "If this unit charged this turn, pick each enemy unit in combat with it to be the targets.",
+          "effect": "The targets have STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Still Their Breath!",
+          "declare": "Pick a friendly non-HERO OSSIARCH BONEREAPERS CAVALRY unit wholly within 12\" of this unit to be the target.",
+          "effect": "Spend 1 **relentless discipline** point. If this unit is in combat, no **relentless discipline** points are spent. The target’s melee weapons have **Charge**** (+1 Damage)** for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Still Their Breath!",
+          "declare": "Pick a friendly non-HERO OSSIARCH BONEREAPERS CAVALRY unit wholly within 12\" of this unit to be the target.",
+          "effect": "Spend 1 **relentless discipline** point. If this unit is in combat, no **relentless discipline** points are spent. The target’s melee weapons have **Charge**** (+1 Damage)** for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any OSSIARCH BONEREAPERS"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Cavalry",
+        "Ward (6+)",
+        "Relentless Discipline (7)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/arch-kavalos-zandtos.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "liege-kavalos",
+      "name": "Liege-Kavalos",
+      "points": 180,
+      "move": "10\"",
+      "health": 7,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "80mm",
+      "meleeWeapons": [
+        {
+          "name": "Commander’s Blade",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Kavalos Steed’s Hooves, Teeth and Barbed Tails",
+          "atk": 4,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Master of Cavalry",
+          "effect": "Pick a friendly **Kavalos Deathriders** unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved. If it is picked to do so, add 1 to hit rolls for the target’s combat attacks for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Deathrider Commander",
+          "effect": "This unit and visible friendly **Kavalos Deathriders** units wholly within 12\" of this unit can move 12\" instead of 10\" when they use the ‘Deathrider Wedge’ ability."
+        }
+      ],
+      "regimentOptions": [
+        "Any OSSIARCH BONEREAPERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Cavalry",
+        "Ward (6+)",
+        "Relentless Discipline (6)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/liege-kavalos.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "katakros-mortarch-of-the-necropolis",
+      "name": "Katakros Mortarch of the Necropolis",
+      "points": 500,
+      "move": "4\"",
+      "health": 20,
+      "save": "3+",
+      "control": 10,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Inda-Khaat",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        },
+        {
+          "name": "The Shield Immortis",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2
+        },
+        {
+          "name": "Retinue Blades",
+          "atk": 10,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the number after its RELENTLESS DISCIPLINE keyword is 4."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Mortarch of the Necropolis",
+          "effect": "Add 3 to the control scores of visible friendly OSSIARCH BONEREAPERS units that have used any RELENTLESS DISCIPLINE abilities this turn."
+        },
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Supreme Lord of the Bonereaper Legions",
+          "declare": "If this unit is not in combat, pick a visible friendly OSSIARCH BONEREAPERS unit wholly within 12\" of this unit that is in combat and has not used a RELENTLESS DISCIPLINE ability this phase to be the target.",
+          "effect": "Spend a number of **relentless discipline** points equal to the target’s Health characteristic. If the target is reinforced and has more than half of its starting models, spend an additional **relentless discipline** point. The target can use 2 FIGHT abilities this phase. After the first is used, however, the target has STRIKE-LAST for the rest of the turn. In addition, the target cannot use RELENTLESS DISCIPLINE abilities for the rest of the phase."
+        },
+        {
+          "header": "Once Per Battle, Start of Any Turn",
+          "phaseColor": "gray",
+          "abilityName": "You Dare?!",
+          "declare": "This unit can only use this ability if at least half of the units from your starting army have been destroyed.",
+          "effect": "For the rest of the battle round: Add 5 to the Attacks characteristic of this unit’s **Inda-Khaat**.Add 3 to the Attacks characteristic of this unit’s **The Shield Immortis**.This unit cannot use the ’Supreme Lord of the Bonereaper Legions’ ability."
+        },
+        {
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Aviarch Spymaster",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target.",
+          "effect": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Legion Subcommander",
+        "Any OSSIARCH BONEREAPERS"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Relentless Discipline (10)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/katakros-mortarch-of-the-necropolis.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "liege-mortek",
+      "name": "Liege-Mortek",
+      "points": 120,
+      "move": "5\"",
+      "health": 5,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Commander’s Weapon",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Clinical Efficiency",
+          "effect": "Pick a visible friendly **Mortek Guard**, **Mortek Triaxes** or **Mortek Crawler** unit that has not used an ATTACK ability this phase and is wholly within 12\" of this unit to be the target. Immediately after the FIGHT ability used by this unit has been resolved, the target can be picked to use either a SHOOT ability as if it were your shooting phase or a FIGHT ability. If it is picked to do so: Add 1 to hit rolls for the target’s attacks for the rest of the turn.The target’s ranged weapons (if any) have **Shoot**** in Combat** for the rest of the turn.If the target uses a SHOOT ability and is not in combat, all of its shooting attacks must target units in combat with this unit."
+        }
+      ],
+      "regimentOptions": [
+        "Any OSSIARCH BONEREAPERS"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Ward (6+)",
+        "Relentless Discipline (5)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/liege-mortek.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "mortisan-boneshaper",
+      "name": "Mortisan Boneshaper",
+      "points": 140,
+      "move": "5\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Ossified Talons",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Boneshaper",
+          "declare": "If this unit is not in combat, pick a friendly **Mortek Guard** or **Mortek Triaxes** unit that has been destroyed to be the target.",
+          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of this unit and not in combat."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Legion Quartermaster",
+          "effect": "Each time a friendly non-HERO OSSIARCH BONEREAPERS unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6."
+        }
+      ],
+      "regimentOptions": [
+        "Any INFANTRY",
+        "0-1 Gothizzar Harvester"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Relentless Discipline (2)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/mortisan-boneshaper.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "mortisan-ossifector",
+      "name": "Mortisan Ossifector",
+      "points": 110,
+      "move": "5\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Ossified Talons",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Refined Creations",
+          "declare": "Pick a visible friendly **Mortek Crawler**, **Gothizzar Harvester**, **Morghast Archai** or **Morghast Harbingers** unit wholly within 12\" of this unit to be the target.",
+          "effect": "Roll a dice. On a 3+, add 1 to the Rend characteristic of the target’s weapons until the start of your next turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Gothizzar Harvester",
+        "0-1 Mortek Crawler",
+        "Any INFANTRY"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Fly",
+        "Ward (6+)",
+        "Relentless Discipline (2)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/mortisan-ossifector.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "mortisan-soulmason",
+      "name": "Mortisan Soulmason",
+      "points": 150,
+      "move": "6\"",
+      "health": 6,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "meleeWeapons": [
+        {
+          "name": "Soulmason’s Staff",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Soul-Guide",
+          "declare": "Pick a visible friendly OSSIARCH BONEREAPERS unit wholly within 12\" of the caster to be the target, then make a casting roll of 2D6.",
+          "effect": "The target has STRIKE-FIRST for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Soul-Guide",
+          "declare": "Pick a visible friendly OSSIARCH BONEREAPERS unit wholly within 12\" of the caster to be the target, then make a casting roll of 2D6.",
+          "effect": "The target has STRIKE-FIRST for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Gothizzar Harvester",
+        "Any INFANTRY"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (6+)",
+        "Relentless Discipline (2)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/mortisan-soulmason.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "mortisan-soulreaper",
+      "name": "Mortisan Soulreaper",
+      "points": 130,
+      "move": "5\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Soulreaper Scythe",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 2,
+          "dmg": "D3",
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Soulreaper",
+          "effect": "Subtract 1 from wound rolls for combat attacks made by enemy units while they are in combat with this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Necrotic Blast",
+          "declare": "Pick each enemy unit in combat with this unit to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. After this ability has been resolved, you gain a number of **relentless discipline** points equal to the number of total damage points allocated by this ability this turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any INFANTRY",
+        "0-1 Gothizzar Harvester"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Fly",
+        "Ward (6+)",
+        "Relentless Discipline (2)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/mortisan-soulreaper.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "vokmortian-master-of-the-bone-tithe",
+      "name": "Vokmortian Master of the Bone-tithe",
+      "points": 140,
+      "move": "5\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "rangeWeapons": [
+        {
+          "name": "Gaze of Death",
+          "rng": "12\"",
+          "atk": 1,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": "D6"
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Staff of Retribution",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Enemy Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Voice of Nagash",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target.",
+          "effect": "The target cannot be picked to be the target of or be affected by any non-CORE abilities used by other enemy units for the rest of the turn."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Mortal Contract",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, each time the target is picked to use a CORE ability, roll a D3 as a reaction. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is destroyed by this ability, do not resolve the effect of that CORE ability."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Mortal Contract",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, each time the target is picked to use a CORE ability, roll a D3 as a reaction. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is destroyed by this ability, do not resolve the effect of that CORE ability."
+        }
+      ],
+      "regimentOptions": [
+        "Any OSSIARCH BONEREAPERS",
+        "0-1 Legion Subcommander"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (6+)",
+        "Relentless Discipline (2)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/vokmortian-master-of-the-bone-tithe.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "scourge-of-ghyran-mortisan-boneshaper",
+      "name": "Scourge of Ghyran Mortisan Boneshaper",
+      "points": 100,
+      "move": "5\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Ossified Talons",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 2,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Legion Quartermaster",
+          "effect": "Each time a friendly non-HERO OSSIARCH BONEREAPERS unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Boneshaper",
+          "declare": "If this unit is not in combat, pick a friendly **Mortek Guard** unit that has been destroyed to be the target.",
+          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of this unit and more than 9\" from all enemy units."
+        }
+      ],
+      "regimentOptions": [
+        "Any INFANTRY",
+        "0-1 Gothizzar Harvester"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers",
+        "Mortisan"
+      ],
+      "art": "/heroes/scourge-of-ghyran-mortisan-boneshaper.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "arkhan-the-black-mortarch-of-sacrament",
+      "name": "Arkhan the Black Mortarch of Sacrament",
+      "points": 440,
+      "move": "12\"",
+      "health": 14,
+      "save": "3+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Zefet-kar and Khenash-an",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
+        },
+        {
+          "name": "Razarak’s Ebon Claws",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 3,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of **Razarak’s Ebon Claws** is 3."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "The Staff of Spirits",
+          "effect": "Add 1 to casting rolls for this unit. Each time this unit successfully casts a spell, **Heal (1)** this unit after that SPELL ability has been resolved."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "The Doom of Traitors",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a D3. Add 1 to the roll if the target is a WIZARD or PRIEST. On a 2+, add an amount equal to the roll to the Attacks characteristic of this unit’s **Razarak’s Ebon Claws** for the rest of the phase, but while this unit is in combat with the target, all attacks made with that weapon this phase must target that enemy unit. **Designer’s Note:** If the target is a WIZARD or PRIEST, this ability cannot fail; however, you still need to roll to determine the number of extra attacks it generates."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "The Doom of Traitors",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Roll a D3. Add 1 to the roll if the target is a WIZARD or PRIEST. On a 2+, add an amount equal to the roll to the Attacks characteristic of this unit’s **Razarak’s Ebon Claws** for the rest of the phase, but while this unit is in combat with the target, all attacks made with that weapon this phase must target that enemy unit. **Designer’s Note:** If the target is a WIZARD or PRIEST, this ability cannot fail; however, you still need to roll to determine the number of extra attacks it generates."
+        },
+        {
+          "header": "Once Per Turn, Reaction: Opponent declared a SPELL ability for a unit within 18\" of this unit",
+          "phaseColor": "navy",
+          "abilityName": "Mortarch of Sacrament",
+          "effect": "Roll 2D6. If the roll exceeds the casting roll for the spell, then the spell is unbound, its effect is not resolved and that SPELL ability cannot be used by enemy units until the start of your next turn."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Curse of Years",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Roll 10 dice. For each 6: Give the target 1 **necrotic withering** point.Roll an extra dice. For each 5+ on those extra dice, repeat the above bullet points, Then, do the same for each 4+ and then each 3+. Finally, for each 2+, give the target 1 **necrotic withering** point (do not roll any extra dice). After a roll, if the target has 8 or more **necrotic withering** points, it is automatically destroyed. Otherwise, after the last roll, inflict an amount of mortal damage on the target equal to the number of **necrotic withering** points it has. Then, those **necrotic withering** points are lost."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Curse of Years",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Roll 10 dice. For each 6: Give the target 1 **necrotic withering** point.Roll an extra dice. For each 5+ on those extra dice, repeat the above bullet points, Then, do the same for each 4+ and then each 3+. Finally, for each 2+, give the target 1 **necrotic withering** point (do not roll any extra dice). After a roll, if the target has 8 or more **necrotic withering** points, it is automatically destroyed. Otherwise, after the last roll, inflict an amount of mortal damage on the target equal to the number of **necrotic withering** points it has. Then, those **necrotic withering** points are lost."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Legion Subcommander",
+        "Any OSSIARCH BONEREAPERS"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (3)",
+        "Fly",
+        "Ward (6+)",
+        "Relentless Discipline (3)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/arkhan-the-black-mortarch-of-sacrament.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "nagash-supreme-lord-of-the-undead",
+      "name": "Nagash Supreme Lord of the Undead",
+      "points": 830,
+      "move": "10\"",
+      "health": 18,
+      "save": "3+",
+      "control": 10,
+      "unitSize": 1,
+      "baseSize": "130mm",
+      "meleeWeapons": [
+        {
+          "name": "Alakanash, the Staff of Power",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D6"
+        },
+        {
+          "name": "Zefet-nebtar, the Mortis Blade",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, subtract 3 from its power level."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "The Staff of Power",
+          "effect": "Add 2 to casting rolls for this unit while it has not miscast any spells this turn. If this unit miscasts a spell, ignore the restriction that would stop this unit from casting any more spells this turn."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Hand of Dust",
+          "declare": "Pick a visible enemy HERO or MONSTER in combat with this unit to be the target.",
+          "effect": "Hide a dice in one of your hands or under one of two appropriate containers. Your opponent must pick one of your hands or containers. If they pick the one hiding the dice, this ability has no effect. If they pick the empty one, the target is automatically destroyed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Hand of Dust",
+          "declare": "Pick a visible enemy HERO or MONSTER in combat with this unit to be the target.",
+          "effect": "Hide a dice in one of your hands or under one of two appropriate containers. Your opponent must pick one of your hands or containers. If they pick the one hiding the dice, this ability has no effect. If they pick the empty one, the target is automatically destroyed."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Invocation of Nagash",
+          "declare": "This unit can cast this spell more than once per phase. Pick a visible unit wholly within 18\" of this unit that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "If the target is an enemy unit, inflict D3 mortal damage on it. If the target is a friendly DEATH unit, pick 1 of the following effects: Return a number of slain models to the target unit with a combined Health characteristic of up to 3.The target has WARD (5+) until the start of your next turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Invocation of Nagash",
+          "declare": "This unit can cast this spell more than once per phase. Pick a visible unit wholly within 18\" of this unit that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "If the target is an enemy unit, inflict D3 mortal damage on it. If the target is a friendly DEATH unit, pick 1 of the following effects: Return a number of slain models to the target unit with a combined Health characteristic of up to 3.The target has WARD (5+) until the start of your next turn."
+        },
+        {
+          "header": "Once Per Battle, Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Supreme Lord of the Undead",
+          "declare": "Pick a friendly non-HERO non-UNIQUE DEATH unit that has been destroyed to be the target.",
+          "effect": "Set up a replacement unit identical to the target wholly within 12\" of this unit and more than 9\" from all enemy units."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Legion Subcommander",
+        "Any OSSIARCH BONEREAPERS"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (9)",
+        "Fly",
+        "Ward (5+)",
+        "Relentless Discipline (3)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/nagash-supreme-lord-of-the-undead.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "the-grand-necromystic",
+      "name": "The Grand Necromystic",
+      "points": 320,
+      "move": "6\"",
+      "health": 12,
+      "save": "3+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "105 × 70mm",
+      "meleeWeapons": [
+        {
+          "name": "Bludgeoning Strikes",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 4,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        },
+        {
+          "name": "Petrified Spinesaw",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 6,
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Battlefield Enhancements",
+          "effect": "If an enemy HERO or MONSTER was destroyed by this unit’s combat attacks this turn, pick 1 of this unit’s melee weapons to be the target weapon. Effect: Roll a D3. Add the result to the Attacks characteristic of the target weapon for the rest of the battle."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Crushing Bonebulk",
+          "declare": "Pick an enemy non-MONSTER unit in combat with this unit to be the target.",
+          "effect": "Roll 2D6. Then, your opponent must roll a dice. Inflict an amount of mortal damage on the target equal to the difference between the two rolls. This unit has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Crushing Bonebulk",
+          "declare": "Pick an enemy non-MONSTER unit in combat with this unit to be the target.",
+          "effect": "Roll 2D6. Then, your opponent must roll a dice. Inflict an amount of mortal damage on the target equal to the difference between the two rolls. This unit has STRIKE-LAST for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any PETRIFEX ELITE units"
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (1)",
+        "Ward (6+)",
+        "Petrifex Elite",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/the-grand-necromystic.png",
+      "canBeReinforced": false
+    },
+    {
+      "id": "liege-kavalos-on-war-chariot",
+      "name": "Liege-Kavalos on War Chariot",
+      "points": 230,
+      "move": "10\"",
+      "health": 12,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Commander’s Blade",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Chariot Steeds’ Fangs and Claws",
+          "atk": 6,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Grind Them to Dust",
+          "declare": "If this unit is in combat, pick this unit and up to 2 visible friendly **Kavalos War Chariots** wholly within 12\" of this unit and in combat to be the targets.",
+          "effect": "For each target: Make a pile-in move.Then, pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Masterful Charioteer",
+          "declare": "If this unit is in combat and has charged this turn, pick this unit and up to 2 visible friendly **Kavalos War Chariots** that have charged this turn, that are wholly within 12\" of this unit and that are in combat to be the targets.",
+          "effect": "Each target has WARD (5+) for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any OSSIARCH BONEREAPERS"
+      ],
+      "keywords": [
+        "Hero",
+        "War Machine",
+        "Ward (6+)",
+        "Relentless Discipline (6)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/liege-kavalos-on-war-chariot.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "teratic-cohort",
+      "name": "Teratic Cohort",
+      "points": 90,
+      "move": "7\"",
+      "health": 1,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 8,
+      "meleeWeapons": [
+        {
+          "name": "Cohort Weapons",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Beast",
+          "effect": "This unit has a maximum control score of 1."
+        },
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Hunters Unleashed",
+          "effect": "This unit can use the ‘Normal Move’ ability as if it were your movement phase."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Bone-Deep Savagery",
+          "effect": "This unit can move 3\". If it can move into combat, it must. If it was in combat at the start of the move, it must end that move in combat."
+        }
+      ],
+      "keywords": [
+        "Beast",
+        "Champion (1/8)",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/teratic-cohort.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "kavalos-deathriders",
+      "name": "Kavalos Deathriders",
+      "points": 150,
+      "move": "10\"",
+      "health": 3,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "60 × 35mm",
+      "meleeWeapons": [
+        {
+          "name": "Kavalos Blades",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1
+        },
+        {
+          "name": "Kavalos Steed’s Hooves and Teeth",
+          "atk": 2,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Deathrider Wedge",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the enemy target. Then, you can pick a friendly **Liege-Kavalos** within this unit’s combat range to be the friendly target.",
+          "effect": "Inflict D3 mortal damage on the enemy target. Inflict an additional D3 mortal damage on the enemy target if you picked a friendly target. Then, this unit and the friendly target (if any) can move 10\". They can move through the combat ranges of enemy units but cannot end that move in combat."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Deathrider Wedge",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the enemy target. Then, you can pick a friendly **Liege-Kavalos** within this unit’s combat range to be the friendly target.",
+          "effect": "Inflict D3 mortal damage on the enemy target. Inflict an additional D3 mortal damage on the enemy target if you picked a friendly target. Then, this unit and the friendly target (if any) can move 10\". They can move through the combat ranges of enemy units but cannot end that move in combat."
+        }
+      ],
+      "keywords": [
+        "Cavalry",
+        "Champion",
+        "Standard Bearer (1/5)",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/kavalos-deathriders.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "immortis-guard",
+      "name": "Immortis Guard",
+      "points": 170,
+      "move": "5\"",
+      "health": 4,
+      "save": "3+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Dread Halberd",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Immortal Bulwark",
+          "declare": "Pick an enemy unit in combat with this unit and that charged this turn to be the target.",
+          "effect": "Other than the **Companion** weapon ability, weapon abilities for the target’s combat attacks have no effect for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/immortis-guard.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "morghast-archai",
+      "name": "Morghast Archai",
+      "points": 260,
+      "move": "10\"",
+      "health": 6,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 2,
+      "baseSize": "60mm",
+      "meleeWeapons": [
+        {
+          "name": "Spirit Weapons",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Crit (2 Hits)",
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ebon-Wrought Armour",
+          "effect": "This unit has WARD (3+) against damage points inflicted by SPELL abilities, PRAYER abilities and abilities used by MANIFESTATIONS."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Discharge Armour",
+          "declare": "Pick a visible friendly OSSIARCH BONEREAPERS WIZARD wholly within 12\" of this unit to be the target.",
+          "effect": "Roll a dice. On a 3+, add 1 to casting rolls for the target for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/morghast-archai.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "morghast-harbingers",
+      "name": "Morghast Harbingers",
+      "points": 250,
+      "move": "10\"",
+      "health": 6,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 2,
+      "baseSize": "60mm",
+      "meleeWeapons": [
+        {
+          "name": "Spirit Weapons",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Crit (2 Hits)",
+            "Anti-MONSTER (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Harbingers of Death",
+          "effect": "Add 1 to the number of dice rolled when making charge rolls for this unit, to a maximum of 3."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/morghast-harbingers.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "mortek-guard",
+      "name": "Mortek Guard",
+      "points": 110,
+      "move": "4\"",
+      "health": 1,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Nadirite Weapons",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Anti-CAVALRY (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Phase (Army), Reaction: Opponent declared an ATTACK ability that targeted a visible OSSIARCH BONEREAPERS unit within this unit’s combat range",
+          "phaseColor": "navy",
+          "abilityName": "Shields of the Legion",
+          "effect": "Subtract 1 from the Rend characteristic of weapons used for attacks made as part of that Attack ability that target any friendly OSSIARCH BONEREAPERS units within this unit’s combat range."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Standard Bearer (1/10)",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/mortek-guard.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "mortek-triaxes",
+      "name": "Mortek Triaxes",
+      "points": 140,
+      "move": "4\"",
+      "health": 1,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "25mm",
+      "rangeWeapons": [
+        {
+          "name": "Osseous Bow",
+          "rng": "18\"",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Nadirite Dagger",
+          "atk": 1,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Balefire Braziers",
+          "effect": "This unit’s **Balefire Braziers** are tokens. There are 2 **Balefire Braziers** for every 10 models in this unit. After setting up this unit on the battlefield for the first time, place its **Balefire Braziers** next to it."
+        },
+        {
+          "header": "Once Per Turn (Army), Reaction: You declared a SHOOT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Cursed Flames",
+          "effect": "After that SHOOT ability has been resolved, if all of this unit’s attacks targeted the same enemy unit and this unit has any **Balefire Braziers** next to it, place 1 of those **Balefire Braziers** next to that enemy unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Atavistic Nightmares",
+          "effect": "While any of this unit’s **Balefire Braziers** are next to an enemy unit, subtract 3 from the control scores of enemy units within that enemy unit’s combat range. If an ability would heal or return slain models to an enemy unit while any of this unit’s **Balefire Braziers** are next to it, that ability does not heal or return any slain models to it. Instead, place those **Balefire Braziers** next to this unit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/mortek-triaxes.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "mortis-reapers",
+      "name": "Mortis Reapers",
+      "points": 90,
+      "move": "6\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Reaper’s Blades",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Anti-HERO (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Necrocaches",
+          "declare": "Pick each enemy unit in combat with this unit to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Then, this unit can move 6\". It can move through the combat ranges of enemy units but cannot end that move in combat."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "No Escaping the Tithe",
+          "declare": "If there are no enemy units within 6\" of this unit, pick a terrain feature within 3\" of this unit to be the target.",
+          "effect": "Remove this unit from the battlefield and set it up again wholly within 3\" of the target and more than 9\" from all enemy units."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/mortis-reapers.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "necropolis-stalkers",
+      "name": "Necropolis Stalkers",
+      "points": 140,
+      "move": "7\"",
+      "health": 4,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Stalker Blades",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Fourfold Slayers",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a number of dice equal to the number of models in the target unit. For each 6, inflict 1 mortal damage on the target. If this unit has 3 or more models, inflict 1 mortal damage on the target for each 5+ instead."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/necropolis-stalkers.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "scourge-of-ghyran-mortek-guard",
+      "name": "Scourge of Ghyran Mortek Guard",
+      "points": 110,
+      "move": "4\"",
+      "health": 1,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Nadirite Blade or Spear",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Anti-CAVALRY (+1 Rend)",
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Phase (Army), Reaction: A friendly OSSIARCH BONEREAPERS WAR MACHINE, WIZARD unit within this unit’s combat range was targeted by an ATTACK ability",
+          "phaseColor": "navy",
+          "abilityName": "Shields of the Legion",
+          "effect": "For the rest of the phase, subtract 1 from the Rend characteristic of weapons used for attacks that target that friendly unit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Standard Bearer (1/10)",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/scourge-of-ghyran-mortek-guard.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "kainans-reapers",
+      "name": "Kainan’s Reapers",
+      "points": 140,
+      "move": "5\"",
+      "health": 2,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 6,
+      "meleeWeapons": [
+        {
+          "name": "Soulreaper Axe",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Anti-charge (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Nadirite Weapon",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Anti-charge (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Nadirite Bow",
+          "declare": "If this unit’s **Nohem** is on the battlefield, pick a visible enemy unit within 18\" of this unit to be the target.",
+          "effect": "Roll a dice. On a 4+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Mir Kainan",
+          "effect": "While this unit’s **Mir Kainan** is on the battlefield, this unit has WIZARD (1), Relentless Discipline (2) and can be picked as the target of the ‘Immortal Elite’ ability as if it had the HERO keyword."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers",
+        "Mortisan"
+      ],
+      "art": "/heroes/kainans-reapers.webp",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "thanateks-tithe",
+      "name": "Thanatek’s Tithe",
+      "points": 90,
+      "move": "4\"",
+      "health": 2,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 5,
+      "meleeWeapons": [
+        {
+          "name": "Weapons of the Tithe-reapers",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Seeker of Truebone",
+          "effect": "This unit can be picked to be the target of the ‘Immortal Elite’ ability as if it had the HERO keyword. Each time a visible enemy unit within 12\" of this unit is destroyed, roll a dice. On a 3+, this unit gains 1 **portion of truebone**. Each time a visible friendly non-BEAST OSSIARCH BONEREAPERS unit wholly within 12\" of this unit is destroyed, this unit gains 1 **portion of truebone**."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Truebone Mastery",
+          "effect": "Spend any number of this unit’s **portions of truebone**. For each portion spent, pick 1 of the effects below. Each effect can be picked multiple times and the effects are cumulative. Add 1 to casting rolls for this unit for the rest of the turn.Add 1 to banishment rolls for this unit for the rest of the turn.Gain 1 **relentless discipline** point.Return 1 slain model to this unit"
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Wizard (1)",
+        "Ward (6+)",
+        "Relentless Discipline (2)",
+        "Ossiarch Bonereapers",
+        "Death"
+      ],
+      "art": "/heroes/thanateks-tithe.avif",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "gothizzar-harvester",
+      "name": "Gothizzar Harvester",
+      "points": 200,
+      "move": "6\"",
+      "health": 10,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "105 × 70mm",
+      "meleeWeapons": [
+        {
+          "name": "Soulcrusher Weapons",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Bone Cage",
+          "effect": "This unit is either **full** or **empty**. It starts the battle **full**."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Bone Harvest",
+          "effect": "Roll a dice for each enemy unit that has been destroyed this battle. Add 1 to each roll if this unit used a FIGHT ability this turn. If any of the rolls are a 4+, this unit is **full**."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Repair Construct",
+          "declare": "If this unit is **full**, pick a visible friendly OSSIARCH BONEREAPERS unit wholly within 12\" of this unit to be the target.",
+          "effect": "Return 1 slain model to the target unit. If the target has a Health characteristic of 1 return 3 slain models to it instead. Then, this unit is **empty**."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/gothizzar-harvester.png",
+      "canBeReinforced": false
+    },
+    {
+      "id": "kavalos-war-chariot",
+      "name": "Kavalos War Chariot",
+      "points": 170,
+      "move": "10\"",
+      "health": 10,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Charioteers’ Weapons",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1
+        },
+        {
+          "name": "Chariot Steeds’ Fangs and Claws",
+          "atk": 6,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Scything Assault",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Inflict D3 mortal damage on the target. Then, you can remove this unit from the battlefield and set it up again within 1\" of the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Scything Assault",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
+          "effect": "Inflict D3 mortal damage on the target. Then, you can remove this unit from the battlefield and set it up again within 1\" of the target."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Pinning Attacks",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target.",
+          "effect": "Roll a dice. On a 3+: Inflict 1 mortal damage on the target.The target cannot make pile-in moves for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/kavalos-war-chariot.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "mortek-crawler",
+      "name": "Mortek Crawler",
+      "points": 250,
+      "move": "5\"",
+      "health": 12,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "170 × 105mm",
+      "rangeWeapons": [
+        {
+          "name": "Dread Catapult",
+          "rng": "24\"",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": "D3+2",
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Attendants’ Crawler Tools",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Reaction: You declared a SHOOT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Deathly Barrage",
+          "effect": "After that SHOOT ability has been resolved, if all of this unit’s attacks targeted the same enemy unit, roll a dice. Add 1 to the roll if this unit is wholly within 12\" of a friendly **Mortisan Ossifector**, and add 1 to the roll if any other friendly **Mortek Crawlers** picked that enemy unit to be the target of all of their shooting attacks this turn. On a 4+, the target has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn {Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Cursed Stele",
+          "effect": "For the rest of the turn: This unit’s ranged weapons have **Anti-**FACTION TERRAIN **(+1**** Rend)**.Add 1 to the Damage characteristic of this unit’s ranged weapons for attacks that target faction terrain features."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/mortek-crawler.webp",
+      "canBeReinforced": false
+    },
+    {
+      "id": "bone-tithe-nexus",
+      "name": "Bone-tithe Nexus",
+      "points": 0,
+      "move": "-",
+      "health": 13,
+      "save": "4+",
+      "control": null,
+      "unitSize": 1,
+      "meleeWeapons": [
+        {
+          "name": "Almighty Obsidian Blade",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Deadly Aura",
+          "effect": "Enemy units cannot be set up within **X**\" of this terrain feature, where **X** is determined by the current battle round, as follows: **Battle Round****X**19\"212\"315\"418\"521\""
+        }
+      ],
+      "keywords": [
+        "Faction Terrain",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/bone-tithe-nexus.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "bone-tithe-shrieker",
+      "name": "Bone-tithe Shrieker",
+      "move": "8\"",
+      "health": 7,
+      "save": "5+",
+      "control": 7,
+      "rangeWeapons": [
+        {
+          "name": "Soul-rending Shriek",
+          "rng": "12\"",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Soul-rending Shriek",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "No Escape",
+          "effect": "Subtract 1 from ward rolls for enemy units while they are within 12\" of this MANIFESTATION."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/bone-tithe-shrieker.jpg"
+    },
+    {
+      "id": "nightmare-predator",
+      "name": "Nightmare Predator",
+      "move": "8\"",
+      "health": 7,
+      "save": "5+",
+      "control": 7,
+      "meleeWeapons": [
+        {
+          "name": "Lacerating Claws",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Death Incarnate",
+          "effect": "If this MANIFESTATION was destroyed or banished this turn and the unit that summoned it is on the battlefield, roll a dice. Add 1 to the roll if any enemy models were slain by this MANIFESTATION’s combat attacks this turn. On a 4+, set up this MANIFESTATION again, wholly within 12\" of the unit that summoned it and more than 9\" from all enemy units. That unit has summoned that MANIFESTATION."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/nightmare-predator.jpg"
+    },
+    {
+      "id": "soulstealer-carrion",
+      "name": "Soulstealer Carrion",
+      "move": "10\"",
+      "health": 7,
+      "save": "5+",
+      "control": 7,
+      "meleeWeapons": [
+        {
+          "name": "Spectral Claws and Beak",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Aviarch Sentry",
+          "effect": "Subtract 10 from the control scores of enemy units while they are within 6\" of this MANIFESTATION."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Fly",
+        "Ward (6+)",
+        "Death",
+        "Ossiarch Bonereapers"
+      ],
+      "art": "/heroes/soulstealer-carrion.jpg"
+    },
+    {
+      "id": "big-drogg-fort-kicka",
+      "name": "Big Drogg Fort-Kicka",
+      "points": 450,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Grievous Halitosis",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice for each model in the target unit. For each 6, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Grievous Halitosis",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice for each model in the target unit. For each 6, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Timberrrrr!",
+          "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/big-drogg-fort-kicka.jpg"
+    },
+    {
+      "id": "blades-of-the-hollow-king",
+      "name": "Blades of the Hollow King",
+      "points": 260,
+      "meleeWeapons": [
+        {
+          "name": "Ezechiarian Greatsword",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        },
+        {
+          "name": "Sissendra’s Twin Blades",
+          "atk": 8,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        },
+        {
+          "name": "Kennistrix’s Fangs",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 3,
+          "dmg": "D3",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "The Hunger",
+          "effect": "If this unit used a FIGHT ability this turn, **Heal (D3)** this unit. **Heal (2D3)** this unit instead if it destroyed an enemy unit this turn using a FIGHT ability."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/blades-of-the-hollow-king.jpg"
+    },
+    {
+      "id": "casket-of-resurrections",
+      "name": "Casket of Resurrections",
+      "points": 200,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Dark Resurrection",
+          "declare": "If any damage points were allocated to an enemy unit by this unit’s combat attacks this turn and that enemy unit was destroyed this turn, pick a friendly non-UNIQUE DEATH INFANTRY HERO that has been destroyed to be the target.",
+          "effect": "Set up a replacement unit identical to the target wholly within 12\" of this unit. The replacement unit can only be set up in combat with enemy units that are in combat with this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ethereal",
+          "effect": "Ignore negative modifiers to save rolls for units in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/casket-of-resurrections.jpg"
+    },
+    {
+      "id": "craventhrone-executioners",
+      "name": "Craventhrone Executioners",
+      "points": 290,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Enemy of the Throne",
+          "effect": "Add 1 to hit rolls and wound rolls for units in this Regiment of Renown for attacks that target a SENTENCED unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ethereal",
+          "effect": "Ignore negative modifiers to save rolls for units in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/craventhrone-executioners.jpg"
+    },
+    {
+      "id": "exile-scavengers",
+      "name": "Exile Scavengers",
+      "points": 410,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
+          "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
+          "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Swoop in",
+          "declare": "Pick the **Grundstok Gunhauler** in this Regiment of Renown to use this ability if it is **studying the battlefield**.",
+          "effect": "Set up the **Grundstok Gunhauler** on the battlefield more than 6\" from all enemy units that have an artefact of power and more than 9\" from all other enemy units. Then, set up all other units in this Regiment of Renown wholly within 3\" of the **Grundstok Gunhauler** and more than 6\" from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "What’s Yours Is Mine",
+          "declare": "Pick an enemy unit in combat with a unit in this Regiment of Renown to be the target. Then, pick an artefact of power the target has.",
+          "effect": "Roll a dice. Add 1 to the roll for each unit in this Regiment of Renown that is in combat with the target. On a 6+, the target no longer has that artefact of power."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/exile-scavengers.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of the Deceiver",
+      "points": 170,
+      "keywords": [],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of The Deceiver",
+      "move": "5\"",
+      "health": 6,
+      "save": "5+",
+      "control": 2,
+      "meleeWeapons": [
+        {
+          "name": "The Trickster’s Staff",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Bait and Switch",
+          "declare": "This unit can use this ability if it is **incognito**. Pick this unit and a friendly INFANTRY HERO to be the targets. One target must be incognito and the other must be on the battlefield.",
+          "effect": "Set up the **incognito** target wholly within 6\" of the other target and not in combat. Then, remove the other target from the battlefield and set it up in reserve **incognito**. If this unit is destroyed, before removing it from play, set up the friendly **incognito** unit wholly within 6\" of a battlefield edge and not in combat."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (5+)",
+        "Chaos",
+        "Disciples Of Tzeentch",
+        "Daemon"
+      ],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "sky-port-profiteers",
+      "name": "Sky-Port Profiteers",
+      "points": 350,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Supplies Dont Come Cheap",
+          "declare": "Pick a visible terrain feature within 18\" of the **Codewright** in this Regiment of Renown. Each friendly unit wholly within 3\" of that terrain feature is a target.",
+          "effect": "Roll a D3 for each target. On a 2+, **Heal (X)** the target, where X is an amount equal to the roll."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "No One Rides for Free",
+          "declare": "Pick a friendly non-INFANTRY unit with up to 10 models that is wholly within 9\" of the **Codewright** in this Regiment of Renown and not in combat to be the target.",
+          "effect": "Remove the target from the battlefield, then set it up again on the battlefield more than 9\" from all enemy units."
+        },
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Long-Range Support",
+          "declare": "Pick an objective within 15\" of the **Codewright** in this Regiment of Renown and that no friendly units are contesting. Each unit contesting that objective is a target.",
+          "effect": "Roll a dice for each target. If the roll exceeds the target’s Health characteristic, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/sky-port-profiteers.jpg"
+    },
+    {
+      "id": "the-beast-of-castle-sternieste",
+      "name": "The Beast of Castle Sternieste",
+      "points": 190,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Deathless Monstrosity",
+          "effect": "**Heal (3)** this unit"
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-beast-of-castle-sternieste.jpg"
+    },
+    {
+      "id": "the-horror-of-hallows-watch",
+      "name": "The Horror of Hallow’s Watch",
+      "points": 230,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Dark Hunt",
+          "effect": "In your charge phase, if this unit is not in combat and has not used a RUN or RETREAT ability in the same turn, it must use the ‘Charge’ ability, and if the charge roll would allow it to end the move within ½\" of a visible enemy unit, it must do so."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ravenous Shrieks",
+          "effect": "Each time an enemy unit is destroyed by this unit’s shooting attacks, add 1 to the Attacks characteristic of this unit’s **Death Shriek** for the rest of the battle (this effect is cumulative)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-horror-of-hallows-watch.jpg"
+    },
+    {
+      "id": "the-lost-song-spirits",
+      "name": "The Lost-Song Spirits",
+      "points": 370,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Enemy Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Endless Wandering",
+          "declare": "Pick a unit in this Regiment of Renown that is not in combat to use this ability.",
+          "effect": "That unit can use the ‘Normal Move’ ability as if it were your movement phase."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ominous Fog",
+          "effect": "Units in this Regiment of Renown are not visible to enemy units more than 12\" from them while they are wholly within 9\" of the **Treelord** in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-lost-song-spirits.jpg"
+    },
+    {
+      "id": "the-scarlet-jury",
+      "name": "The Scarlet Jury",
+      "points": 300,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Punishment Fits the Crime",
+          "effect": "You believe the ‘Accusations of Regicide’ DELUSION (see Grand Justice Gormayne’s warscroll)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-scarlet-jury.jpg"
+    },
+    {
+      "id": "jerrions-delegation",
+      "name": "Jerrion’s Delegation",
+      "points": 480,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Urgent Missive",
+          "effect": "Units in this Regiment of Renown can use CHARGE abilities even if they used a RETREAT ability in the same turn. In addition, no mortal damage is inflicted on units in this Regiment of Renown by RETREAT abilities."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/jerrions-delegation.jpg"
+    },
+    {
+      "id": "neferatas-royal-echelon",
+      "name": "Neferata’s Royal Echelon",
+      "points": 760,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Soulpike",
+          "declare": "Pick the **Neferata** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, each time the target uses a CHARGE ability, immediately after that ability has been resolved, roll a number of dice equal to the unmodified charge roll for that ability. For each 4+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Soulpike",
+          "declare": "Pick the **Neferata** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, each time the target uses a CHARGE ability, immediately after that ability has been resolved, roll a number of dice equal to the unmodified charge roll for that ability. For each 4+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Premeditated Demise",
+          "declare": "Pick an enemy unit within 12\" of the **Neferata** in this Regiment of Renown to be the target.",
+          "effect": "Until the start of your next turn, ward rolls cannot be made for damage points inflicted on the target by attacks made by units in this Regiment of Renown."
+        },
+        {
+          "header": "Once Per Battle (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "The Blood Queen’s Will",
+          "declare": "Pick an enemy unit contesting an objective that the **Neferata** in this Regiment of Renown is contesting to be the target.",
+          "effect": "Roll a dice. On a 2-5, subtract 10 from the control score of the target for the rest of the turn. On a 6, the target has a maximum control score of 1 for the rest of the turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/neferatas-royal-echelon.jpg"
+    },
+    {
+      "id": "snerks-trogg-fer-hire",
+      "name": "Snerk’s Trogg-Fer-Hire",
+      "points": 220,
+      "abilities": [
+        {
+          "header": "Your Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Go Dat Way!",
+          "declare": "Pick the **Dankhold Troggoth** in this Regiment of Renown to be the target if it is within 12\" of the **Loonboss** in this Regiment of Renown.",
+          "effect": "For the rest of the turn, the target can still use CHARGE abilities even if it used a RETREAT ability in the same turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Taktikal Cowering",
+          "effect": "While the **Loonboss** in this Regiment of Renown is within the combat range of the **Dankhold Troggoth** in this Regiment of Renown: That **Loonboss** has WARD (4+).Each time you make a successful ward roll for that **Loonboss**, allocate 1 damage point to that **Dankhold Troggoth** after the damage sequence for that **Loonboss** has been resolved (ward rolls cannot be made for those damage points)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/snerks-trogg-fer-hire.jpg"
+    },
+    {
+      "id": "stumblefoot-gargant",
+      "name": "Stumblefoot Gargant",
+      "points": 140,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/stumblefoot-gargant.jpg"
+    },
+    {
+      "id": "the-sorrowmourn-choir",
+      "name": "The Sorrowmourn Choir",
+      "points": 590,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Ghostly Paths",
+          "declare": "This spell can be cast by the same WIZARD more than once per phase. Pick the Lady Olynder in this Regiment of Renown to cast this spell, pick a visible friendly unit in this Regiment of Renown that is wholly within 12\" of them, that is not in combat and that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "Remove the target from the battlefield and set it up again more than 9\" from all enemy units."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Ghostly Paths",
+          "declare": "This spell can be cast by the same WIZARD more than once per phase. Pick the Lady Olynder in this Regiment of Renown to cast this spell, pick a visible friendly unit in this Regiment of Renown that is wholly within 12\" of them, that is not in combat and that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "Remove the target from the battlefield and set it up again more than 9\" from all enemy units."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Insubstantial",
+          "effect": "Ignore negative modiers to save rolls for units in this Regiment of Renown"
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Harvesters of Sorrow",
+          "declare": "Pick an enemy unit in combat with a unit in this Regiment of Renown to be the target.",
+          "effect": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-sorrowmourn-choir.jpg"
+    },
+    {
+      "id": "the-sternieste-garrison",
+      "name": "The Sternieste Garrison",
+      "points": 680,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Stalking Blades",
+          "declare": "Pick the **Mannfred von Carstein** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Inflict 1 mortal damage on the target for each other enemy unit within 3\" of the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Stalking Blades",
+          "declare": "Pick the **Mannfred von Carstein** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Inflict 1 mortal damage on the target for each other enemy unit within 3\" of the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Engulfing Shadows",
+          "effect": "Each time a unit in this Regiment of Renown is set up, add 1 to the Attacks characteristic of that unit’s melee weapons for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Cover of Night",
+          "declare": "Pick 1 friendly unit in this Regiment of Renown that is not in combat to be the target.",
+          "effect": "Remove that unit from the battlefield and set it up again more than 6\" from all enemy units."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-sternieste-garrison.jpg"
+    },
+    {
+      "id": "the-summerkings-entourage",
+      "name": "The Summerking’s Entourage",
+      "points": 640,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Deranged Transformation",
+          "declare": "Pick the **Ushoran** in this Regiment of Renown to cast this spell, pick another visible unit in this Regiment of Renown wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: Add 2\" to the target’s Move characteristic.Add 1 to wound rolls for the target’s combat attacks."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Deranged Transformation",
+          "declare": "Pick the **Ushoran** in this Regiment of Renown to cast this spell, pick another visible unit in this Regiment of Renown wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: Add 2\" to the target’s Move characteristic.Add 1 to wound rolls for the target’s combat attacks."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Maddening Radiance",
+          "effect": "Add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown while they are wholly within 12\" of the **Ushoran** in this Regiment of Renown."
+        },
+        {
+          "header": "Once Per Battle (Army), Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Summon Deluded Throngs",
+          "declare": "Pick the **Ushoran** in this Regiment of Renown to use this ability, then pick another unit in this Regiment of Renown that has been destroyed to be the target.",
+          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 6\" of a battlefield edge and more than 9\" from all enemy units. The replacement unit is part of this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-summerkings-entourage.jpg"
+    },
+    {
+      "id": "veremords-shamblers",
+      "name": "Veremord’s Shamblers",
+      "points": 210,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Vitiating Vapours",
+          "effect": "Subtract 1 from ward rolls for enemy units while they are within 12\" of the **Corpse Cart** in this Regiment of Renown."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Legend Among Graverobbers",
+          "declare": "Pick the **Corpse Cart** in this Regiment of Renown to use this ability if it is within 3\" of the **Deadwalker Zombies** unit in this Regiment of Renown. Then, pick each enemy INFANTRY, CAVALRY and BEAST unit within 12\" of the **Corpse Cart** to be the targets.",
+          "effect": "For each target that had any models slain this turn, you can return D3 slain models to the **Deadwalker Zombies** unit in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/veremords-shamblers.jpg"
+    }
+  ],
+  "battleTraits": [
+    {
+      "name": "Immortal Elite Declare",
+      "header": "Once Per Battle Round (Army), Start of Battle Round",
+      "phaseColor": "navy",
+      "effect": "You gain a number of **relentless discipline** points equal to the number after the target’s RELENTLESS DISCIPLINE keyword. At the end of the battle round, any unspent **relentless discipline** points are lost."
+    },
+    {
+      "name": "Remorseless March Declare",
+      "header": "Your Movement Phase",
+      "phaseColor": "gray",
+      "effect": "Spend 1 **relentless discipline** point. If that unit is reinforced and has more than half of its starting models, spend 2 **relentless discipline** points instead. Add 3\" to the Move characteristic of that unit for the rest of the phase. That unit cannot use RUN abilities for the rest of the turn."
+    },
+    {
+      "name": "Impassive Retreat Declare",
+      "header": "Your Movement Phase",
+      "phaseColor": "gray",
+      "effect": "Spend 1 **relentless discipline** point. If that unit is reinforced and has more than half of its starting models, spend 2 **relentless discipline** points instead. For the rest of the turn, that unit can use CHARGE abilities even if it used a RETREAT ability in the same turn."
+    },
+    {
+      "name": "Ruthless Extermination **used by",
+      "header": "Once Per Turn (Army), Reaction: You declared a SHOOT ability for a unit that has not used a RELENTLESS DISCIPLINE ability this phase",
+      "phaseColor": "navy",
+      "effect": "Spend 1 **relentless discipline** point. If that unit is reinforced and has more than half of its starting models, spend 2 **relentless discipline** points instead. Subtract 1 from ward rolls for damage points inflicted by attacks made as part of that SHOOT ability."
+    },
+    {
+      "name": "Pitiless Assault **used by",
+      "header": "Reaction: You declared a FIGHT ability for a unit that has not used a RELENTLESS DISCIPLINE ability this phase",
+      "phaseColor": "navy",
+      "effect": "Spend 1 **relentless discipline** point. If that unit is reinforced and has more than half of its starting models, spend 2 **relentless discipline** points instead. Add 1 to wound rolls for attacks made as part of that FIGHT ability."
+    },
+    {
+      "name": "Inviolate Legions **used by",
+      "header": "Reaction: Opponent declared an ATTACK ability",
+      "phaseColor": "navy",
+      "effect": "Spend 1 **relentless discipline** point. If that unit is reinforced and has more than half of its starting models, spend 2 **relentless discipline** points instead. That unit has WARD (5+) against damage points inflicted by attacks made as part of that ATTACK ability."
+    }
+  ],
+  "heroicTraits": [
+    {
+      "name": "Imbuements of the Tithe-Reapers",
+      "items": [
+        {
+          "name": "Manufactured Mind Effect",
+          "header": "Once Per Battle, Start of Battle Round",
+          "phaseColor": "navy",
+          "effect": "When picking a friendly OSSIARCH BONEREAPERS HERO to be the target of the ‘Immortal Elite’ ability this battle round, you can pick a friendly OSSIARCH BONEREAPERS HERO that has been destroyed."
+        },
+        {
+          "name": "Immaculate Defender Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Ignore the first damage point allocated to each friendly OSSIARCH BONEREAPERS INFANTRY unit in the combat phase while they are wholly within 12\" of this unit."
+        },
+        {
+          "name": "Imperious Will Effect",
+          "header": "Reaction: You declared a FIGHT ability for a non-HERO OSSIARCH BONEREAPERS unit wholly within 12\" of this unit",
+          "phaseColor": "navy",
+          "effect": "Pick an enemy unit in combat with that non-HERO unit and that did not charge this turn to be the target. Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. This unit can use this ability more than once per phase but only once per FIGHT ability."
+        }
+      ]
+    }
+  ],
+  "artefactsOfPower": [
+    {
+      "name": "Relics of the Empire",
+      "items": [
+        {
+          "name": "Shard of Necris Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "If the unmodified hit roll for an attack that targets this unit is 1-4 and this unit did not charge in the same turn, the attack fails and the attack sequence ends."
+        },
+        {
+          "name": "Blade of the Nadir Effect",
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "effect": "Pick 1 of this unit’s non-**Companion** melee weapons. For the rest of the battle, each time you make an unmodified wound roll of 6 for a combat attack made with that weapon, inflict D3 mortal damage on the target of the attack after the FIGHT ability has been resolved."
+        },
+        {
+          "name": "Amulet of Gnosis Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "No mortal damage is inflicted on friendly OSSIARCH B0NEREAPERS units by RETREAT abilities while they are wholly within 12\" of this unit."
+        }
+      ]
+    }
+  ],
+  "spellLore": [
+    {
+      "name": "Lore of Ossian Sorcery",
+      "points": 0,
+      "items": [
+        {
+          "name": "Empower Nadirite Weapons",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "Mortisans imbue the Bonereapers' blades with deadly power, acting in concert to increase the weapons' lethality to truly fearsome levels.",
+          "declare": "Pick a friendly OSSIARCH BONEREAPERS WIZARD to cast this spell, pick a visible friendly OSSIARCH BONEREAPERS unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "The target’s melee weapons have **Crit**** (2 Hits)** until the start of your next turn. If all of the target’s non-**Companion** melee weapons had **Crit (2 Hits)** when they were picked to be the target of this ability, the target’s combat attacks score critical hits on unmodified hit rolls of 5+ until the start of your next turn instead. Friendly OSSIARCH BONEREAPERS units can be affected by this ability multiple times.",
+          "spellPoints": 5
+        },
+        {
+          "name": "Immolating Flames",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "The caster wreathes an Ossiarch cohort in dark, flaming magic that discharges in a burst of fiery energy should any of their number be felled.",
+          "declare": "Pick a friendly OSSIARCH BONEREAPERS WIZARD to cast this spell, pick a visible friendly OSSIARCH BONEREAPERS unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, each time a model in the target unit is slain by a combat attack and that model was in combat with the attacking unit, roll a number of dice equal to the target’s Health characteristic. For each 5+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Drain Vitality",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "This cursed spell saps a foe’s strength, leaving them weak and vulnerable.",
+          "declare": "Pick a friendly OSSIARCH BONEREAPERS WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, subtract 1 from hit rolls for the target’s attacks and subtract 1 from save rolls for the target.",
+          "spellPoints": 7
+        }
+      ]
+    },
+    {
+      "name": "Lore of Necrotheurgy",
+      "points": 0,
+      "items": [
+        {
+          "name": "Bolster Creation",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "Power flowing from their talons, the Mortisan hardens the osseous frames of their crafted soldiers.",
+          "declare": "Pick a friendly OSSIARCH BONEREAPERS WIZARD to cast this spell, pick a visible friendly OSSIARCH BONEREAPERS unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, ignore the first damage point allocated to the target in each phase.",
+          "spellPoints": 5
+        },
+        {
+          "name": "Invigorate the Ranks",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "The Mortisan pours energy into nearby soldiers, multiplying their combat prowess thricefold.",
+          "declare": "Pick a friendly OSSIARCH BONEREAPERS WIZARD to cast this spell, pick a visible friendly OSSIARCH BONEREAPERS unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Add 1 to the Attacks characteristic of the target’s melee weapons until the start of your next turn.",
+          "spellPoints": 5
+        },
+        {
+          "name": "Soul-Claim",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "The caster drains the spirit-essence from the foe, repurposing it to imbue their constructs with animus.",
+          "declare": "Pick a friendly OSSIARCH BONEREAPERS WIZARD to cast this spell, then pick a visible enemy unit within 18\" of them to be the enemy target. Then, you can pick a visible friendly OSSIARCH BONEREAPERS unit wholly within 12\" of that WIZARD to be a friendly target. Then, make a casting roll of 2D6.",
+          "effect": "Inflict D3 mortal damage on the enemy target. If any models are slain by this ability, pick 1 of the following:**Heal (3)** the friendly target.Return a number of slain models to the friendly target with a combined Health characteristic of up to 3.",
+          "spellPoints": 5
+        }
+      ]
+    }
+  ],
+  "prayerLore": [],
+  "manifestationLore": [
+    {
+      "name": "Horrors of the Necropolis",
+      "points": 0,
+      "items": [
+        {
+          "name": "Summon Nightmare Predator Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Nightmare Predator** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Summon Bone-Tithe Shrieker Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Bone-tithe Shrieker** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Summon Soulstealer Carrion Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Soulstealer Carrion** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Constructs of Petrified Bone Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Ignore the first damage point that would be allocated to each friendly PETRIFEX ELITE unit in each phase."
+        },
+        {
+          "name": "Relentless Onslaught Declare",
+          "header": "Once Per Battle (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "effect": "Roll a dice. If the roll is lower than the number of models in the target unit, set up a replacement unit with half the number of models from the target unit (rounding up) in friendly territory, wholly within 6\" of a battlefield edge and more than 9\" from all enemy units."
+        },
+        {
+          "name": "Shattering Strike Declare",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "The target can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "name": "Ceaseless Advance Declare",
+          "header": "Once Per Turn (Army), Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "For the rest of the turn, no mortal damage is inflicted on the target by RETREAT abilities, but when the target uses a RETREAT ability, it must end the move closer to or in enemy territory."
+        },
+        {
+          "name": "Plunderer of Parts Effect",
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "effect": "If any enemy models were slain by this unit’s combat attacks this turn, roll a D3. On a 2+, **Heal (X)** this unit, where **X** is an amount equal to the roll."
+        },
+        {
+          "name": "Titan's Fang Effect",
+          "header": "Once Per Battle (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Inflict D3 mortal damage on each enemy unit in combat with this unit."
+        },
+        {
+          "name": "Hard As Diamond Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Subtract 1 from wound rolls for attacks that target that unit until the start of your next turn.",
+          "spellPoints": 7
+        },
+        {
+          "name": "Skeletal Grasp Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Until the start of your next turn: Halve the target’s Move characteristic.Subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.",
+          "spellPoints": 8
+        },
+        {
+          "name": "Tremors from the Entombed Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "If the target is a terrain feature, roll a D3 for each unit (friendly or enemy) within 3\" of it. On a 2+, inflict an amount of mortal damage on that unit equal to the roll. If the target is a faction terrain feature, inflict 2D6 mortal damage on it. If the target is destroyed, before removing it from play, roll a D3 for each unit (friendly or enemy) within 3\" of it. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.",
+          "spellPoints": 7
+        },
+        {
+          "name": "Summon Nightmare Predator Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Nightmare Predator** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "spellPoints": 6
+        }
+      ]
+    }
+  ]
+}

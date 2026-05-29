@@ -6,33 +6,42 @@
       "name": "Change-Cult Uprising",
       "battleTraits": [
         {
-          "name": "Silver Simulacrum Effect",
+          "name": "Silver Simulacrum",
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
+          "flavor": "Like some amorphous organism, an Argent Shard splits in two to double its arcane potency.",
           "effect": "If there is a friendly **Argent Shard** on the battlefield, you can set up 1 additional **Argent Shard** on the battlefield. It must be set up wholly within friendly territory and more than 3\" from all objectives and other terrain features. **Designer’s Note:** The original Argent Shard is set up in Step 1 of the deployment phase using the ‘Deploy Faction Terrain’ ability. This ability allows you to set up a second such terrain feature and is used in Step 3 of the deployment phase, after armies have been deployed."
         },
         {
-          "name": "Illusory Infiltration Declare",
+          "name": "Illusory Infiltration",
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
+          "flavor": "Cunning glamours conceal the advance of Kairic cultists.",
+          "declare": "Pick up to 3 friendly non-reinforced CHANGE-CULT Kairic Acolytes units to be the targets.",
           "effect": "Remove the targets from the battlefield and set them up again wholly within 3\" of a terrain feature and not in combat."
         },
         {
-          "name": "Puppet on a String Declare",
+          "name": "Puppet on a String",
           "header": "Once Per Turn (Army), Any Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Whether they know it or not, the enemy hero serves the will of Tzeentch.",
+          "declare": "Pick an enemy HERO within 24\" of and visible to a friendly CHANGE-CULT HERO to be the target.",
           "effect": "For the rest of the turn, each time the target uses a CORE ability, gain 1 **fate point**. **Designer’s Note:** You can only gain fate points using this ability and the ‘Spell-eater Pendant’ ability."
         },
         {
-          "name": "Overtaken by Events Declare",
+          "name": "Overtaken by Events",
           "header": "Once Per Turn (Army), Any Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Stricken by indecision, the enemy’s leader flails helplessly.",
+          "declare": "Spend 1 **fate point**. Then, pick an enemy unit within 24\" of and visible to a friendly CHANGE-CULT HERO to be the target.",
           "effect": "The target cannot use commands for the rest of the turn."
         },
         {
-          "name": "Seeds of Discord Declare",
+          "name": "Seeds of Discord",
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
+          "flavor": "Cunning lies and misdirections cause infighting amongst the foe.",
+          "declare": "Spend 1 **fate point**. Then, pick an enemy model within 24\" of and visible to a friendly CHANGE-CULT HERO to be the target, then pick another enemy unit within the target’s combat range to be the victim.",
           "effect": "Pick 1 of the target’s melee weapons. Immediately resolve combat attacks for the target made with that weapon against the victim."
         }
       ],
@@ -41,9 +50,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Call of Anarchy Declare",
+              "name": "Call of Anarchy",
               "header": "Your Movement Phase",
               "phaseColor": "gray",
+              "flavor": "As the uprising swells, its architect calls forth more cultists to join the anarchy.",
+              "declare": "Pick a terrain feature within 18\" of this unit, then pick a friendly non-HERO CHANGE-CULT unit that is **masked by illusion** or that has been destroyed to be the target.",
               "effect": "If you picked a unit that is **masked by illusion**, set it up wholly within 3\" of that terrain feature and more than 6\" from all enemy units. If you picked a unit that has been destroyed, set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 3\" of that terrain feature and more than 6\" from all enemy units. **Designer’s Note:** Units can be set up in reserve masked by illusion using the Fatemaster’s ‘Long in the Planning’ ability."
             }
           ]
@@ -54,9 +65,10 @@
           "name": "Default",
           "items": [
             {
-              "name": "Spell-Eater Pendant Effect",
+              "name": "Spell-Eater Pendant",
               "header": "Passive",
               "phaseColor": "navy",
+              "flavor": "This amulet devours magic and channels it to empower its bearer.",
               "effect": "Each time this unit unbinds a spell or banishes an enemy MANIFESTATION, gain 1 **fate point**."
             }
           ]
@@ -67,9 +79,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Eldritch Strength Declare",
+              "name": "Eldritch Strength",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "The caster imbues their minions with supernatural might.",
+              "declare": "Pick a friendly CHANGE-CULT WIZARD to cast this spell, pick a visible friendly CHANGE-CULT unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
               "effect": "Add 1 to wound rolls for the target’s attacks until the start of your next turn.",
               "spellPoints": 6
             }
@@ -82,9 +96,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Shifting Manifestations Declare",
+              "name": "Shifting Manifestations",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "In the blink of an eye, the caster banishes one manifestation and uses its power to bring forth another.",
+              "declare": "Pick a friendly CHANGE-CULT WIZARD to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6. Burning Sigil of TzeentchDaemonic SimulacrumTome of Eyes",
               "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them.",
               "spellPoints": 6
             }
@@ -96,10 +112,19 @@
       "name": "The Oracles of Fate",
       "battleTraits": [
         {
-          "name": "Masters of Destiny Effect",
-          "header": "Once per Battle, Start of the First Battle Round",
-          "phaseColor": "navy",
-          "effect": "Roll 9 dice and put them to one side. These are your **destiny dice**. During the battle, instead of rolling the dice for 1 of the rolls from the list below, you can pick one of your **destiny dice** and use it as the roll. Once a destiny dice has been used, it is discarded. If you want to replace a roll that uses more than one D6, you must use the same number of **destiny dice** (e.g. you would need to use 2 **destiny dice** in place of a 2D6 casting roll). Rolls that are replaced count as unmodified rolls and cannot be re-rolled or modified unless noted. The following rolls can be replaced with destiny dice: Casting rollsRun rollsCharge rollsHit rollsWound rollsSave rolls – you must still modify the roll by the Rend characteristic of the attacking weapon."
+          "name": "Masters of Destiny",
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "flavor": "To serve the Changer of the Ways is to instinctively understand the ebb and flow of future events and be able to manipulate their potential to the fullest.",
+          "effect": "Roll 9 dice and place them to one side. These are your **destiny dice**. **Destiny dice** can be spent during the battle to change certain dice rolls. You can never have more than 9 **destiny dice** at once. During the battle, instead of making a roll from the list below for a friendly ORACLES OF FATE unit, you can spend your **destiny dice**. The roll you would have made is replaced with the roll on the **destiny dice** you spend. If you want to replace a 2D6 roll, 3D6 roll, etc. you must spend a number of **destiny dice** equal to the number before ‘D6’. Any rolls that have been replaced count as unmodified rolls, and they cannot be re-rolled or modified by other friendly abilities except for those that apply negative modifiers (but they can be modified by enemy abilities). You cannot spend **destiny dice** to replace re-rolls. Destiny dice can be spent in place of the following dice rolls: Casting rollsUnbinding rollsBanishment rollsRun rollsCharge rolls in your turnHit rollsWound rollsSave rolls"
+        },
+        {
+          "name": "Ninefold Blessings",
+          "header": "Once Per Battle Round, Start of Your Turn",
+          "phaseColor": "gray",
+          "flavor": "Nine is the sacred number of Tzeentch and presages great victories and glories for his servants.",
+          "declare": "You can only use this ability if the total value of your unspent **destiny dice** is exactly 9.",
+          "effect": "Re-roll all of your unspent **destiny dice**. Then, until the start of your next turn: Friendly ORACLES OF FATE units have WARD (5+).Subtract 1 from save rolls for enemy units. **Designer’s Note:** Add together the values shown on each unspent destiny dice to find the total value."
         }
       ],
       "heroicTraits": [
@@ -107,9 +132,115 @@
           "name": "Default",
           "items": [
             {
-              "name": "Wyrdflame Aegis Effect",
+              "name": "Nexus of Fate",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "flavor": "Tzeentch’s favoured servants manipulate what mortals consider ‘destiny’ as if it were a puppet.",
+              "effect": "Roll a dice. If you have 9 unspent **destiny dice**, you must replace 1 of your **destiny dice** with that roll. Otherwise, place that dice to one side as a **destiny dice**."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Corrupted Leystone",
+              "header": "Your Movement Phase",
+              "phaseColor": "gray",
+              "flavor": "This obsidian stone is attuned to sites of arcane power, allowing the bearer to teleport between ley lines.",
+              "effect": "If this unit is contesting an objective, remove it from the battlefield and set it up again contesting an objective and more than 7\" from all enemy units."
+            }
+          ]
+        }
+      ],
+      "spellLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Fateweaver’s Gift",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "flavor": "Kairos can bestow his extraordinary insight into the past and future upon those he considers worthy.",
+              "declare": "Pick a friendly ORACLES OF FATE WIZARD to cast this spell, then make a casting roll of 2D6.",
+              "effect": "Pick 1 of the following effects: **Change the Past:** Pick an enemy unit within 12\" of and visible to the caster, that is in combat and that has not been picked to be the target of this ability this turn to be the target. Roll either 4 dice or a number of dice equal to the number of unspent **destiny dice** you have. For each 4+, inflict 1 mortal damage on the target. **Seize the Present:** Until the start of your next turn, add 1 to run rolls and charge rolls for friendly ORACLES OF FATE units while they are wholly within 12\" of the caster. **Predict the Future:** Roll a dice. You must replace 1 of your **destiny dice** with that roll.",
+              "spellPoints": 7
+            }
+          ]
+        }
+      ],
+      "prayerLore": [],
+      "manifestationLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Shifting Manifestations",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "flavor": "In the blink of an eye, the caster banishes one manifestation and uses its power to bring forth another.",
+              "declare": "Pick a friendly ORACLES OF FATE WIZARD to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6. **Burning Sigil of Tzeentch****Daemonic Simulacrum****Tome of Eyes**",
+              "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them.",
+              "spellPoints": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pyrofane Cult",
+      "battleTraits": [
+        {
+          "name": "Wyrdflame Barrage",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "flavor": "Tzeentchian fire consumes stone and metal as voraciously as it does living flesh, swiftly burning foes out of cover.",
+          "effect": "When picking targets for shooting attacks made by friendly units with weapons that have the **Wyrdflame** weapon ability, you can also pick terrain features that are visible to and within range of the attacking model to be targets. Non FACTION TERRAIN terrain features are considered to have a Save characteristic of 5+ and infinite Health for the purposes of this ability. If any damage points were allocated to a terrain feature by those attacks, after the SHOOT ability has been resolved, roll a dice. If the result is less than or equal to the number of damage points allocated to that terrain feature in this phase, it has the WYRDPYRE keyword for the rest of the battle. **Designer’s Note:** As non-FACTION TERRAIN features are treated as having infinite Health for the purposes of this ability, you can remove all damage points allocated to them at the end of the shooting phase."
+        },
+        {
+          "name": "Hidden Instigator",
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "flavor": "The arcane agents of the Pyrofane Cult conceal themselves until the moment is right to spark the inferno.",
+          "declare": "Pick a friendly WIZARD to use this ability if it has not been deployed.",
+          "effect": "Set up that unit in reserve **hidden among cultists**. It has now been deployed. Friendly units that are **hidden among cultists** are not automatically destroyed at the start of the fourth battle round."
+        },
+        {
+          "name": "Deception Revealed",
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "When the servants of the Arch-Manipulator reveal their schemes, it is already too late for their victims.",
+          "declare": "Pick a friendly PYROFANE WIZARD that is **hidden among cultists** to use this ability, then pick a friendly PYROFANE INFANTRY unit with 3 or more models to be the target.",
+          "effect": "Set up that WIZARD within the combat range of the target. It can be set up in combat. In addition, if that WIZARD uses the ’Magical Intervention’ command this phase, no command points are spent to do so."
+        },
+        {
+          "name": "Rally the Warclans",
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "flavor": "As spiteful as they are insane, Kairic Acolytes of the Pyrof ane Cult would rather burn than give up an inch of ground.",
+          "declare": "Pick an objective being contested by any friendly **Kairic Acolyte** units to be the target.",
+          "effect": "The target objective has the WYRDPYRE keyword for the rest of the battle."
+        },
+        {
+          "name": "Possessed by the Power of the Waaagh!",
+          "header": "Once Per Battle Round (Army), Start of Battle Round",
+          "phaseColor": "navy",
+          "flavor": "The pyromaniacs of the Cult would gladly watch Tzeentch's sorcerous flames spread to consume the realms entire.",
+          "declare": "You must use this ability at the start of the battle round if there are WYRDPYRES on the battlefield.",
+          "effect": "Resolve the effect below that corresponds to the number of WYRDPYRES on the battlefield: **1-2:** Inflict 1 mortal damage on each unit within 3\" of any WYRDPYRES. Add 2\" to the Move characteristic of friendly units that were allocated any of that damage for the rest of the battle round. **3-4:** Inflict D3 mortal damage on each unit within 3\" of any WYRDPYRES. Add 1 to wound rolls for combat attacks made by friendly units that were allocated any of that damage for the rest of the battle round. **5-6:** Inflict D3 mortal damage on each unit within 6\" of any WYRDPYRES. Add 1 to the Attacks characteristic of melee weapons used by friendly units that were allocated any of that damage for the rest of the battle round. **7-8:** Inflict D3 mortal damage on each unit within 6\" of any WYRDPYRES. For friendly units that were allocated any of that damage, for the rest of the battle round: Add 1 to wound rolls for their combat attacks.Add 2\" to their Move characteristic.Add 1 to the Attacks characteristic of their melee weapons. **9+:** Inflict D3+3 mortal damage on each unit within 6\" of any WYRDPYRES. Then, pick a non-FACTION TERRAIN terrain feature with the WYRDPYRE keyword to reduce to ash. Each player must remove all models that are on that terrain feature and set them up again within 3\" of it, but not on it, starting with the active player. Those models can be set up in combat. Models that cannot Ge set up in this manner are slain. Then, remove that terrain feature from the battlefield"
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Wyrdflame Aegis",
               "header": "Passive",
               "phaseColor": "navy",
+              "flavor": "Wreathed in a cloak of shifting flame, this champion can stride without care into the heart of the inferno.",
               "effect": "You can ignore mortal damage inflicted on this unit by the 'Immolation of the Realms' ability, and if damage would have been inflicted upon it by that ability, the persisting effects from that ability apply to it as though it had been allocated damage by the ability."
             }
           ]
@@ -120,9 +251,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Pyroflux Conduit Declare",
+              "name": "Pyroflux Conduit",
               "header": "Once Per Turn, Your Movement Phase",
               "phaseColor": "gray",
+              "flavor": "This pulsing sliver of crimson crystal allows the bearer and a chosen few allies to leap between gouts of flame.",
+              "declare": "This unit can only use this ability if it is within 3\" of a WYRDPYRE terrain feature. You can pick another friendly PYROFANE unit wholly within 12\" of this unit to be the target.",
               "effect": "Remove this unit from the battlefield, then set it up again wholly within 9\" of a WYRDPYRE terrain feature and more than 9\" from all enemy units. Then, if you picked a target, remove the target from the battlefield and set it up again wholly within 9\" of this unit and more than 9\" from all enemy units."
             }
           ]
@@ -133,23 +266,29 @@
           "name": "Default",
           "items": [
             {
-              "name": "Flaming Weapon Declare",
+              "name": "Flaming Weapon",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "A sorcerous athame is already a potent weapon, but doubly so when wreathed in angry flames.",
+              "declare": "Pick a friendly PYROFANE WIZARD to cast this spell, pick a visible friendly PYROFANE HERO wholly within 12\" of them to be the target, then make a casting roll of2D6.",
               "effect": "Add 1 to the Damage characteristic of the target’s melee weapons until the start of your next turn.",
               "spellPoints": 4
             },
             {
-              "name": "Summon Cult Leader Declare",
+              "name": "Summon Cult Leader",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "Misdirection potent weapons of the Pyrofane Cult, ensuring their masters have free rein to control the battlefield.",
+              "declare": "Pick a friendly PYROFANE WIZARD to cast this spell, pick a friendly WIZARD that has been destroyed to be the target, then make a casting roll of 2D6.",
               "effect": "Set up a replacement unit identical to the target in reserve **hidden among cultists**.",
               "spellPoints": 8
             },
             {
-              "name": "Burning Anguish Declare",
+              "name": "Burning Anguish",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "A sudden eruption of white-hot, burning agony is enough to dissuade enemy leaders from rallying their troops.",
+              "declare": "Pick a friendly PYROFANE WIZARD to cast this spell, pick a visible enemy unit within 18\" of them and which had any damage points allocated to it this battle round by the ’Immolation of the Realms’ ability to be the target, then make a casting roll of 2D6.",
               "effect": "The target cannot use commands for the rest of the battle round.",
               "spellPoints": 7
             }
@@ -159,142 +298,16 @@
       "prayerLore": [],
       "manifestationLore": [
         {
-          "name": "The Anvil of Apotheosis",
-          "items": []
-        },
-        {
-          "name": "Step 1 - Set a Destiny Point Limit",
-          "items": []
-        },
-        {
-          "name": "Step 2 - Fill Out The Starting Warscroll",
-          "items": []
-        },
-        {
-          "name": "Step 3 - Pick an Archetype",
-          "items": []
-        },
-        {
-          "name": "Step 4 - Pick Your Hero's Origin And/Or Flaw",
-          "items": []
-        },
-        {
-          "name": "Origins",
+          "name": "Default",
           "items": [
             {
-              "name": "Master of Corruption Effect",
-              "header": "Passive -2DP",
-              "phaseColor": "navy",
-              "effect": "Add 5 to this unit’s control score if it was set up in the same turn."
-            },
-            {
-              "name": "Eldritch Artificer Declare",
-              "header": "Your Hero Phase -2DP",
+              "name": "Summon Burning Sigil of Tzeentch",
+              "header": "Your Hero Phase",
               "phaseColor": "amber",
-              "effect": "Roll a dice. On a 3+, the target’s melee weapons have **Crit**** (2 Hits)** for the rest of the turn."
-            },
-            {
-              "name": "Third Eye Effect",
-              "header": "End of Any Turn -4DP",
-              "phaseColor": "purple",
-              "effect": "**Heal (X)** this unit, where **X** is the number of **fate points** you have."
-            },
-            {
-              "name": "Endless Minions Declare",
-              "header": "Once Per Battle, Your Movement Phase -5DP",
-              "phaseColor": "gray",
-              "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 9\" of a battlefield edge and more than 9\" from all enemy units."
-            }
-          ]
-        },
-        {
-          "name": "Flaws",
-          "items": [
-            {
-              "name": "Ever-Shifting Mind Effect",
-              "header": "Passive +2DP",
-              "phaseColor": "navy",
-              "effect": "This unit cannot contest objectives that it contested in the previous turn."
-            },
-            {
-              "name": "Limned in Wyrdflame Effect",
-              "header": "Passive +2DP",
-              "phaseColor": "navy",
-              "effect": "This unit can only be set up using a DEPLOY ability."
-            },
-            {
-              "name": "Cursed by Tzeentch Effect",
-              "header": "Passive +4DP",
-              "phaseColor": "navy",
-              "effect": "This unit no longer has the WIZARD (1) keyword."
-            },
-            {
-              "name": "Mutated Limbs Effect",
-              "header": "Passive +4DP",
-              "phaseColor": "navy",
-              "effect": "This unit’s Move characteristic is D6+2\"."
-            }
-          ]
-        },
-        {
-          "name": "Step 5 - Pick a Battle Mount",
-          "items": []
-        },
-        {
-          "name": "Step 6 - Pick any Battle Mount Upgrades",
-          "items": [
-            {
-              "name": "Blazing Trail Effect",
-              "header": "Once Per Turn (Army), Your Movement Phase",
-              "phaseColor": "gray",
-              "effect": "This unit can move a distance up to its Move characteristic. It can pass through other models and the combat ranges of enemy units, but it cannot end that move in combat. Then, pick up to 1 enemy unit that this unit passed across during that move to be the target. Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target. **Designer’s Note:** This unit can use this ability even if it is in combat."
-            },
-            {
-              "name": "Slash and Rip Declare",
-              "header": "Once Per Turn (Army), Any Charge Phase",
-              "phaseColor": "orange",
-              "effect": "Roll a number of dice equal to the unmodified charge roll. For each 4+, inflict 1 mortal damage on the target."
-            },
-            {
-              "name": "Eater of Fate Declare",
-              "header": "Any Hero Phase",
-              "phaseColor": "amber",
-              "effect": "If the target is destroyed this turn, before removing it from play, gain 1 **fate point**."
-            }
-          ]
-        },
-        {
-          "name": "Step 7 - Pick any Other Upgrades",
-          "items": [
-            {
-              "name": "Destined to Survive Effect",
-              "header": "Any Hero Phase",
-              "phaseColor": "amber",
-              "effect": "Spend any number of **fate points**. For each fate point you spend, **Heal (1)** this unit."
-            },
-            {
-              "name": "Flash of Insight Effect",
-              "header": "Deployment Phase",
-              "phaseColor": "green",
-              "effect": "This unit can use the ‘Normal Move’ ability as if it were your movement phase."
-            },
-            {
-              "name": "Illusory Aura Effect",
-              "header": "Passive",
-              "phaseColor": "navy",
-              "effect": "If this unit was set up in the same turn, friendly DISCIPLES OF TZEENTCH units have WARD (5+) while they are wholly within 12\" of this unit."
-            },
-            {
-              "name": "Fated Slayer Effect",
-              "header": "Passive",
-              "phaseColor": "navy",
-              "effect": "Add 3 to the Attacks characteristic of this unit’s melee weapons while you have 6 or more **fate points**."
-            },
-            {
-              "name": "Master Arcanist Effect",
-              "header": "Passive",
-              "phaseColor": "navy",
-              "effect": "Add 1 to casting rolls and banishment rolls for this unit."
+              "flavor": "Brief incantations in the Dark Tongue see these burning symbols of worship spark into reality.",
+              "declare": "Pick a friendly PYROFANE WIZARD to cast this spell, then make a casting roll of 2D6.",
+              "effect": "Set up a **Burning Sigil of Tzeentch** wholly within 12\" of the caster and visible to them.",
+              "spellPoints": 7
             }
           ]
         }
@@ -352,25 +365,28 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Masters of the Silver Towers Effect",
+          "abilityName": "Masters of the Silver Towers",
           "effect": "Enemy units cannot end a charge move within 1/2\" of a friendly **Argent Shard** that is wholly within 12\" of this unit and was set up on the battlefield in the same turn."
         },
         {
           "header": "Once Per Battle (Army), Start of Any Turn",
           "phaseColor": "gray",
-          "abilityName": "All Belongs to Tzeentch Declare",
+          "abilityName": "All Belongs to Tzeentch",
+          "declare": "Pick an objective you do not control and that you controlled earlier in the battle to be the target.",
           "effect": "You control the target objective."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Arcane Imprisonment Declare",
+          "abilityName": "Arcane Imprisonment",
+          "declare": "Pick an enemy HERO in combat with this unit to be the target, then make a casting roll of 2D6.",
           "effect": "If the unmodified casting roll exceeds the target’s Health characteristic, it is automatically destroyed and cannot be replaced for the rest of the battle."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Arcane Imprisonment Declare",
+          "abilityName": "Arcane Imprisonment",
+          "declare": "Pick an enemy HERO in combat with this unit to be the target, then make a casting roll of 2D6.",
           "effect": "If the unmodified casting roll exceeds the target’s Health characteristic, it is automatically destroyed and cannot be replaced for the rest of the battle."
         }
       ],
@@ -437,19 +453,19 @@
         {
           "header": "Once Per Turn (Army), Reaction: You declared a SPELL ability for a WIZARD within 30\" of this unit and the casting roll equalled or exceeded the spell’s casting value and that spell has not been unbound",
           "phaseColor": "navy",
-          "abilityName": "Spellmaster Effect",
+          "abilityName": "Spellmaster",
           "effect": "Make an unbinding roll of 2D6. If the roll exceeds the casting roll for the spell, the spell is unbound and its effect is not resolved. If the spell is unbound, add 1 to casting rolls for this unit for the rest of the phase."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Spellmaster Effect",
+          "abilityName": "Spellmaster",
           "effect": "Make an unbinding roll of 2D6. If the roll exceeds the casting roll for the spell, the spell is unbound and its effect is not resolved. If the spell is unbound, add 1 to casting rolls for this unit for the rest of the phase."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Fates Converge Effect",
+          "abilityName": "Fates Converge",
           "effect": "While you have 6 or more **fate points**, add 1 to the Attacks characteristic of melee weapons used by friendly ARCANITE units while they are wholly within 12\" of this unit."
         }
       ],
@@ -504,13 +520,15 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Avian Swiftness Declare",
+          "abilityName": "Avian Swiftness",
+          "declare": "Pick a visible friendly ARCANITE unit wholly within 12\" of this unit to be the target.",
           "effect": "Roll a dice. On a 3+, until the start of your next turn, the target can use CHARGE abilities even if it used a RUN ability in the same turn."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Wit of Beasts Declare",
+          "abilityName": "Wit of Beasts",
+          "declare": "Pick a visible enemy MONSTER or CAVALRY unit within 6\" of this unit to be the target.",
           "effect": "The target’s melee weapons have the **Companion** weapon ability for the rest of the turn."
         }
       ],
@@ -566,13 +584,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Lord of Fate Effect",
+          "abilityName": "Lord of Fate",
           "effect": "Add 1 to wound rolls for attacks made by friendly ARCANITE units while they are wholly within 12\" of this unit."
         },
         {
           "header": "Reaction: Opponent declared a SPELL ability",
           "phaseColor": "navy",
-          "abilityName": "Soulbound Shield Effect",
+          "abilityName": "Soulbound Shield",
           "effect": "If this unit was picked to be the target of that spell, roll a dice. On a 4+, ignore the effect of that spell on this unit. This unit can use this ability more than once per phase but only once per SPELL ability."
         }
       ],
@@ -591,8 +609,8 @@
         "Disc Of Tzeentch"
       ],
       "art": "/heroes/fatemaster-on-disc-of-tzeentch.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "fluxmaster-herald-of-tzeentch-on-disc",
@@ -640,7 +658,7 @@
         {
           "header": "Once Per Turn (Army), Reaction: You declared a SPELL ability for this unit",
           "phaseColor": "navy",
-          "abilityName": "Arcane Tome Effect",
+          "abilityName": "Arcane Tome",
           "effect": "Re-roll 1 of the dice in the casting roll."
         }
       ],
@@ -659,8 +677,8 @@
         "Disc Of Tzeentch"
       ],
       "art": "/heroes/fluxmaster-herald-of-tzeentch-on-disc.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "the-blue-scribes",
@@ -697,19 +715,21 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Scrolls of Sorcery Effect",
+          "abilityName": "Scrolls of Sorcery",
           "effect": "The next time this unit uses a non-SUMMON SPELL ability this phase, do not make a casting roll as part of that ability. Instead, roll a dice. On a 2+, the spell is successfully cast and cannot be unbound."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Treacherous Bond Declare",
+          "abilityName": "Treacherous Bond",
+          "declare": "Pick a friendly unit within this unit’s combat range to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: This unit has WARD (4+).Each time you make an unmodified ward roll of 1-3 for this unit, allocate 1 damage point to the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Treacherous Bond Declare",
+          "abilityName": "Treacherous Bond",
+          "declare": "Pick a friendly unit within this unit’s combat range to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: This unit has WARD (4+).Each time you make an unmodified ward roll of 1-3 for this unit, allocate 1 damage point to the target."
         }
       ],
@@ -730,8 +750,8 @@
         "Disc Of Tzeentch"
       ],
       "art": "/heroes/the-blue-scribes.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "changecaster-herald-of-tzeentch",
@@ -757,13 +777,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Locus of Command Effect",
+          "abilityName": "Locus of Command",
           "effect": "Each time a friendly DISCIPLES OF TZEENTCH DAEMON unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6."
         },
         {
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Weapon Curse Declare",
+          "abilityName": "Weapon Curse",
+          "declare": "Pick a visible friendly DISCIPLES OF TZEENTCH DAEMON unit wholly within 12\" of this unit to be the target.",
           "effect": "Roll a dice. Add 1 to the roll if the target was set up this turn. On a 3+, until the start of your next turn, other than the Companion weapon ability, weapon abilities for attacks that target that unit have no effect."
         }
       ],
@@ -817,19 +838,21 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "With Spell and Sword Effect",
+          "abilityName": "With Spell and Sword",
           "effect": "If this unit is in combat, it can use a non-SUMMON SPELL ability as if it were your hero phase, as if that ability had the UNLIMITED keyword and as if this unit had not cast any spells this turn."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Armour-Bane Curse Declare",
+          "abilityName": "Armour-Bane Curse",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target. Then, make a casting roll of 2D6.",
           "effect": "Subtract 1 from save rolls for combat attacks that target that unit until the start of your next turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Armour-Bane Curse Declare",
+          "abilityName": "Armour-Bane Curse",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target. Then, make a casting roll of 2D6.",
           "effect": "Subtract 1 from save rolls for combat attacks that target that unit until the start of your next turn."
         }
       ],
@@ -872,13 +895,15 @@
         {
           "header": "Once Per Turn (Army), Enemy Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Long in the Planning Declare",
+          "abilityName": "Long in the Planning",
+          "declare": "Spend 2 **fate points**. Then, pick a visible friendly ARCANITE unit wholly within 12\" of this unit to be the target.",
           "effect": "For the rest of the turn, the first time an enemy unit ends a charge move within 3\" of the target, you can remove the target from the battlefield and set it up in reserve **masked by illusion**."
         },
         {
           "header": "Once Per Turn (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Bound Retinue Declare",
+          "abilityName": "Bound Retinue",
+          "declare": "This unit can only use this ability if it is **masked by illusion**. Pick up to 1 other friendly unit that is **masked by illusion** to be the target.",
           "effect": "Set up this unit on the battlefield more than 9\" from all enemy units. Then, set up the target wholly within 6\" of this unit and more than 9\" from all enemy units."
         }
       ],
@@ -935,25 +960,28 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Masters of the Silver Towers Effect",
+          "abilityName": "Masters of the Silver Towers",
           "effect": "Enemy units cannot end a charge move within 1/2\" of a friendly **Argent Shard** that is wholly within 12\" of this unit and was set up on the battlefield in the same turn."
         },
         {
           "header": "Once Per Battle (Army), Start of Any Turn",
           "phaseColor": "gray",
-          "abilityName": "All Belongs to Tzeentch Declare",
+          "abilityName": "All Belongs to Tzeentch",
+          "declare": "Pick an objective you do not control and that you controlled earlier in the battle to be the target.",
           "effect": "You control the target objective."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Leaden Limbs Declare",
+          "abilityName": "Leaden Limbs",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Effect: Until the start of your next turn: Halve the target’s Move characteristic.The effects of the ‘Fly’ ability do not apply to the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Leaden Limbs Declare",
+          "abilityName": "Leaden Limbs",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Effect: Until the start of your next turn: Halve the target’s Move characteristic.The effects of the ‘Fly’ ability do not apply to the target."
         }
       ],
@@ -1008,19 +1036,20 @@
         {
           "header": "Once Per Turn (Army), Reaction: You declared a SPELL ability for a WIZARD within 30\" of this unit and the casting roll equalled or exceeded the spell’s casting value and that spell has not been unbound",
           "phaseColor": "navy",
-          "abilityName": "Spellmaster Effect",
+          "abilityName": "Spellmaster",
           "effect": "Make an unbinding roll of 2D6. If the roll exceeds the casting roll for the spell, the spell is unbound and its effect is not resolved. If the spell is unbound, add 1 to casting rolls for this unit for the rest of the phase."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Spellmaster Effect",
+          "abilityName": "Spellmaster",
           "effect": "Make an unbinding roll of 2D6. If the roll exceeds the casting roll for the spell, the spell is unbound and its effect is not resolved. If the spell is unbound, add 1 to casting rolls for this unit for the rest of the phase."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Imbued with Arcane Fire Declare",
+          "abilityName": "Imbued with Arcane Fire",
+          "declare": "Pick a visible friendly ARCANITE unit wholly within 12\" of this unit to be the target.",
           "effect": "The target’s melee weapons have **Crit**** (Mortal)** until the start of your next turn."
         }
       ],
@@ -1079,19 +1108,19 @@
         {
           "header": "Reaction: Opponent declared a SPELL ability for a unit within 30\" of this unit",
           "phaseColor": "navy",
-          "abilityName": "Thaumaturge Hunger Effect",
+          "abilityName": "Thaumaturge Hunger",
           "effect": "This unit can move 6\". It can move into combat and must end that move closer to the caster. If this unit was in combat at the start of the move, it must end that move in combat."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Thaumaturge Hunger Effect",
+          "abilityName": "Thaumaturge Hunger",
           "effect": "This unit can move 6\". It can move into combat and must end that move closer to the caster. If this unit was in combat at the start of the move, it must end that move in combat."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Arcane Absorption Effect",
+          "abilityName": "Arcane Absorption",
           "effect": "If any damage points were allocated to an enemy WIZARD or PRIEST by this unit’s attacks this turn and that enemy unit has been destroyed: **Heal (7)** this unit.Add 1 to this unit’s power level for the rest of the battle. This unit can be affected by this ability multiple times and the effects are cumulative."
         }
       ],
@@ -1134,25 +1163,28 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Puckish Misdirection Effect",
+          "abilityName": "Puckish Misdirection",
           "effect": "While they are wholly within 12\" of this unit, friendly DISCIPLES OF TZEENTCH units can use the ‘Redeploy’ command even if they were set up in the same turn."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Arch-Deceiver Declare",
+          "abilityName": "Arch-Deceiver",
+          "declare": "This unit can only use this ability if it is **masked by illusion**. Pick a model in a friendly DISCIPLES OF TZEENTCH unit to be the target.",
           "effect": "This unit can immediately use a SPELL ability. When it does so, measure the range and visibility of that SPELL ability from the target. The target is treated as the caster for the purpose of other abilities such as ‘Unbind’."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Whispers of Treachery Declare",
+          "abilityName": "Whispers of Treachery",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Whispers of Treachery Declare",
+          "abilityName": "Whispers of Treachery",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target."
         }
       ],
@@ -1171,6 +1203,77 @@
       ],
       "art": "/heroes/the-changeling.jpg",
       "canBeReinforced": false
+    },
+    {
+      "id": "pyrofane-fusil-major-on-ogor-warhulk",
+      "name": "Pyrofane Fusil-Major on Ogor Warhulk",
+      "points": 180,
+      "move": "5\"",
+      "health": 8,
+      "save": "3+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "50mm",
+      "rangeWeapons": [
+        {
+          "name": "Long Fusil",
+          "rng": "24\"",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Auto-wound)",
+            "Wyrdflame"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Warhulk's Mace",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Light Up Targets",
+          "declare": "Pick an enemy unit that was targeted by this unit’s shooting attacks this turn to be the target.",
+          "effect": "Add 1 to hit rolls for attacks made by friendly PYROFANE units that target that unit for the rest of the turn."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Fortify Position",
+          "effect": "This unit establishes a fortified position and remains in a fortified position until it either uses a MOVE ability or is removed from the battlefield. While this unit is in a fortified position, subtract 1 from the Rend characteristic of weapons used for attacks that target this unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Fortify Position",
+          "effect": "This unit establishes a fortified position and remains in a fortified position until it either uses a MOVE ability or is removed from the battlefield. While this unit is in a fortified position, subtract 1 from the Rend characteristic of weapons used for attacks that target this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Pyrozealot",
+        "Any PYROFANE"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Chaos",
+        "Disciples Of Tzeentch",
+        "Pyrofane",
+        "Arcanite",
+        "Human"
+      ],
+      "art": "/heroes/fusil-major-on-ogor-warhulk.jpg"
     },
     {
       "id": "scourge-of-ghyran-ogroid-thaumaturge",
@@ -1210,19 +1313,21 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Soul-Deep Devotion Effect",
+          "abilityName": "Soul-Deep Devotion",
           "effect": "While this unit is within a friendly non-HERO ARCANITE unit’s combat range: This unit has WARD (4+).Each time you make a successful ward roll for this unit, allocate 1 damage point to a friendly non-HERO ARCANITE unit within this unit’s combat range after the damage sequence for this unit has been resolved (ward rolls cannot be made for those damage points)."
         },
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Wrath of the Thaumaturge Declare",
+          "abilityName": "Wrath of the Thaumaturge",
+          "declare": "If this unit is not in combat, pick a friendly ARCANITE unit in combat to be the target.",
           "effect": "Remove this unit from the battlefield and set it up again within 1\" of the target and in combat. This unit has charged."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Wrath of the Thaumaturge Declare",
+          "abilityName": "Wrath of the Thaumaturge",
+          "declare": "If this unit is not in combat, pick a friendly ARCANITE unit in combat to be the target.",
           "effect": "Remove this unit from the battlefield and set it up again within 1\" of the target and in combat. This unit has charged."
         }
       ],
@@ -1272,37 +1377,39 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, subtract 1 from its power level."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Master of Destiny Effect",
+          "abilityName": "Master of Destiny",
           "effect": "If this unit has not already **engineered the outcome** this battle round, instead of making a casting roll, unbinding roll, banishment roll, hit roll, wound roll or save roll for a visible friendly DISCIPLES OF TZEENTCH unit wholly within 12\" of this unit, this unit can **engineer the outcome**. If the roll would have been a D6 roll, you can use a value of 6 for it that cannot be modified. If the roll would have been a 2D6 roll, you can use a value of 9 for it that cannot be modified."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Mastery of Magic Effect",
+          "abilityName": "Mastery of Magic",
           "effect": "When you make a casting roll for this unit, you can change the lowest D6 to match the highest D6."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Beacon of Sorcery Effect",
+          "abilityName": "Beacon of Sorcery",
           "effect": "Add 1 to casting rolls and unbinding rolls for friendly DISCIPLES OF TZEENTCH WIZARDS while they are wholly within 12\" of this unit. In addition, if a friendly DISCIPLES OF TZEENTCH WIZARD wholly within 12\" of this unit unbinds a spell, no command points are spent for that WIZARD to use the ‘Magical Intervention’ command in that phase."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Fateful Reverse Declare",
+          "abilityName": "Fateful Reverse",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: If the target charged in the same turn, friendly DISCIPLES OF TZEENTCH units in combat with the target have STRIKE-FIRST.The target’s weapons cannot be affected by the **Charge**** (+1 Damage)** weapon ability."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Fateful Reverse Declare",
+          "abilityName": "Fateful Reverse",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: If the target charged in the same turn, friendly DISCIPLES OF TZEENTCH units in combat with the target have STRIKE-FIRST.The target’s weapons cannot be affected by the **Charge**** (+1 Damage)** weapon ability."
         }
       ],
@@ -1364,31 +1471,34 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, subtract 1 from its power level."
         },
         {
           "header": "Once Per Turn (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Summon Daemons of Tzeentch Declare",
+          "abilityName": "Summon Daemons of Tzeentch",
+          "declare": "Pick a friendly non-HERO DISCIPLES OF TZEENTCH DAEMON unit that has been destroyed to be the target.",
           "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of this unit and more than 9\" from all enemy units."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Temporal Manipulation Declare",
+          "abilityName": "Temporal Manipulation",
+          "declare": "Pick another visible friendly DISCIPLES OF TZEENTCH unit that was not set up this turn and that is wholly within 18\" of this unit to be the target. Then, make a casting roll of 2D6.",
           "effect": "The target can use the ‘Normal Move’ ability as if it were your movement phase, but it must end that move closer to this unit."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Temporal Manipulation Declare",
+          "abilityName": "Temporal Manipulation",
+          "declare": "Pick another visible friendly DISCIPLES OF TZEENTCH unit that was not set up this turn and that is wholly within 18\" of this unit to be the target. Then, make a casting roll of 2D6.",
           "effect": "The target can use the ‘Normal Move’ ability as if it were your movement phase, but it must end that move closer to this unit."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Locus of Impossibility Effect",
+          "abilityName": "Locus of Impossibility",
           "effect": "Add 1 to casting rolls for this unit. In addition, subtract 1 from hit rolls for attacks that target friendly DISCIPLES OF TZEENTCH DAEMON units while they are wholly within 12\" of this unit."
         }
       ],
@@ -1446,13 +1556,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Spread the Inferno Effect",
+          "abilityName": "Spread the Inferno",
           "effect": "Companion weapons used by friendly DISCIPLES OF TZEENTCH units have **Crit**** (2 Hits)** while they are wholly within 12\" of this unit."
         },
         {
           "header": "Once Per Turn (Army), Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Fuel for the Flames Declare",
+          "abilityName": "Fuel for the Flames",
+          "declare": "Pick a visible friendly DISCIPLES OF TZEENTCH unit wholly within 12\" of this unit to be the target.",
           "effect": "If the target is destroyed this turn, before removing it from play, gain 1 **fate point**."
         }
       ],
@@ -1501,25 +1612,27 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Beast Effect",
+          "abilityName": "Beast",
           "effect": "This unit has a maximum control score of 1."
         },
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "A Twisted Fate Declare",
+          "abilityName": "A Twisted Fate",
+          "declare": "This unit must be deployed using this ability",
           "effect": "Set up this unit in reserve **masked by illusion**. It has now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "A Twisted Fate Declare",
+          "abilityName": "A Twisted Fate",
+          "declare": "This unit must be deployed using this ability",
           "effect": "Set up this unit in reserve **masked by illusion**. It has now been deployed."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Waves of Mutation Effect",
+          "abilityName": "Waves of Mutation",
           "effect": "Each time this unit or the replacement of this unit is destroyed, set up a replacement unit in reserve **masked by illusion**. Each friendly **Chaos Spawn of Tzeentch** unit can be replaced any number of times."
         }
       ],
@@ -1559,19 +1672,21 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Beast Effect",
+          "abilityName": "Beast",
           "effect": "This unit has a maximum control score of 1."
         },
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Drawn to Magic Declare",
+          "abilityName": "Drawn to Magic",
+          "declare": "If this unit is not in combat, pick an enemy MANIFESTATION to be the target. Then, make a charge roll of 3D6.",
           "effect": "This unit can move a distance up to the value of the charge roll. It can move through the combat ranges of enemy units and must end that move within 1/2\" of the target. If it does so, this unit has charged. Then, if this unit charged this turn, inflict D3 mortal damage on each enemy MANIFESTATION in combat with this unit."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Drawn to Magic Declare",
+          "abilityName": "Drawn to Magic",
+          "declare": "If this unit is not in combat, pick an enemy MANIFESTATION to be the target. Then, make a charge roll of 3D6.",
           "effect": "This unit can move a distance up to the value of the charge roll. It can move through the combat ranges of enemy units and must end that move within 1/2\" of the target. If it does so, this unit has charged. Then, if this unit charged this turn, inflict D3 mortal damage on each enemy MANIFESTATION in combat with this unit."
         }
       ],
@@ -1624,7 +1739,7 @@
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "All Too Predictable Effect",
+          "abilityName": "All Too Predictable",
           "effect": "If this unit charged this turn, pick 1 of the following effects to apply for the rest of the turn: This unit’s **Tzeentchian Spear and Vicious Beak** has **Crit**** (2 Hits)**.Add 1 to the Rend characteristic of this unit’s **Tzeentchian Spear and Vicious Beak**."
         }
       ],
@@ -1686,13 +1801,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Guided by the Future Effect",
+          "abilityName": "Guided by the Future",
           "effect": "Ignore negative modifiers to hit rolls and wound rolls for this unit’s shooting attacks."
         },
         {
           "header": "Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Destined Quarry Declare",
+          "abilityName": "Destined Quarry",
+          "declare": "Pick an enemy unit that had any damage points allocated to it by this unit’s attacks this phase to be the target.",
           "effect": "Add 1 to hit rolls for combat attacks made by friendly WARFLOCK units that target that enemy unit for the rest of the turn."
         }
       ],
@@ -1746,8 +1862,14 @@
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Split Again Effect",
-          "effect": "Roll a dice for each **Blue Horror** model in this unit that is slain. On a 3+, you can add 1 **Brimstone Horrors** model to this unit. **Designer’s Note:** You cannot have more than 10 Blue Horror models and 10 Brimstone Horrors models in a non-reinforced unit. You cannot have more than 20 Blue Horror models and 20 Brimstone Horrors models in a reinforced unit. Models that have been slain and returned to this unit do not count as being slain for the purposes of this ability."
+          "abilityName": "Split Again",
+          "effect": "Roll a dice for each **Blue Horror** model in this unit that is slain. For each 3+, if there are fewer **Brimstone Horrors** models in this unit than its starting size, you can add 1 **Brimstone Horrors** model to this unit. **Designer’s Note:** Dice are only rolled for Blue Horror models that are currently slain – models that have been slain and returned to this unit do not count until they are slain once more. When adding Brimstone Horrors to this unit, do not count slain Brimstone Horrors towards the maximum."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Immolation",
+          "effect": "Slain **Brimstone Horrors** cannot be returned to this unit. When setting up a replacement unit for this unit, **Brimstone Horror** models are ignored when determining the number of models in this unit, and you cannot pick them to be set up."
         }
       ],
       "keywords": [
@@ -1799,13 +1921,15 @@
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Heart of the Inferno Declare",
+          "abilityName": "Heart of the Inferno",
+          "declare": "Pick up to 2 visible friendly **Flamers of Tzeentch** units wholly within 12\" of this unit to be the targets.",
           "effect": "Add 1 to wound rolls for the targets’ shooting attacks for the rest of the turn."
         },
         {
           "header": "Once Per Turn (Army), Any Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Unnatural Heat Declare",
+          "abilityName": "Unnatural Heat",
+          "declare": "Pick an enemy unit that was targeted by this unit’s shooting attacks this phase to be the target.",
           "effect": "Roll a dice. Add the number of damage points allocated to the target this phase by this unit’s shooting attacks to the roll. On a 5+, subtract 1 from save rolls for the target for the rest of the turn."
         }
       ],
@@ -1859,13 +1983,15 @@
         {
           "header": "Once Per Turn (Army), Any Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Capricious Wyrdflame Declare",
+          "abilityName": "Capricious Wyrdflame",
+          "declare": "Pick an enemy unit that had any damage points allocated to it this turn by this unit’s shooting attacks to be the target.",
           "effect": "The target has the BURNING keyword for the rest of the battle."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Lingering Burns Declare",
+          "abilityName": "Lingering Burns",
+          "declare": "This unit can use this ability even if it has been destroyed. Pick any number of BURNING enemy units to be the targets.",
           "effect": "Roll a D3 for each target. On a 1, the target no longer has the BURNING keyword. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -1907,19 +2033,20 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Idolarc Effect",
+          "abilityName": "Idolarc",
           "effect": "This unit’s **Idolarc** is a token. After setting up this unit on the battlefield for the first time, place its **Idolarc** next to it."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Silver Monoliths Effect",
+          "abilityName": "Silver Monoliths",
           "effect": "Subtract 1 from the Rend characteristic of weapons used for attacks that target this unit while it is wholly within 12\" of a friendly **Argent Shard**."
         },
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Chosen by the Stone Declare",
+          "abilityName": "Chosen by the Stone",
+          "declare": "If this unit has any models carrying an **Antithete Bow**, pick a visible enemy unit within 18\" of this unit to be the target.",
           "effect": "Roll a dice. On a 3+, place the **Idolarcs** of all other friendly **Jade Obelisk** units next to their respective units. Then, place this unit’s **Idolarc** next to the target. While a friendly **Idolarc** is next to an enemy unit, subtract 1\" from that enemy unit’s Move characteristic for each **fate point** you have. This ability cannot reduce an enemy unit’s Move characteristic below half its unmodified value."
         }
       ],
@@ -1957,13 +2084,13 @@
         {
           "header": "Once Per Turn (Army), Enemy Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Driven by Destiny Effect",
+          "abilityName": "Driven by Destiny",
           "effect": "If this unit is more than 6\" from all enemy units, it can move X\", where X is the number of **fate points** you have. It cannot move into combat during any part of that move."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Driven by Destiny Effect",
+          "abilityName": "Driven by Destiny",
           "effect": "If this unit is more than 6\" from all enemy units, it can move X\", where X is the number of **fate points** you have. It cannot move into combat during any part of that move."
         }
       ],
@@ -2015,7 +2142,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Lunatic Demise Effect",
+          "abilityName": "Lunatic Demise",
           "effect": "Each time a model in this unit is slain, before removing the model from play, pick 1 of the following effects: **Split:** Pick a visible friendly **Blue Horrors and Brimstone Horrors** unit within 12\" of this unit. Return up to 2 slain **Blue Horror** models to that unit. **Petty Vengeance:** Pick an enemy unit in combat with this unit to be the target, then roll a dice. On a 5+, inflict 1 mortal damage on the target."
         }
       ],
@@ -2056,7 +2183,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Vicious Protectors Effect",
+          "abilityName": "Vicious Protectors",
           "effect": "While there is a visible friendly ARCANITE HERO within this unit’s combat range: Subtract 1 from hit rolls for combat attacks that target that friendly ARCANITE HERO.Add 1 to hit rolls for this unit’s combat attacks."
         }
       ],
@@ -2098,7 +2225,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Eldritch Raiders Effect",
+          "abilityName": "Eldritch Raiders",
           "effect": "Add 1 to wound rolls for this unit’s attacks while it is wholly within enemy territory."
         }
       ],
@@ -2114,6 +2241,131 @@
       ],
       "art": "/heroes/tzaangors.jpg",
       "canBeReinforced": true
+    },
+    {
+      "id": "pyrofane-fusiliers",
+      "name": "Pyrofane Fusiliers",
+      "points": 120,
+      "move": "5\"",
+      "health": 1,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "28.5mm",
+      "rangeWeapons": [
+        {
+          "name": "Fusil-cannon: Mobile",
+          "rng": "12\"",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat",
+            "Wyrdflame"
+          ]
+        },
+        {
+          "name": "Fusil-cannon: Fortified Position",
+          "rng": "18\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Wyrdflame"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Bayonet",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Fusiliers, Fire!",
+          "effect": "Each time this unit uses a SHOOT ability, if it is in a fortified position, it can pick either of the ranged weapon profiles for all the attacks it makes with its **Fusil-cannons**. If it is not in a fortified position, use the **Mobile** weapon characteristics."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Blackpowder Squire",
+          "effect": "This unit has a **Blackpowder Squire** token. Each time this unit uses a SHOOT ability, if this unit’s **Blackpowder Squire** is on the battlefield, you can re-roll 1 hit roll. If a hit roll re-rolled in this manner is 1, remove this unit’s **Blackpowder Squire** from the battlefield."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Fortify Position",
+          "effect": "This unit establishes a fortified position and remains in a fortified position until it either uses a MOVE ability or is removed from the battlefield. While this unit is in a fortified position, subtract 1 from the Rend characteristic of weapons used for attacks that target this unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Fortify Position",
+          "effect": "This unit establishes a fortified position and remains in a fortified position until it either uses a MOVE ability or is removed from the battlefield. While this unit is in a fortified position, subtract 1 from the Rend characteristic of weapons used for attacks that target this unit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Standard Bearer (1/10)",
+        "Chaos",
+        "Disciples Of Tzeentch",
+        "Pyrofane",
+        "Arcanite",
+        "Human"
+      ],
+      "art": "/heroes/freeguild-fusiliers.jpg"
+    },
+    {
+      "id": "pyrofane-steelhelms",
+      "name": "Pyrofane Steelhelms",
+      "points": 100,
+      "move": "5\"",
+      "health": 1,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Bayonet",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Pyromaniacs",
+          "effect": "This unit has WARD (5+) while it is wholly within 6\" of a WYRDPYRE."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Standard Bearer (1/10)",
+        "Musician (1/10)",
+        "Chaos",
+        "Disciples Of Tzeentch",
+        "Pyrofane",
+        "Arcanite"
+      ],
+      "art": "/heroes/freeguild-steelhelms.jpg"
     },
     {
       "id": "scourge-of-ghyran-kairic-acolytes",
@@ -2139,13 +2391,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Empowered by Magic Effect",
+          "abilityName": "Empowered by Magic",
           "effect": "Add 1 to the Damage characteristic of this unit’s melee weapons while this unit is wholly within 12\" of any MANIFESTATIONS (friendly or enemy)."
         },
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Vulcharc Declare",
+          "abilityName": "Vulcharc",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target.",
           "effect": "For the rest of the turn, add 1 to the Rend characteristic of melee weapons used by friendly **Kairic Acolytes** units for attacks that target that enemy unit."
         }
       ],
@@ -2196,13 +2449,13 @@
         {
           "header": "Once Per Turn, Any Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Power Leech Effect",
+          "abilityName": "Power Leech",
           "effect": "Roll a D3. Allocate a number of damage points to this unit equal to the roll (ward rolls cannot be made for those damage points). Then, add 2 to the Attacks characteristic of this unit’s ranged weapons for the rest of the turn."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Keeper of the Pandaemonium Effect",
+          "abilityName": "Keeper of the Pandaemonium",
           "effect": "You can return D3 slain models to this unit."
         }
       ],
@@ -2217,8 +2470,8 @@
         "Daemon"
       ],
       "art": "/heroes/ephilims-pandaemonium.png",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "eyes-of-the-nine",
@@ -2254,13 +2507,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Brimstone Horror Effect",
+          "abilityName": "Brimstone Horror",
           "effect": "This unit’s **Brimstone Horror** is a token. When this unit’s **Blue Horror** is slain, place this unit’s **Brimstone Horror** on the battlefield. Add 1 to the Damage characteristic of this unit’s **Mighty Sorcerous Bolt** while its **Brimstone Horror** is on the battlefield. If you make an unmodified save roll of 1 for this unit, remove this unit’s **Brimstone Horror** from the battlefield."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Vortemis the All-Seeing Effect",
+          "abilityName": "Vortemis the All-Seeing",
           "effect": "While this unit’s **Vortemis the All-seeing** is on the battlefield, it has WIZARD (1)."
         }
       ],
@@ -2273,8 +2526,8 @@
         "Arcanite"
       ],
       "art": "/heroes/eyes-of-the-nine.avif",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "burning-chariot-of-tzeentch",
@@ -2327,7 +2580,8 @@
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Fiery Death from Above Declare",
+          "abilityName": "Fiery Death from Above",
+          "declare": "If this unit charged this turn, pick a visible enemy unit within 1\" of it to be the target.",
           "effect": "Effect: Roll a D3. On a 1, gain 1 **fate point**. On a 2+: Inflict an amount of mortal damage on the target equal to the roll.This unit can immediately use a RETREAT ability as if it were your movement phase. No mortal damage is inflicted on this unit by that RETREAT ability."
         }
       ],
@@ -2343,6 +2597,82 @@
       "canBeReinforced": false
     },
     {
+      "id": "pyrofane-great-cannon",
+      "name": "Pyrofane Great Cannon",
+      "points": 130,
+      "move": "3\"",
+      "health": 8,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "90mm",
+      "rangeWeapons": [
+        {
+          "name": "Great Cannon: Grapeshot",
+          "rng": "12\"",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Wyrdflame"
+          ]
+        },
+        {
+          "name": "Great Cannon: Cannonball",
+          "rng": "24\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": "D3+2",
+          "abilities": [
+            "Wyrdflame"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Crew's Tools and Sidearms",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Shot and Shell",
+          "effect": "Each time this unit uses a SHOOT ability, if it is in a fortified position, pick either the **Cannonball** or **Grapeshot** weapon characteristics for all the attacks it makes with its **Great Cannon**. If it is not in a fortified position, use the **Grapeshot** weapon characteristics."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Fortify Position",
+          "effect": "This unit establishes a fortified position and remains in a fortified position until it either uses a MOVE ability or is removed from the battlefield. While this unit is in a fortified position, subtract 1 from the Rend characteristic of weapons used for attacks that target this unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Fortify Position",
+          "effect": "This unit establishes a fortified position and remains in a fortified position until it either uses a MOVE ability or is removed from the battlefield. While this unit is in a fortified position, subtract 1 from the Rend characteristic of weapons used for attacks that target this unit."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Chaos",
+        "Disciples Of Tzeentch",
+        "Pyrofane",
+        "Arcanite",
+        "Human"
+      ],
+      "art": "/heroes/ironweld-great-cannon.jpg"
+    },
+    {
       "id": "argent-shard",
       "name": "Argent Shard",
       "points": 0,
@@ -2356,13 +2686,13 @@
         {
           "header": "Once Per Turn (Army), Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Magical Focus Effect",
+          "abilityName": "Magical Focus",
           "effect": "The next time a friendly DISCIPLES OF TZEENTCH unit uses a SPELL ability this phase, when picking targets for that spell, you can measure range and visibility from this terrain feature instead of from the caster, and your opponent can measure range and visibility to this terrain feature instead of to the caster for the purposes of the ‘Unbind’ ability."
         },
         {
           "header": "Once Per Turn (Army), Any Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Sorcerous Duplication Effect",
+          "abilityName": "Sorcerous Duplication",
           "effect": "Pick 1 of the following effects: If there is only 1 friendly **Argent Shard** on the battlefield, set up another **Argent Shard** wholly within 12\" of this terrain feature, more than 1\" from all other terrain features, more than 3\" from all objectives and more than 9\" from all enemy units.Remove this terrain feature from the battlefield and set it up again on the battlefield more than 1\" from all other terrain features, more than 3\" from all objectives and more than 9\" from all enemy units."
         }
       ],
@@ -2386,7 +2716,8 @@
         {
           "header": "Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Radiant Transmogrification Declare",
+          "abilityName": "Radiant Transmogrification",
+          "declare": "This MANIFESTATION must use this ability in each hero phase. Pick each unit (friendly and enemy) within 9\" of this MANIFESTATION to be the targets.",
           "effect": "Roll 2 dice, pick either result, then apply the corresponding effect for the rest of the turn: **1:** No effect. **2-3:** **Heal (D3)** each friendly DISCIPLES OF TZEENTCH target. Inflict D3 mortal damage on each enemy target. **4:** Friendly DISCIPLES OF TZEENTCH targets can use CHARGE abilities even if they used a RUN ability in the same turn. Enemy targets cannot use RUN abilities. **5:** Add 1 to hit rolls for attacks made by friendly DISCIPLES OF TZEENTCH targets. Subtract 1 from hit rolls for attacks made by enemy targets. **6:** Add 1 to wound rolls for attacks made by friendly DISCIPLES OF TZEENTCH targets. Subtract 1 from wound rolls for attacks made by enemy targets."
         }
       ],
@@ -2424,7 +2755,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Jaws of Fate Effect",
+          "abilityName": "Jaws of Fate",
           "effect": "Add 2 to the Attacks characteristic of this unit’s **Snapping Jaws** for each **fate point** you have."
         }
       ],
@@ -2459,7 +2790,8 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Compendium of Dark Knowledge Declare",
+          "abilityName": "Compendium of Dark Knowledge",
+          "declare": "Pick a visible friendly DISCIPLES OF TZEENTCH WIZARD within 3\" of this MANIFESTATION to be the target.",
           "effect": "The target can immediately use a SPELL ability from the Lore of Change or the Lore of Fate. **Designer’s Note:** That spell does not count towards the number of SPELL or BANISH abilities the target can use this phase."
         }
       ],
@@ -2480,7 +2812,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "The Piper’s Infectious Melodies Effect",
+          "abilityName": "The Piper’s Infectious Melodies",
           "effect": "While a **Beast of Nurgle** in this Regiment of Renown is within 3\" of this Regiment of Renown’s **Sloppity Bilepiper**, it can use the 'Attention Seekers' ability even if the other **Beast of Nurgle** in this Regiment of Renown has already used it this turn."
         }
       ],
@@ -2495,13 +2827,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Godmarked Legion Effect",
+          "abilityName": "Godmarked Legion",
           "effect": "The unit in this Regiment of Renown gains the ‘Gifts of Chaos’ ability and one of the following faction keywords that matches your army’s faction: BLADES OF KHORNEDISCIPLES OF TZEENTCHMAGGOTKIN OF NURGLEHEDONITES OF SLAANESH"
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Gifts of Chaos Effect",
+          "abilityName": "Gifts of Chaos",
           "effect": "If this unit has the BLADES OF KHORNE keyword, add 1 to the Attacks characteristic of its **Hellforged Weapons** and its **Hellforged Weapons** have the Blood-Hungry weapon ability.If this unit has the DISCIPLES OF TZEENTCH keyword, it has WIZARD (1).If this unit has the MAGGOTKIN OF NURGLE keyword, it has WARD (5+).If this unit has the HEDONITES OF SLAANESH keyword, add 1 run rolls and charge rolls for it."
         }
       ],
@@ -2516,19 +2848,20 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Fickle Motives Effect",
+          "abilityName": "Fickle Motives",
           "effect": "Add 1 to the Attacks characteristic of melee weapons used by friendly KRITTOK’S CLAWPACK units while you have more victory points than your opponent. Subtract 3 from the control scores of friendly KRITTOK’S CLAWPACK units while you have fewer victory points than your opponent."
         },
         {
           "header": "Once Per Turn (Army), Enemy Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Always Three Clawsteps Ahead Declare",
+          "abilityName": "Always Three Clawsteps Ahead",
+          "declare": "Pick a friendly KRITTOK’S CLAWPACK unit that is not in combat to use this ability.",
           "effect": "That unit can use the ’Normal Move’ ability as if it were your movement phase."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Skryre Payloads Effect",
+          "abilityName": "Skryre Payloads",
           "effect": "Friendly KRITTOK’S CLAWPACK **Doom-Flayers** units have WARD (5+) while they are within the combat range of a friendly KRITTOK’S CLAWPACK **Stormvermin** unit."
         }
       ],
@@ -2543,7 +2876,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Ironclad Despoilers Effect",
+          "abilityName": "Ironclad Despoilers",
           "effect": "Add 1 to save rolls for units in this Regiment of Renown while they are contesting an objective you control. Add 1 to wound rolls for units in this Regiment of Renown while they are contesting an objective you do not control."
         }
       ],
@@ -2558,19 +2891,21 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Shake the Earth Declare",
+          "abilityName": "Shake the Earth",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, double the amount of mortal damage inflicted.Subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Shake the Earth Declare",
+          "abilityName": "Shake the Earth",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, double the amount of mortal damage inflicted.Subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**timberrrrr!** Effect",
+          "abilityName": "Timberrrrr!",
           "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
         }
       ],
@@ -2585,13 +2920,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Fog of Despair Effect",
+          "abilityName": "Fog of Despair",
           "effect": "Subtract 1 from hit rolls for attacks that target units in this Regiment of Renown while they are wholly within 9\" of the **Harbinger of Decay** in this Regiment of Renown."
         },
         {
           "header": "Once Per Turn (Army), Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Nauseating Convalescence Effect",
+          "abilityName": "Nauseating Convalescence",
           "effect": "**Heal (1)** each unit in this Regiment of Renown."
         }
       ],
@@ -2606,19 +2941,22 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Dirge of Desolation Declare",
+          "abilityName": "Dirge of Desolation",
+          "declare": "Pick the **Ashen Elder** in this Regiment of Renown to chant this prayer, pick a terrain feature on the battlefield to be the target, then make a chanting roll of D6.",
           "effect": "Roll a D3 for each enemy unit contesting the target. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If the chanting roll was 12+, you can pick another terrain feature to be a second target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Dirge of Desolation Declare",
+          "abilityName": "Dirge of Desolation",
+          "declare": "Pick the **Ashen Elder** in this Regiment of Renown to chant this prayer, pick a terrain feature on the battlefield to be the target, then make a chanting roll of D6.",
           "effect": "Roll a D3 for each enemy unit contesting the target. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If the chanting roll was 12+, you can pick another terrain feature to be a second target."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "All-Consuming Search Declare",
+          "abilityName": "All-Consuming Search",
+          "declare": "Pick the **Ashen Elder** in this Regiment of Renown to use this ability. Then, pick an objective or Place of Power that they are contesting and that has not been picked to be the target of this ability this battle to be the target.",
           "effect": "Roll 6 dice. For each 5+, give this unit 1 ritual point."
         }
       ],
@@ -2633,19 +2971,22 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Reinforce Daemonsteel Declare",
+          "abilityName": "Reinforce Daemonsteel",
+          "declare": "Pick the **Daemonsmith** in this Regiment of Renown to cast this spell, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, ignore the first damage point allocated to each friendly HELSMITHS OF HASHUT unit in each phase while they are wholly within 12\" of the caster."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Reinforce Daemonsteel Declare",
+          "abilityName": "Reinforce Daemonsteel",
+          "declare": "Pick the **Daemonsmith** in this Regiment of Renown to cast this spell, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, ignore the first damage point allocated to each friendly HELSMITHS OF HASHUT unit in each phase while they are wholly within 12\" of the caster."
         },
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Display of Total Power Declare",
+          "abilityName": "Display of Total Power",
+          "declare": "If neither WAR MACHINE unit in this Regiment of Renown used any SHOOT abilities this turn, pick an enemy unit to be the target.",
           "effect": "For the rest of the turn: While that enemy unit is on the battlefield, the WAR MACHINE units in this Regiment of Renown can only pick that enemy unit to be the target of their shooting attacks.Each of those WAR MACHINE units counts as if it had 3 **daemonic power points**. The first time you use this ability, you can use it without any command points being spent."
         }
       ],
@@ -2660,7 +3001,8 @@
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Hatred for All Declare",
+          "abilityName": "Hatred for All",
+          "declare": "You must use this ability if this unit is not in combat and there are any other visible friendly units within this unit’s combat range. You must pick 1 of those friendly units to be the target.",
           "effect": "Resolve combat attacks for this unit against the target."
         }
       ],
@@ -2675,19 +3017,20 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Blighted Growth Effect",
+          "abilityName": "Blighted Growth",
           "effect": "Set up this Regiment of Renown’s **Feculent Gnarlmaw** wholly within friendly territory and more than 3\" from all objectives and other terrain features. After you have done so, it has been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Blighted Growth Effect",
+          "abilityName": "Blighted Growth",
           "effect": "Set up this Regiment of Renown’s **Feculent Gnarlmaw** wholly within friendly territory and more than 3\" from all objectives and other terrain features. After you have done so, it has been deployed."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Multitudinous Diseases Declare",
+          "abilityName": "Multitudinous Diseases",
+          "declare": "If this Regiment of Renown’s Plaguebearer’s unit is wholly within 12\" of this Regiment of Renown’s **Feculent Gnarlmaw**, pick that Plaguebearers unit to be the target.",
           "effect": "**Heal (1)** the target. If the target is contesting an objective, you can also return 1 slain model to the target unit."
         }
       ],
@@ -2702,19 +3045,22 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Frenzied Violence Declare",
+          "abilityName": "Frenzied Violence",
+          "declare": "Pick the **Slaughterpriest** in this Regiment of Renown to chant this prayer, pick a visible unit in this Regiment of Renown wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Until the start of your next turn, the target unit has WARD (5+) while every model in that unit is wholly within the combat range of an enemy unit. If the chanting roll was 10+, you can pick another eligible unit to be a second target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Frenzied Violence Declare",
+          "abilityName": "Frenzied Violence",
+          "declare": "Pick the **Slaughterpriest** in this Regiment of Renown to chant this prayer, pick a visible unit in this Regiment of Renown wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Until the start of your next turn, the target unit has WARD (5+) while every model in that unit is wholly within the combat range of an enemy unit. If the chanting roll was 10+, you can pick another eligible unit to be a second target."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Glimpse the God Declare",
+          "abilityName": "Glimpse the God",
+          "declare": "Pick each unit in this Regiment of Renown that used a FIGHT ability this turn to be a target.",
           "effect": "If any damage points were allocated to an enemy unit by the target’s combat attacks this turn, that enemy unit was destroyed this turn, and no damage points were allocated to that enemy unit this turn by combat attacks made by a friendly unit that is not in this Regiment of Renown, for the rest of the battle, add 2 to the Attacks characteristic of the target’s **Blood-hungry** weapons."
         }
       ],
@@ -2729,13 +3075,14 @@
         {
           "header": "Once Per Battle (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "**behold My Genius!** Declare",
+          "abilityName": "Behold My Genius!",
+          "declare": "Pick all friendly VOLT-KLAW’S ENGINECOVEN units to be the targets.",
           "effect": "Until the start of your next turn: Add 1 to hit rolls for the targets’ shooting attacks. Add 3\" to the Range characteristic of the targets’ ranged weapons."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**hide-Shelter!** Effect",
+          "abilityName": "Hide-Shelter!",
           "effect": "While a friendly VOLT-KLAW’S ENGINECOVEN INFANTRY unit is within the combat range of a friendly VOLT-KLAW’S ENGINECOVEN Ratling Warpblaster, it is not visible to enemy units more than 13\" away."
         }
       ],
@@ -2750,7 +3097,7 @@
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Favour of the Gods Effect",
+          "abilityName": "Favour of the Gods",
           "effect": "If any enemy HEROES were slain this turn by the **Gunnar Brand** in this Regiment of Renown: **Heal (5)** each unit in this Regiment of Renown.Add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown for the rest of the battle."
         }
       ],
@@ -2765,7 +3112,7 @@
         {
           "header": "Reaction: You declared a FIGHT ability for a unit in this Regiment of Renown",
           "phaseColor": "navy",
-          "abilityName": "Bestial Domination **used by",
+          "abilityName": "Bestial Domination Used By: the Unit Using That Fight Ability.",
           "effect": "Pick a unit in this Regiment of Renown that has not used a FIGHT ability this turn to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
         }
       ],
@@ -2780,13 +3127,14 @@
         {
           "header": "Your Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**go Dat Way!** Declare",
+          "abilityName": "Go Dat Way!",
+          "declare": "Pick the **Dankhold Troggoth** in this Regiment of Renown to be the target if it is within 12\" of the **Loonboss** in this Regiment of Renown.",
           "effect": "For the rest of the turn, the target can still use CHARGE abilities even if it used a RETREAT ability in the same turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Taktikal Cowering Effect",
+          "abilityName": "Taktikal Cowering",
           "effect": "While the **Loonboss** in this Regiment of Renown is within the combat range of the **Dankhold Troggoth** in this Regiment of Renown: That **Loonboss** has WARD (4+).Each time you make a successful ward roll for that **Loonboss**, allocate 1 damage point to that **Dankhold Troggoth** after the damage sequence for that **Loonboss** has been resolved (ward rolls cannot be made for those damage points)."
         }
       ],
@@ -2801,13 +3149,14 @@
         {
           "header": "Once Per Battle, Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "A Deluded Quest Declare",
+          "abilityName": "A Deluded Quest",
+          "declare": "Pick an enemy unit to be the target.",
           "effect": "The target has the ENEMY OF THE EVERCHOSEN keyword."
         },
         {
           "header": "Once Per Battle (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "A Quest Well Done Effect",
+          "abilityName": "A Quest Well Done",
           "effect": "If the enemy ENEMY OF THE EVERCHOSEN unit is destroyed by a unit in this Regiment of Renown, add 10 to the control score of each unit in this Regiment of Renown for the rest of the battle."
         }
       ],
@@ -2822,37 +3171,43 @@
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         }
       ],
@@ -2862,45 +3217,54 @@
   ],
   "battleTraits": [
     {
-      "name": "Eldritch Illusions Declare",
+      "name": "Eldritch Illusions",
       "header": "Once Per Battle (Army), Deployment Phase",
       "phaseColor": "green",
+      "flavor": "The Disciples of Tzeentch delight in spreading confusion amongst their foes with cunningly woven glamours.",
+      "declare": "Pick up to 3 friendly non-MONSTER DISCIPLES OF TZEENTCH units on the battlefield to be the targets.",
       "effect": "Remove the targets from the battlefield and set them up in reserve **masked by illusion**. Friendly units that are **masked by illusion** are destroyed at the end of the fifth battle round and not at the start of the fourth battle round."
     },
     {
-      "name": "Smoke and Mirrors Declare",
+      "name": "Smoke and Mirrors",
       "header": "Once Per Turn (Army), Any Hero Phase",
       "phaseColor": "amber",
+      "flavor": "With sudden and terrible clarity, Tzeentch’s foes realise they have been fighting the wrong enemy all along.",
+      "declare": "Pick a friendly non-MONSTER DISCIPLES OF TZEENTCH unit that was not set up this turn and was not set up using this ability in the previous turn to be the target, then pick a friendly unit that is **masked by illusion** to be the substitute.",
       "effect": "Set up the substitute wholly within 6\" of the target and not in combat. Then, remove the target from the battlefield and set it up in reserve **masked by illusion**."
     },
     {
-      "name": "Silver Simulacrum Effect",
+      "name": "Silver Simulacrum",
       "header": "Once Per Battle (Army), Deployment Phase",
       "phaseColor": "green",
+      "flavor": "Like some amorphous organism, an Argent Shard splits in two to double its arcane potency.",
       "effect": "If there is a friendly Argent Shard on the battlefield, you can set up 1 additional **Argent Shard** on the battlefield. It must be set up wholly within friendly territory and more than 3\" from all objectives and other terrain features. **Designer’s Note:** The original Argent Shard is set up in Step 1 of the deployment phase using the ‘Deploy Faction Terrain’ ability. This ability allows you to set up a second such terrain feature and is used in Step 3 of the deployment phase, after armies have been deployed."
     },
     {
-      "name": "All Part of the Plan Effect",
+      "name": "All Part of the Plan",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "Tzeentch is all-seeing and all-knowing, and even setbacks may ultimately serve his destined ends.",
       "effect": "You start the battle with 0 **fate points**. Gain 1 **fate point** each time: You lose the priority roll.A spell cast by a friendly DISCIPLES OF TZEENTCH unit is unbound.A friendly DISCIPLES OF TZEENTCH unit miscasts a spell.Your opponent gains control of an objective that you controlled at the start of the turn.A friendly **Argent Shard** is **demolished**."
     },
     {
-      "name": "Destined to Serve Effect",
+      "name": "Destined to Serve",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "Those chosen by the Change God are not permitted to fall until they have served their fated purpose.",
       "effect": "Before allocating damage points to a friendly DISCIPLES OF TZEENTCH unit, you can spend any number of **fate points**. For each **fate point** you spend, remove 1 damage point in that unit’s damage pool."
     },
     {
-      "name": "Destined Arcana **used by",
+      "name": "Destined Arcana",
       "header": "Reaction: You declared a SPELL ability for a DISCIPLES OF TZEENTCH unit",
       "phaseColor": "navy",
+      "flavor": "Tzeentch imbues the spell with a fraction of his limitless arcane might.",
       "effect": "Spend any number of **fate points**. For each **fate point** you spend, add 1 to the casting roll for that spell."
     },
     {
-      "name": "Destined for Battle **used by",
+      "name": "Destined for Battle",
       "header": "Reaction: You declared a CHARGE ability for a DISCIPLES OF TZEENTCH unit in your turn",
       "phaseColor": "navy",
+      "flavor": "Hand-to-hand combat is a crude pursuit, but it has its uses.",
       "effect": "Spend any number of **fate points**. For each fate point you spend, add 1 to the charge roll for that CHARGE ability."
     }
   ],
@@ -2909,22 +3273,30 @@
       "name": "Champions of Destiny",
       "items": [
         {
-          "name": "Silver Summoner Declare",
+          "name": "Silver Summoner",
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) more than 9\" from all enemy units and wholly within 12\" of a friendly **Argent Shard** that is visible to this unit."
+          "flavor": "This hero can channel an Argent Shard’s eldritch power to create uncanny simulacra of fallen warriors.",
+          "declare": "Pick a friendly non-WARFLOCK ARCANITE unit that has been destroyed to be the target.",
+          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) more than 9\" from all enemy units and wholly within 12\" of a friendly **Argent Shard** that is visible to this unit.",
+          "points": 0
         },
         {
-          "name": "Grand Illusionist Effect",
+          "name": "Grand Illusionist",
           "header": "Any Hero Phase",
           "phaseColor": "amber",
-          "effect": "If this unit was set up this turn, it can move D3\". That move cannot pass through or end within the combat range of an enemy unit."
+          "flavor": "This hero is a supreme mountebank, able to fabricate convincing illusions that allow them to slip away undetected.",
+          "effect": "If this unit was set up this turn, it can move D3\". That move cannot pass through or end within the combat range of an enemy unit.",
+          "points": 0
         },
         {
-          "name": "Devolving Aura Declare",
+          "name": "Devolving Aura",
           "header": "Any Hero Phase",
           "phaseColor": "amber",
-          "effect": "Roll a dice. Add 1 to the roll if any damage points were allocated to the target this phase. On a 3+, the target has a maximum control score of 1 until the start of your next turn."
+          "flavor": "Enemies that stray close to this hero are stricken by hideous malformations.",
+          "declare": "Pick a visible enemy unit within 12\" of this unit to be the target.",
+          "effect": "Roll a dice. Add 1 to the roll if any damage points were allocated to the target this phase. On a 3+, the target has a maximum control score of 1 until the start of your next turn.",
+          "points": 0
         }
       ]
     }
@@ -2934,22 +3306,28 @@
       "name": "Fated Artefacts",
       "items": [
         {
-          "name": "Fate Slicer Effect",
+          "name": "Fate Slicer",
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "effect": "Gain 1 **fate point** if any models were slain by this unit this turn."
+          "flavor": "This curving crystal blade can cut a victim’s soul from the tapestry of fate.",
+          "effect": "Gain 1 **fate point** if any models were slain by this unit this turn.",
+          "points": 10
         },
         {
-          "name": "Cloaked in Wyrdflame Effect",
+          "name": "Cloaked in Wyrdflame",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "Subtract 1 from wound rolls for attacks that target this unit."
+          "flavor": "The bearer is engulfed in a wyrdflame blaze so intense that enemies shrink before it.",
+          "effect": "Subtract 1 from wound rolls for attacks that target this unit.",
+          "points": 0
         },
         {
-          "name": "Kairic Tome Effect",
+          "name": "Kairic Tome",
           "header": "Reaction: You declared a SPELL ability for a DISCIPLES OF TZEENTCH unit wholly within 6\" of this unit",
           "phaseColor": "navy",
-          "effect": "Add 1 to or subtract 1 from the casting roll for that spell. This unit can use this ability more than once per phase but only once per SPELL ability."
+          "flavor": "Said to be penned by the Fateweaver himself, this tome is filled with all manner of eldritch secrets.",
+          "effect": "Add 1 to or subtract 1 from the casting roll for that spell. This unit can use this ability more than once per phase but only once per SPELL ability.",
+          "points": 0
         }
       ]
     },
@@ -2957,21 +3335,26 @@
       "name": "Esoteric Treasures",
       "items": [
         {
-          "name": "Mutating Blade Effect",
+          "name": "Mutating Blade",
           "header": "Deployment Phase",
           "phaseColor": "green",
+          "flavor": "An iridescent flamberge, an axe with nine edges, a lash ending in an eagle’stalon: the form of the bearer’s weapon constantly shifts, making its strikes impossible to predict.",
           "effect": "Pick 1 of this unit’s melee weapons. That weapon’s Attacks characteristic is 2D6 for the rest of the battle."
         },
         {
-          "name": "Arcane Siphon Declare",
+          "name": "Arcane Siphon",
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "This enigmatic device can drain the animating force from nearby magical emanations and transmute it into a shimmering, rejuvenating tonic.",
+          "declare": "Pick a visible MANIFESTATION (friendly or enemy) that was not set up this turn and is within 12\" of this unit to be the target.",
           "effect": "Roll a dice. On a 3+: The target is banished.**Heal (X)** this unit, where X is the target’s Health characteristic."
         },
         {
-          "name": "Spell-Catcher Amulet Declare",
+          "name": "Spell-Catcher Amulet",
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "This amulet, in the shape of an unblinking eye, devours the residual energies of arcane manifestations that have been unravelled, re-imagining them in forms more pleasing to the Changer of the Ways.",
+          "declare": "This unit can use this ability if any enemy MANIFESTATIONS were banished this phase.",
           "effect": "This unit can use a SUMMON ability from the manifestation lore you picked during army composition. That SUMMON ability does not count towards the total number of SPELL or BANISH abilities this unit can use this phase."
         }
       ]
@@ -2983,23 +3366,29 @@
       "points": 0,
       "items": [
         {
-          "name": "Infernal Gateway Declare",
+          "name": "Infernal Gateway",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The sorcerer opens a portal to the Realm of Chaos, pulling enemies to their doom.",
+          "declare": "Pick a friendly DISCIPLES OF TZEENTCH WIZARD to cast this spell, pick a visible enemy unit within 18\" of them that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
           "effect": "Roll either 5 dice or a number of dice equal to the number of **fate points** you have. For each 4+, inflict 1 mortal damage on the target.",
           "spellPoints": 6
         },
         {
-          "name": "Wyrdflame Haze Declare",
+          "name": "Wyrdflame Haze",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The caster causes the smoke from arcane blazes to linger on the battlefield, obscuring those lurking within.",
+          "declare": "Pick a friendly DISCIPLES OF TZEENTCH WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, friendly DISCIPLES OF TEENTCH units are not visible to enemy units more than 12\" from them while those friendly units are wholly within 12\" of a friendly DISCIPLES OF TZEENTCH unit that was set up in the same turn.",
           "spellPoints": 6
         },
         {
-          "name": "Shield of Fate Declare",
+          "name": "Shield of Fate",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "There is little better protection than to be guided by destiny itself and to be defended by the very hand of fate.",
+          "declare": "Pick a friendly DISCIPLES OF TZEENTCH WIZARD to cast this spell, pick a visible friendly DISCIPLES OF TZEENTCH unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: The target has WARD (5+).Subtract 1 from hit rolls for attacks that target that unit.",
           "spellPoints": 7
         }
@@ -3010,23 +3399,29 @@
       "points": 0,
       "items": [
         {
-          "name": "Bolt of Tzeentch Declare",
+          "name": "Bolt of Tzeentch",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "This spell manifests as a prismatic beam of raw magic that tears its victims apart in a display of multispectral colour.",
+          "declare": "Pick a friendly DISCIPLES OF TZEENTCH WIZARD to cast this spell, pick a visible enemy unit within 18\" of them that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
           "effect": "Inflict D3 mortal damage on the target. Subtract 1 from wound rolls for the target’s attacks until the start of your next turn.",
           "spellPoints": 7
         },
         {
-          "name": "Fold Reality Declare",
+          "name": "Fold Reality",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The sorcerer contorts the very fabric of the cosmos, allowing their minions to slip from hither to thither in an eye-blink.",
+          "declare": "Pick a DISCIPLES OF TZEENTCH WIZARD to cast this spell, then you can pick a friendly non-MONSTER DISCIPLES OF TZEENTCH unit wholly within 12\" of the caster to be the target. Then, make a casting roll of 2D6.",
           "effect": "Set the target up in reserve **masked by illusion**. Then, you can pick a friendly unit that is **masked by illusion** and set it up wholly within 12\" of the caster or a friendly **Argent Shard** and more than 9\" from all enemy units. **Designer’s Note:** Both parts of the effect are optional; you can carry out either part or both.",
           "spellPoints": 6
         },
         {
-          "name": "Transformed to Spawn Declare",
+          "name": "Transformed to Spawn",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Tzeentch is the Changer of the Ways; to be in the presence of his minions risks being mutated into a Chaos Spawn.",
+          "declare": "Pick a friendly DISCIPLES OF TZEENTCH WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Inflict D3 mortal damage on the target. If any models are slain by this ability, you can pick a friendly Chaos Spawn of Tzeentch unit that is **masked by illusion** and set it up on the battlefield in combat with the target and not in combat with any other enemy units.",
           "spellPoints": 6
         }
@@ -3040,23 +3435,29 @@
       "points": 0,
       "items": [
         {
-          "name": "Summon Burning Sigil of Tzeentch Declare",
+          "name": "Summon Burning Sigil of Tzeentch",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Brief incantations in the Dark Tongue see these burning symbols of worship spark into reality.",
+          "declare": "If there is not a friendly **Burning Sigil of Tzeentch** on the battlefield, pick a friendly DISCIPLES OF TZEENTCH WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Burning Sigil of Tzeentch** wholly within 18\" of the caster and visible to them.",
           "spellPoints": 6
         },
         {
-          "name": "Summon Daemonic Simulacrum Declare",
+          "name": "Summon Daemonic Simulacrum",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The wizard draws upon their understanding of change-lore to create a temporary portal for this mirage to enter the fray.",
+          "declare": "If there is not a friendly **Daemonic Simulacrum** on the battlefield, pick a friendly DISCIPLES OF TZEENTCH WIZARD To cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Daemonic Simulacrum** wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
           "spellPoints": 7
         },
         {
-          "name": "Summon Tome of Eyes Declare",
+          "name": "Summon Tome of Eyes",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "With a snap of the conjurer’s fingers, the Tome appears at their side from a spark of blue wyrdflame.",
+          "declare": "If there is not a friendly **Tome of Eyes** on the battlefield, pick a friendly DISCIPLES OF TZEENTCH WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Tome of Eyes** wholly within 18\" of the caster, visible to them and more than 9\" from all enemy units.",
           "spellPoints": 5
         }

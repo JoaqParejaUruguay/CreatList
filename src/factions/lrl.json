@@ -6,27 +6,34 @@
       "name": "Aelementiri Conclave",
       "battleTraits": [
         {
-          "name": "World Runes Effect",
+          "name": "World Runes",
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
+          "flavor": "The aelementiri are particularly sensitive to the runes of the core elements that constitute the Hysh-Mhensa, for these sigils represent the natural forces to which they have dedicated their lives.",
           "effect": "Add 1 **Alaithi, Rune of the Mountain** to your **library** for each friendly ALARITH unit on the battlefield. Add 1 **Oreali, Rune of the Wind** to your **library** for each friendly HURAKAN unit on the battlefield. Add 1 **Ydriliqi, Rune of the River** to your **library** for each friendly YDRILAN unit on the battlefield. You can have a maximum of 6 of each type of rune in your **library**."
         },
         {
-          "name": "Depict Rune Declare",
+          "name": "Depict Rune",
           "header": "Once Per Battle Round (Army), Start of Battle Round",
           "phaseColor": "navy",
+          "flavor": "Channelling the power of their temple’s runes, the aelementiri bring their extraordinary powers to bear against the foe.",
+          "declare": "You must use this ability.",
           "effect": "Remove all runes from your **battle scripture**. Then, pick any number of runes to remove from your **library** and depict them on your **battle scripture**. Runes removed from your **library** in this way are removed for the rest of the battle. **Designer’s Note:** Runes are used to activate powerful abilities on your units’ warscrolls."
         },
         {
-          "name": "Entreat Spirits Declare",
+          "name": "Entreat Spirits",
           "header": "Once Per Turn (Army), Your Movement Phase",
           "phaseColor": "gray",
+          "flavor": "Even should an aelementor’s war-form be vanquished, the spirit itself is not so easily undone. Amidst its natural environment, the combined power of multiple runes of the land can call it back to battle, seeing it return to inhabit the sacred armour that was forged for it.",
+          "declare": "You can use this ability if you have 3 or more runes in your library. Pick a friendly non-UNIQUE MONSTER unit that has been destroyed to be the target.",
           "effect": "Remove any 3 runes from your library. Then, set up a replacement unit identical to the target wholly within 6\" of a terrain feature and more than 9\" from all enemy units. Allocate 6 damage points to the replacement unit (ward rolls cannot be made for those damage points)."
         },
         {
-          "name": "The Realms Fight Back Declare",
+          "name": "The Realms Fight Back",
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
+          "flavor": "The spirits of the land itself awaken to aid the Lumineth in their struggle against the powers of ruin.",
+          "declare": "Pick a terrain feature. Then, pick an enemy unit within 6\" of that terrain feature to be the target.",
           "effect": "Roll a D3 and apply the corresponding effect for the rest of the turn. **1.** **Eruption of Earth:** Inflict 3 mortal damage on the target. **2.** **Howling Winds:** Subtract 5 from the target’s control score. **3.** **Flash Flood:** The target has STRIKE-LAST."
         }
       ],
@@ -35,9 +42,10 @@
           "name": "Default",
           "items": [
             {
-              "name": "World-Mage Effect",
+              "name": "World-Mage",
               "header": "Passive",
               "phaseColor": "navy",
+              "flavor": "While they have dedicated themselves to one of the elements, this mage has meditated long on the Hysh-Mhensa as a whole, unlocking truths that allow them to draw power from all aspects of the World Rune.",
               "effect": "Add 1 to casting rolls for this unit for each unique rune depicted on your **battle scripture**."
             }
           ]
@@ -48,9 +56,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Aelementor Focus Declare",
+              "name": "Aelementor Focus",
               "header": "Any Hero Phase",
               "phaseColor": "amber",
+              "flavor": "Whether a shard of igneous rock rendered glittering by the weight of a soaring peak, a simple whistle that plays notes pleasing to mischievous air spirits, or a perfectly smooth pebble crafted by the millennia-long caress of a crystal rapid, this object acts as a more direct channel of communion with the spirits of the land.",
+              "declare": "Pick a terrain feature to be the target.",
               "effect": "Measure the range and visibility of the next SPELL ability used by this unit from the target instead of from this unit."
             }
           ]
@@ -61,9 +71,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Vexing Spirits Declare",
+              "name": "Vexing Spirits",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "Shifting shingle, stinging winds or sudden fog, minor spirits of the land band together to bedevil and harass the foe.",
+              "declare": "Pick a friendly AELEMENTIRI CONCLAVE WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
               "effect": "For the rest of the turn, the target cannot use commands.",
               "spellPoints": 7
             }
@@ -76,9 +88,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Cycle Manifestation Declare",
+              "name": "Cycle Manifestation",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "With a deft gesture, the caster dismisses one manifestation and uses its power to summon another.",
+              "declare": "Pick a friendly AELEMENTIRI CONCLAVE WIZARD to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6. **Sanctum of Amyntok****Hyshian Twinstones****Rune of Petrification**",
               "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Sanctum of Amyntok**, it must instead be set up wholly within 12\" of the caster, more than 3\" from all enemy units, and with its 3 parts touching each other so that they form a ring.",
               "spellPoints": 6
             }
@@ -90,28 +104,44 @@
       "name": "Vanari Paragons",
       "battleTraits": [
         {
-          "name": "Facets of War Effect",
-          "header": "Once Per Battle Round, Start of Battle Round",
-          "phaseColor": "navy",
-          "effect": "You must use this ability at the start of the battle round. Pick 1 FACET OF WAR ability. That FACET OF WAR ability can be used this battle round but the other two cannot."
+          "name": "Rewards of Valour",
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "flavor": "Recognising excellence is a core precept among the ranks of the Vanari. Their finest are often rewarded with powerful heirlooms in recognition of their deeds.",
+          "declare": "Pick a friendly non-UNIQUE VANARI HERO that does not have an artefact of power to be the target.",
+          "effect": "Give the target 1 artefact of power from the ’Vanari Paragons’ Army of Renown rules. **Designer’s Note:** This artefact of power is given to the HERO during the deployment phase, not during army composition."
         },
         {
-          "name": "Shining Company Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "Subtract 1 from hit rolls that target friendly units."
+          "name": "Labour of Control",
+          "header": "Once Per Battle (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "flavor": "As proof of their mastery of battle, the Vanari task themselves with dominating all corners of the battlefield.",
+          "declare": "You can only use this ability if there is at least 1 different friendly unit within 6\" of each battlefield edge.",
+          "effect": "Add 1 to the number of **labours** you have completed. For the rest of the battle, add 2\" to the Move characteristic of friendly LUMINETH REALM-LORDS units."
         },
         {
-          "name": "Power of Hysh Declare",
-          "header": "Once Per Turn (Army), Your Hero Phase",
-          "phaseColor": "amber",
-          "effect": "Roll a dice. On a 2+, until the start of your next turn, attacks made by that unit score critical hits on unmodified hit rolls of 5+."
+          "name": "Labour of Might",
+          "header": "Once Per Battle (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "flavor": "The Vanari vow to vanquish those who threaten the sanctity of the realms.",
+          "declare": "You can only use this ability if 3 or more enemy units have been destroyed this battle.",
+          "effect": "Add 1 to the number of **labours** you have completed. For the rest of the battle, add 1 to wound rolls for combat attacks made by friendly LUMINETH REALM-LORDS units."
         },
         {
-          "name": "Lightning Reactions Effect",
-          "header": "Passive",
-          "phaseColor": "navy",
-          "effect": "When players are alternating picking units to use a FIGHT ability, when it is your turn to pick a unit, you can pick 2 units instead of 1. Resolve the second FIGHT ability immediately after the first."
+          "name": "Labour of Precision",
+          "header": "Once Per Battle (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "flavor": "The Vanari seek to deliver a series of perfect strikes to unravel the cohesion of the foe, eliminating their commanders with precision and decisiveness.",
+          "declare": "You can only use this ability if there are no enemy units with an artefact of power on the battlefield.",
+          "effect": "Add 1 to the number of labours you have completed. For the rest of the battle, add 10 to the control scores of friendly LUMINETH REALM-LORDS units."
+        },
+        {
+          "name": "Blessing of Tyrion",
+          "header": "Once Per Battle (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "flavor": "Those who uphold the Decree Tyrionic and the values of the Lord Phoenix shine with a radiant glory that repels evil.",
+          "declare": "You can only use this ability if you have completed 3 **labours**.",
+          "effect": "For the rest of the battle, friendly LUMINETH REALM-LORDS units have WARD (5+)."
         }
       ],
       "heroicTraits": [
@@ -119,9 +149,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Master Duellist Declare",
+              "name": "Master Duellist",
               "header": "Any Combat Phase",
               "phaseColor": "red",
+              "flavor": "Not only is this warrior a paragon of single combat, landing multiple strikes before their opponent even has a chance to respond, but they have also studied an ancient technique of arcane unforging that robs the foe’s magical artefacts of their power.",
+              "declare": "Pick a visible enemy HERO in combat with this unit to be the target.",
               "effect": "Roll a dice. On a 4+: If the target has an artefact of power, it no longer has that artefact of power.The target has STRIKE-LAST for the rest of the turn."
             }
           ]
@@ -129,130 +161,29 @@
       ],
       "artefactsOfPower": [
         {
-          "name": "The Anvil of Apotheosis",
-          "items": []
-        },
-        {
-          "name": "Step 1 - Set a Destiny Point Limit",
-          "items": []
-        },
-        {
-          "name": "Step 2 - Fill Out The Starting Warscroll",
-          "items": []
-        },
-        {
-          "name": "Step 3 - Pick an Archetype",
-          "items": []
-        },
-        {
-          "name": "Step 4 - Pick Your Hero's Origin And/Or Flaw",
-          "items": []
-        },
-        {
-          "name": "Origins",
+          "name": "Default",
           "items": [
             {
-              "name": "Elemental Focus Effect",
-              "header": "Once Per Battle, Reaction: You declared the ‘Depict Rune’ ability -2DP",
-              "phaseColor": "navy",
-              "effect": "If this unit is ALARITH, replace each rune on your **battle scripture** with **Alaithi,**** Rune of the Mountain**. If this unit is HURAKAN, replace each rune on your **battle scripture** with **Oreali,**** Rune of the Wind**. If this unit is YDRILAN, replace each rune on your **battle scripture** with **Ydriliqi,**** Rune of the River**. If this unit is SCINARI or VANARI, pick 1 of the runes above and replace each rune on your **battle scripture** with that rune."
-            },
-            {
-              "name": "Defensive Exemplar Effect",
-              "header": "Any Combat Phase -2DP",
-              "phaseColor": "red",
-              "effect": "For the rest of the turn: This unit has STRIKE-LAST.If the unmodified hit roll for an attack that targets this unit is 1-4, the attack fails and the attack sequence ends."
-            },
-            {
-              "name": "Magical Aptitude Effect",
-              "header": "Passive -4DP",
-              "phaseColor": "navy",
-              "effect": "Add 1 to casting rolls for this unit."
-            },
-            {
-              "name": "Wealth of the Land Effect",
-              "header": "Once Per Battle, Your Hero Phase -4DP",
-              "phaseColor": "amber",
-              "effect": "Add 1 to this unit’s power level for the rest of the phase."
-            }
-          ]
-        },
-        {
-          "name": "Flaws",
-          "items": [
-            {
-              "name": "Intransigent Pride Effect",
-              "header": "Passive +2DP",
-              "phaseColor": "navy",
-              "effect": "This unit cannot use RETREAT abilities."
-            },
-            {
-              "name": "Arcane Sensitivity Effect",
-              "header": "Passive +2DP",
-              "phaseColor": "navy",
-              "effect": "Unmodified casting rolls for friendly LUMINETH REALM-LORDS units wholly within 12\" of this unit that contain 2 or more rolls of 1 or 2 are miscast. This unit cannot end a move within 5\" of a MANIFESTATION."
-            },
-            {
-              "name": "Aloof Effect",
-              "header": "Passive +4DP",
-              "phaseColor": "navy",
-              "effect": "Roll a dice each time you declare a command for another friendly unit within 6\" of this unit. On a 4+, unless you spend 1 additional command point to use that command, the command has no effect, it still counts as having been used and the command points spent to use the command are still lost."
-            },
-            {
-              "name": "Flighty Effect",
-              "header": "Passive +6DP",
-              "phaseColor": "navy",
-              "effect": "Other friendly units cannot use the ‘Redeploy’ command while this unit is within 9\" of any enemy units."
-            }
-          ]
-        },
-        {
-          "name": "Step 5 - Pick a Battle Mount or Aelementor Type",
-          "items": []
-        },
-        {
-          "name": "Step 6 - Pick any Battle Mount or Aelementor Upgrades",
-          "items": [
-            {
-              "name": "Momentous Charge Declare",
-              "header": "Any Charge Phase",
-              "phaseColor": "orange",
-              "effect": "Roll a number of dice equal to the unmodified charge roll. For each 4+, inflict 1 mortal damage on the target."
-            },
-            {
-              "name": "Blasted by the Elements Declare",
-              "header": "Any Combat Phase",
-              "phaseColor": "red",
-              "effect": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn."
-            },
-            {
-              "name": "Realms Manifest Effect",
-              "header": "Deployment Phase",
-              "phaseColor": "green",
-              "effect": "Pick 1 of the following runes: **Ydriliqi,**** Rune of the River****Alaithi,**** Rune of the Mountain****Oreali,**** Rune of the Wind** For the rest of the battle, while a visible friendly unit is wholly within 12\" of this unit: You are treated as having 1 additional instance of that rune depicted on your **battle scripture** for the purposes of the abilities on that unit’s warscroll.If that unit is picked to be a target of the ‘Depict Rune’ ability, you can apply the enhanced effects of that ability to that unit as if you had an instance of that rune depicted on your **battle scripture**."
-            }
-          ]
-        },
-        {
-          "name": "Step 7 - Pick any Other Upgrades",
-          "items": [
-            {
-              "name": "Magical Form Effect",
-              "header": "Passive",
-              "phaseColor": "navy",
-              "effect": "Ignore modifiers to save rolls for this unit (positive and negative)."
-            },
-            {
-              "name": "One with the Realms Effect",
-              "header": "Once Per Battle, Your Movement Phase",
+              "name": "Swiftfeather Talisman",
+              "header": "Your Movement Phase",
               "phaseColor": "gray",
-              "effect": "Remove this unit from the battlefield and set it up again anywhere on the battlefield more than 9\" from all enemy units."
+              "flavor": "This delicate talisman, in the form of a feather engraved with the rune Senlui, can instil sudden swiftness and lightness of step in the bearer or their chosen companions.",
+              "declare": "Pick a friendly LUMINETH REALM-LORDS unit wholly within 12\" of this unit to be the target.",
+              "effect": "Add 2\" to the target’s Move characteristic for the rest of the turn."
             },
             {
-              "name": "Arcane Mastery Effect",
+              "name": "Nullstone Beads",
               "header": "Passive",
               "phaseColor": "navy",
-              "effect": "Add 1 to casting rolls and banishment rolls for this unit."
+              "flavor": "These beads, each graven with the rune Danoi, are cold to the touch, and the owner risks drifting into a deep slumber should they wear them for too long. However, they possess powerful anti-magic properties and can cause enemy spells to wither and dissipate when brandished with purpose.",
+              "effect": "This unit can use the ‘Unbind’ ability as if it had WIZARD (1)."
+            },
+            {
+              "name": "Phoenix Blade",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "flavor": "This blade is imbued with a portion of the Lord Phoenix’s incandescent power; those who feel its bite have the potential to suddenly ignite in purifying flames.",
+              "effect": "This unit’s combat attacks score critical hits on unmodified hit rolls of 5+."
             }
           ]
         }
@@ -276,11 +207,11 @@
       "meleeWeapons": [
         {
           "name": "Daemonbane",
-          "atk": "2+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 2,
+          "hit": "2+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Anti-DAEMON (+1 Rend)",
             "Charge (+1 Damage)"
@@ -288,11 +219,11 @@
         },
         {
           "name": "Lyrior’s Sword",
-          "atk": "2+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 5,
+          "hit": "2+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Charge (+1 Damage)",
             "Crit (Mortal)"
@@ -300,11 +231,11 @@
         },
         {
           "name": "Farael’s Horns and Claws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Companion"
           ]
@@ -314,19 +245,21 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Champion of the Lord Phoenix Effect",
+          "abilityName": "Champion of the Lord Phoenix",
           "effect": "While a visible friendly VANARI unit is wholly within 12\" of this unit: You are treated as having 1 additional instance of **Varinor,**** Rune of Strength** depicted on your **battle scripture** for the purposes of the abilities on that unit’s warscroll.If that unit is picked to be a target of the ‘Depict Rune’ ability, you can apply the enhanced effects of that ability to that unit as if you had an instance of **Varinor, Rune of Strength** depicted on your **battle scripture**."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Focused Fury Declare",
+          "abilityName": "Focused Fury",
+          "declare": "Make a casting roll of 2D6. Add 2 to the roll if this unit is in combat.",
           "effect": "This unit has STRIKE-FIRST for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Focused Fury Declare",
+          "abilityName": "Focused Fury",
+          "declare": "Make a casting roll of 2D6. Add 2 to the roll if this unit is in combat.",
           "effect": "This unit has STRIKE-FIRST for the rest of the turn."
         }
       ],
@@ -360,22 +293,22 @@
       "meleeWeapons": [
         {
           "name": "Regent’s Sword",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (Mortal)"
           ]
         },
         {
           "name": "Lightcourser’s Horns and Claws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Companion"
           ]
@@ -385,13 +318,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Lead the Charge Effect",
+          "abilityName": "Lead the Charge",
           "effect": "You can re-roll charge rolls for friendly LUMINETH REALM-LORDS units while they are wholly within 6\" of this unit."
         },
         {
           "header": "Once Per Battle, Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Purest Aetherquartz Effect",
+          "abilityName": "Purest Aetherquartz",
           "effect": "For the rest of the turn, add 1 to hit rolls for this unit’s attacks and subtract 1 from hit rolls for attacks that target this unit."
         }
       ],
@@ -424,30 +357,33 @@
       "meleeWeapons": [
         {
           "name": "Staff of the High Peaks",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": ""
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Strength of Stone Declare",
+          "abilityName": "Strength of Stone",
+          "declare": "Pick a visible friendly **Alarith Stoneguard** unit wholly within 12\" of this unit to be the target.",
           "effect": "For the rest of the turn: Add 1 to the Rend characteristic of the target’s melee weapons.The target cannot make pile-in moves."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Raise the Earth Declare",
+          "abilityName": "Raise the Earth",
+          "declare": "Pick an objective within 18\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, each time a non-FLY unit (friendly or enemy) that is contesting the target objective uses a MOVE ability, inflict D6 mortal damage on that unit after that ability has been resolved."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Raise the Earth Declare",
+          "abilityName": "Raise the Earth",
+          "declare": "Pick an objective within 18\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, each time a non-FLY unit (friendly or enemy) that is contesting the target objective uses a MOVE ability, inflict D6 mortal damage on that unit after that ability has been resolved."
         }
       ],
@@ -514,25 +450,29 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Equal Prodigies Declare",
+          "abilityName": "Equal Prodigies",
+          "declare": "Pick whether Ellania will take the lead or Ellathor will take the lead.",
           "effect": "If Ellania takes the lead, until the start of your next turn, add 1 to this unit’s power level and it has WARD (4+). If Ellathor takes the lead, until the start of your next turn, add the current battle round number to the Damage characteristic of Altairi."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Sudden Translocation Declare",
+          "abilityName": "Sudden Translocation",
+          "declare": "This unit can only use this ability if any enemy models were slain this turn by this unit’s combat attacks.",
           "effect": "**Heal (D6)** this unit. Then, remove it from the battlefield and set it up again on the battlefield more than 9\" from all enemy units."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Total Eclipse Declare",
+          "abilityName": "Total Eclipse",
+          "declare": "Make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, the first time an enemy unit within 18\" of this unit uses a command, unless your opponent spends 1 additional command point, the command has no effect, it still counts as having been used and the command points spent to use the command are still lost."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Total Eclipse Declare",
+          "abilityName": "Total Eclipse",
+          "declare": "Make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, the first time an enemy unit within 18\" of this unit uses a command, unless your opponent spends 1 additional command point, the command has no effect, it still counts as having been used and the command points spent to use the command are still lost."
         }
       ],
@@ -593,19 +533,22 @@
         {
           "header": "Once Per Battle (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Windleap Declare",
+          "abilityName": "Windleap",
+          "declare": "Pick up to 3 friendly HURAKAN unit wholly within 12\" of this unit to be the targets.",
           "effect": "For the rest of the turn, each target can use a RUN ability and still use SHOOT and/or CHARGE abilities later in the turn."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Transporting Vortex Declare",
+          "abilityName": "Transporting Vortex",
+          "declare": "Pick a visible friendly LUMINETH REALM-LORDS unit wholly within 12\" of this unit and not in combat to be the target, then make a casting roll of 2D6.",
           "effect": "Remove the target from the battlefield and set it up again on the battlefield more than 9\" from all enemy units."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Transporting Vortex Declare",
+          "abilityName": "Transporting Vortex",
+          "declare": "Pick a visible friendly LUMINETH REALM-LORDS unit wholly within 12\" of this unit and not in combat to be the target, then make a casting roll of 2D6.",
           "effect": "Remove the target from the battlefield and set it up again on the battlefield more than 9\" from all enemy units."
         }
       ],
@@ -640,18 +583,18 @@
       "meleeWeapons": [
         {
           "name": "Calligrave Blade",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
         }
       ],
       "abilities": [
         {
           "header": "Once Per Battle (Army), Reaction: You declared the ‘Depict Rune’ ability",
           "phaseColor": "navy",
-          "abilityName": "Realmscribe Effect",
+          "abilityName": "Realmscribe",
           "effect": "Replace 1 instance of a rune on your **battle scripture** with 1 of the following: **Varinor,**** Rune of Strength****Ydriliqi,**** Rune of the River****Alaithi,**** Rune of the Mountain****Oreali,**** Rune of the Wind**"
         }
       ],
@@ -685,18 +628,19 @@
       "meleeWeapons": [
         {
           "name": "Despairing Touch",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "-",
-          "rnd": "D3",
-          "dmg": ""
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Darkness of the Soul Declare",
+          "abilityName": "Darkness of the Soul",
+          "declare": "Pick a visible enemy unit within 18\" of this unit to be the target.",
           "effect": "Roll a dice. On a 3+, the target cannot use commands until the start of your next turn."
         }
       ],
@@ -755,19 +699,21 @@
         {
           "header": "Once Per Turn (Army), Reaction: You declared an UNLIMITED SPELL ability for this unit",
           "phaseColor": "navy",
-          "abilityName": "Rune of Enthlai Effect",
+          "abilityName": "Rune of Enthlai",
           "effect": "If that spell is successfully cast, roll a dice. On a 4+, after resolving the effect of that spell, this unit can immediately cast that spell a second time using the same casting roll. Do not count the second spell towards the number of SPELL abilities this unit can use this turn."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Clarity of Thought Declare",
+          "abilityName": "Clarity of Thought",
+          "declare": "Pick a visible friendly LUMINETH REALM-LORDS INFANTRY unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, attacks that target that friendly unit cannot score critical hits (treat them as regular hits instead)."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Clarity of Thought Declare",
+          "abilityName": "Clarity of Thought",
+          "declare": "Pick a visible friendly LUMINETH REALM-LORDS INFANTRY unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, attacks that target that friendly unit cannot score critical hits (treat them as regular hits instead)."
         }
       ],
@@ -829,13 +775,14 @@
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Independent Operative Effect",
+          "abilityName": "Independent Operative",
           "effect": "Remove this unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy units."
         },
         {
           "header": "Once Per Battle (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Arcane Discovery Declare",
+          "abilityName": "Arcane Discovery",
+          "declare": "Pick a non-FACTION TERRAIN terrain feature within 3\" of this unit to be the target.",
           "effect": "For the rest of the battle, add 1 to casting rolls for units (friendly and enemy) while they are within 3\" of the target."
         }
       ],
@@ -909,13 +856,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Supreme Swordmaster Effect",
+          "abilityName": "Supreme Swordmaster",
           "effect": "Ignore negative modifiers to hit rolls and wound rolls for this unit’s attacks."
         },
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Valorous Intervention Declare",
+          "abilityName": "Valorous Intervention",
+          "declare": "This unit cannot use this ability if it is in combat. Pick a friendly LUMINETH REALM-LORDS unit that is in combat to be the target.",
           "effect": "Remove this unit from the battlefield and set it up again within 1\" of the target and in combat."
         }
       ],
@@ -948,11 +896,11 @@
       "meleeWeapons": [
         {
           "name": "Bannerblade’s Sword",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -962,7 +910,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "World Banner Effect",
+          "abilityName": "World Banner",
           "effect": "While a visible friendly LUMINETH REALM-LORDS unit is wholly within 12\" of this unit, it can use the ‘Rally’ command even if it is in combat."
         }
       ],
@@ -993,11 +941,11 @@
       "meleeWeapons": [
         {
           "name": "Regent’s Sword",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -1007,13 +955,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Shining Example Effect",
+          "abilityName": "Shining Example",
           "effect": "Each time a friendly LUMINETH REALM-LORDS unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Wall of Blades Declare",
+          "abilityName": "Wall of Blades",
+          "declare": "Pick a friendly **Vanari Auralan Wardens** unit wholly within 12\" of this unit to be the wall of blades. Then, pick an enemy unit in combat with the wall of blades to be the target.",
           "effect": "Roll a dice for each model in the wall of blades that is within 3\" of the target. For each 5+, inflict 1 mortal damage on the target."
         }
       ],
@@ -1082,13 +1031,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Supreme Swordmaster Effect",
+          "abilityName": "Supreme Swordmaster",
           "effect": "Ignore negative modifiers to hit rolls and wound rolls for this unit’s attacks. In addition, ignore negative modifiers to the characteristics of this unit’s melee weapons."
         },
         {
           "header": "Reaction: Passive",
           "phaseColor": "navy",
-          "abilityName": "Eternal Light Effect",
+          "abilityName": "Eternal Light",
           "effect": "If this unit is destroyed and if a friendly LUMINETH REALMLORDS WIZARD successfully casts a SUMMON spell, instead of resolving the effect of that SUMMON spell, you can set up a replacement unit for this unit more than 9\" from all enemy units and wholly within 12\" of the unit that used that SUMMON spell. This ability is still in effect even if this unit is not on the battlefield."
         }
       ],
@@ -1121,11 +1070,11 @@
       "meleeWeapons": [
         {
           "name": "Bannerblade’s Sword",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -1135,7 +1084,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Defend the Banner Effect",
+          "abilityName": "Defend the Banner",
           "effect": "Add 1 to save rolls for friendly VANARI INFANTRY units while they are contesting the same objective as this unit."
         }
       ],
@@ -1202,37 +1151,40 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of **Celennar’s Moonbright Talons** is 3."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Aura of Celennar Effect",
+          "abilityName": "Aura of Celennar",
           "effect": "Add 1 to casting rolls and banishment rolls for friendly LUMINETH REALM-LORDS WIZARDS while they are wholly within 12\" of this unit. In addition, this unit can use Spell abilities from the Lore of Hysh, the Lore of the Awakened Realms and the warscrolls of all friendly LUMINETH REALM-LORDS WIZARDS on the battlefield."
         },
         {
           "header": "Once Per Turn, Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Archmage Effect",
+          "abilityName": "Archmage",
           "effect": "Pick 1 of the following: **Magical Supremacy:** Instead of making a casting roll for the next SPELL ability used by this unit this turn, you can use a value of 12 for the roll that cannot be modified. **Drain Power:** Pick a visible enemy WIZARD or PRIEST within 18\" of this unit to be the target. Subtract 1 from the target’s power level, to a minimum of 0, until the start of your next turn."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "The Light of Truth Declare",
+          "abilityName": "The Light of Truth",
+          "declare": "Pick any number of different visible enemy units within 18\" of this unit to be the targets, then make a casting roll of 2D6.",
           "effect": "Inflict D3 mortal damage on each target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "The Light of Truth Declare",
+          "abilityName": "The Light of Truth",
+          "declare": "Pick any number of different visible enemy units within 18\" of this unit to be the targets, then make a casting roll of 2D6.",
           "effect": "Inflict D3 mortal damage on each target."
         },
         {
           "header": "Once Per Battle (Army), Start of Battle Round",
           "phaseColor": "navy",
-          "abilityName": "Discs of the Aelementiri Declare",
+          "abilityName": "Discs of the Aelementiri",
+          "declare": "You cannot use this ability in the first battle round.",
           "effect": "Depict a rune of your choice on your **battle scripture**. **Designer’s Note:** This allows you to have that rune depicted earlier in the **battle scripture** for the purposes of other abilities. Do not resolve the effect of the ‘Depict Rune’ ability as part of this ability."
         }
       ],
@@ -1293,31 +1245,33 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Firestealer Hammers** is 4."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Call of the Mountains Effect",
+          "abilityName": "Call of the Mountains",
           "effect": "While a visible friendly ALARITH unit is wholly within 12\" of this unit: You are treated as having 1 additional instance of **Alaithi,**** Rune of the Mountain** depicted on your **battle scripture** for the purposes of the abilities on that unit’s warscroll.If that unit is picked to be a target of the ‘Depict Rune’ ability, you can apply the enhanced effects of that ability to that unit as if you had an instance of **Alaithi, Rune of the Mountain** depicted on your **battle scripture**."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "With the Force of a Landslide Effect",
+          "abilityName": "With the Force of a Landslide",
           "effect": "Add 1 to the Attacks characteristic of this unit’s **Firestealer Hammers** for each instance of **Alaithi,**** Rune of the Mountain** depicted on your **battle scripture**."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Unbreakable Bulwark Declare",
+          "abilityName": "Unbreakable Bulwark",
+          "declare": "If this unit did not charge this turn, pick an enemy unit in combat with it to be the target.",
           "effect": "Roll a dice. On a 3+, for the rest of the turn, while that enemy unit is in combat with this unit, all attacks made by models in that enemy unit within this unit’s combat range must target this unit."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Unbreakable Bulwark Declare",
+          "abilityName": "Unbreakable Bulwark",
+          "declare": "If this unit did not charge this turn, pick an enemy unit in combat with it to be the target.",
           "effect": "Roll a dice. On a 3+, for the rest of the turn, while that enemy unit is in combat with this unit, all attacks made by models in that enemy unit within this unit’s combat range must target this unit."
         }
       ],
@@ -1378,31 +1332,33 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Call of the Winds Effect",
+          "abilityName": "Call of the Winds",
           "effect": "While a visible friendly HURAKAN unit is wholly within 12\" of this unit: You are treated as having 1 additional instance of **Oreali,**** Rune of the Wind** depicted on your **battle scripture** for the purposes of the abilities on that unit’s warscroll.If that unit is picked to be a target of the ‘Depict Rune’ ability, you can apply the enhanced effects of that ability to that unit as if you had an instance of **Oreali, Rune of the Wind** depicted on your **battle scripture**."
         },
         {
           "header": "Once Per Turn (Army), Any Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Spirit of the Wind Effect",
+          "abilityName": "Spirit of the Wind",
           "effect": "If this unit used a SHOOT ability this phase, this unit can move D6\". Add 2 to the roll for each instance of **Oreali,**** Rune of the Wind** depicted on your **battle scripture**. It cannot end that move in combat."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Spirit of the Wind Effect",
+          "abilityName": "Spirit of the Wind",
           "effect": "If this unit used a SHOOT ability this phase, this unit can move D6\". Add 2 to the roll for each instance of **Oreali,**** Rune of the Wind** depicted on your **battle scripture**. It cannot end that move in combat."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Searing Desert Winds Declare",
+          "abilityName": "Searing Desert Winds",
+          "declare": "Pick up to 3 visible enemy units within 6\" of this unit to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll and subtract 1 from wound rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Searing Desert Winds Declare",
+          "abilityName": "Searing Desert Winds",
+          "declare": "Pick up to 3 visible enemy units within 6\" of this unit to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll and subtract 1 from wound rolls for the target’s attacks for the rest of the turn."
         }
       ],
@@ -1474,7 +1430,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Guided by the Winds Effect",
+          "abilityName": "Guided by the Winds",
           "effect": "While you have 2 or more instances of **Oreali,**** Rune of the Wind** depicted on your **battle scripture**, add 6\" to the Range characteristic of this unit’s **Windcharger Bows**."
         }
       ],
@@ -1503,11 +1459,11 @@
       "meleeWeapons": [
         {
           "name": "Dawnrider Lance and Blade",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "4+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Charge (+1 Damage)",
             "Crit (Mortal)"
@@ -1515,11 +1471,11 @@
         },
         {
           "name": "Stallions’ Dashing Hooves",
-          "atk": "5+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 2,
+          "hit": "5+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Companion"
           ]
@@ -1529,7 +1485,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Dawnrider Charge Effect",
+          "abilityName": "Dawnrider Charge",
           "effect": "Add 1 to the Rend characteristic of this unit’s **Dawnrider Lances and Blades** if it charged in the same turn."
         }
       ],
@@ -1558,18 +1514,18 @@
       "meleeWeapons": [
         {
           "name": "Stoneguard Hammers",
-          "atk": "3+",
+          "atk": 2,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Fortitude of the Earth Effect",
+          "abilityName": "Fortitude of the Earth",
           "effect": "While you have 2 or more instances of **Alaithi,**** Rune of the Mountain** depicted on your **battle scripture**, this unit’s Save characteristic is 3+."
         }
       ],
@@ -1623,7 +1579,7 @@
         {
           "header": "Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Lofted Shots Effect",
+          "abilityName": "Lofted Shots",
           "effect": "For the rest of the turn, add 6\" to the Range characteristic of this unit’s **Auralan Bows** but subtract 1 from hit rolls for this unit’s shooting attacks."
         }
       ],
@@ -1651,11 +1607,11 @@
       "meleeWeapons": [
         {
           "name": "Warden Pike and Blade",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Anti-charge (+1 Rend)",
             "Crit (Mortal)"
@@ -1666,7 +1622,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Anticipated Strike Effect",
+          "abilityName": "Anticipated Strike",
           "effect": "If this unit has not charged this turn, ignore the effect of the **Charge**** (+1 Damage)** ability for combat attacks made by enemy units that target this unit."
         }
       ],
@@ -1694,11 +1650,11 @@
       "meleeWeapons": [
         {
           "name": "Sunmetal Blade",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -1708,13 +1664,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Guardians of the Scinari Effect",
+          "abilityName": "Guardians of the Scinari",
           "effect": "While any friendly SCINARI HEROES are wholly within this unit’s combat range, both this unit and those friendly units have WARD (5+)."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Masters of Combat Effect",
+          "abilityName": "Masters of Combat",
           "effect": "Add 1 to the Rend characteristic of this unit’s **Sunmetal Blades** for each instance of **Varinor,**** Rune of Strength** depicted on your **battle scripture**."
         }
       ],
@@ -1766,13 +1722,13 @@
         {
           "header": "Once Per Turn (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Travel the Waterways Effect",
+          "abilityName": "Travel the Waterways",
           "effect": "Remove this unit from the battlefield and set it up again on the battlefield wholly within 6\" of a battlefield edge and more than 9\" from all enemy units. If you picked to depict **Ydriliqi,**** Rune of the River** on your **battle scripture** this battle round, you can instead set up this unit anywherecon the battlefield more than 9\" from all enemy units."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Relentless As the Driving Current Effect",
+          "abilityName": "Relentless As the Driving Current",
           "effect": "If this unit is in combat, it can move 2D6\". It can pass through models in enemy units but must end that move in combat."
         }
       ],
@@ -1825,19 +1781,21 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Myari Lightcaller Effect",
+          "abilityName": "Myari Lightcaller",
           "effect": "While this unit’s Myari Lightcaller is on the battlefield, it has WIZARD (1) and the SCINARI keyword."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Dazzling Light Declare",
+          "abilityName": "Dazzling Light",
+          "declare": "Pick an objective that you do not control that is within 18\" of and visible to this unit’s **Myari Lightcaller**, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, subtract 1 from hit rolls for attacks made by enemy units that are contesting that objective."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Dazzling Light Declare",
+          "abilityName": "Dazzling Light",
+          "declare": "Pick an objective that you do not control that is within 18\" of and visible to this unit’s **Myari Lightcaller**, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, subtract 1 from hit rolls for attacks made by enemy units that are contesting that objective."
         }
       ],
@@ -1853,8 +1811,8 @@
         "Scinari"
       ],
       "art": "/heroes/myaris-purifiers.webp",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "alarith-spirit-of-the-mountain",
@@ -1894,25 +1852,27 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Stoneheart Worldhammer** is 3."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "With the Force of a Landslide Effect",
+          "abilityName": "With the Force of a Landslide",
           "effect": "Add 1 to the Attacks characteristic of this unit’s **Stoneheart Worldhammer** for each instance of **Alaithi,**** Rune of the Mountain** depicted on your **battle scripture**."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Rain of Stone Declare",
+          "abilityName": "Rain of Stone",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. Add 2 to the roll if the target charged this turn. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Rain of Stone Declare",
+          "abilityName": "Rain of Stone",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. Add 2 to the roll if the target charged this turn. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -1967,31 +1927,33 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Hunters of Majestic Beasts Effect",
+          "abilityName": "Hunters of Majestic Beasts",
           "effect": "The Damage characteristic of this unit’s **Bow of the Wind’s Vengeance** is 3 for attacks that target MONSTERS."
         },
         {
           "header": "Once Per Turn (Army), Any Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Spirit of the Wind Effect",
+          "abilityName": "Spirit of the Wind",
           "effect": "If this unit used a SHOOT ability this phase, this unit can move D6\". Add 2 to the roll for each instance of **Oreali,**** Rune of the Wind** depicted on your **battle scripture**. It cannot end that move in combat."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Spirit of the Wind Effect",
+          "abilityName": "Spirit of the Wind",
           "effect": "If this unit used a SHOOT ability this phase, this unit can move D6\". Add 2 to the roll for each instance of **Oreali,**** Rune of the Wind** depicted on your **battle scripture**. It cannot end that move in combat."
         },
         {
           "header": "Once Per Turn (Army), Any Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Hurricane Winds Declare",
+          "abilityName": "Hurricane Winds",
+          "declare": "Pick an enemy unit that had any damage points allocated to it this turn by this unit’s shooting attacks to be the target.",
           "effect": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Hurricane Winds Declare",
+          "abilityName": "Hurricane Winds",
+          "declare": "Pick an enemy unit that had any damage points allocated to it this turn by this unit’s shooting attacks to be the target.",
           "effect": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -2045,13 +2007,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Scryhawks Effect",
+          "abilityName": "Scryhawks",
           "effect": "Add 6\" to the Range characteristic of this unit’s **Starshard Bolts** while it is wholly within 12\" of any friendly **Vanari Auralan Sentinels** units."
         },
         {
           "header": "Once Per Turn (Army), Any Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Blinding Bolts Declare",
+          "abilityName": "Blinding Bolts",
+          "declare": "Pick an enemy unit that was targeted by all of this unit’s shooting attacks this phase to be the target.",
           "effect": "Roll a dice. Add 1 to the roll if the target is a MONSTER. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         }
       ],
@@ -2077,25 +2040,26 @@
         {
           "header": "Once Per Turn, Reaction: You declared a SPELL ability for a LUMINETH REALM-LORDS unit wholly within 12\" of this terrain feature",
           "phaseColor": "navy",
-          "abilityName": "Cleansing Rituals Effect",
+          "abilityName": "Cleansing Rituals",
           "effect": "While this terrain feature has a Shrine Guardian, you can re-roll the casting roll for that spell."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Shrine Guardian Effect",
+          "abilityName": "Shrine Guardian",
           "effect": "While this terrain feature has a Shrine Guardian: This terrain feature has a Move characteristic of 6\" and can use non-command non-CHARGE MOVE abilities as if it were a unit. It cannot end a MOVE ability within the combat range of an enemy unit.The Shrine Guardian cannot use MOVE abilities and remains on this terrain feature each time it moves.Instead of measuring range and visibility to the Shrine Guardian, measure to this terrain feature instead.All attacks that would target the Shrine Guardian target this terrain feature instead. If this terrain feature is destroyed, before removing it from the battlefield, inflict D3 mortal damage on the Shrine Guardian. Then, set up the Shrine Guardian on the battlefield wholly within 3\" of this terrain feature and not in combat. That unit is no longer a Shrine Guardian. If it is not possible to set up the Shrine Guardian, it is slain."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Enter the Shrine Declare",
+          "abilityName": "Enter the Shrine",
+          "declare": "If this terrain feature does not have a Shrine Guardian, pick a friendly LUMINETH REALM‐LORDS INFANTRY HERO within 3\" of it and not in combat to be the target.",
           "effect": "Place the target on this terrain feature. The target is now a Shrine Guardian (see ‘Shrine Guardian’)."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Exit the Shrine Effect",
+          "abilityName": "Exit the Shrine",
           "effect": "If this terrain feature has a Shrine Guardian that was not placed on it this turn, set up the Shrine Guardian on the battlefield wholly within 6\" of this terrain feature and not in combat. That unit is no longer a Shrine Guardian."
         }
       ],
@@ -2118,24 +2082,24 @@
       "meleeWeapons": [
         {
           "name": "Crackling Energy",
-          "atk": "4+",
+          "atk": "2D6",
           "hit": "4+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": ""
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Reservoir of Power Effect",
+          "abilityName": "Reservoir of Power",
           "effect": "Each time a unit (friendly or enemy) successfully casts a spell while it is within 12\" of this MANIFESTATION, give this MANIFESTATION 1 **arcane charge point**. This MANIFESTATION can have a maximum of 6 **arcane charge points**."
         },
         {
           "header": "Once Per Turn (Army), Reaction: You declared a SPELL or UNBIND ability for a LUMINETH REALM-LORDS WIZARD within 3\" of this MANIFESTATION",
           "phaseColor": "navy",
-          "abilityName": "Release Arcane Charge Effect",
+          "abilityName": "Release Arcane Charge",
           "effect": "Add this MANIFESTATION **arcane charge** points to the casting roll or unbinding roll. Then, reset this MANIFESTATION's arcane charge points to 0."
         }
       ],
@@ -2159,7 +2123,7 @@
         {
           "header": "Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Turn to Stone Effect",
+          "abilityName": "Turn to Stone",
           "effect": "Roll a D3 for each enemy unit within 6\" of this MANIFESTATION. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If an enemy unit has at least 3 mortal damage inflicted on it by this ability this turn, it has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -2183,13 +2147,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Sigil of Yngra Effect",
+          "abilityName": "Sigil of Yngra",
           "effect": "While a friendly unit with a Health characteristic of 10 or less is wholly inside the ring formed by this MANIFESTATION: That unit is not visible to enemy units.Enemy abilities that would target that unit must target this MANIFESTATION instead."
         },
         {
           "header": "",
           "phaseColor": "navy",
-          "abilityName": "Multiple Parts Effect",
+          "abilityName": "Multiple Parts",
           "effect": "When a number of damage points equal to this MANIFESTATION’s Health characteristic are allocated to it, this MANIFESTATION is destroyed and all its parts are removed from play"
         }
       ],
@@ -2210,7 +2174,7 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Hunt of the Bloodthirsty Shiver Effect",
+          "abilityName": "Hunt of the Bloodthirsty Shiver",
           "effect": "If both units in this Regiment of Renown are within each other’s combat range, pick 1 of the following effects to apply until the start of your next turn: **Evasive Approach:** While both units in this Regiment of Renown are within each other’s combat range, subtract 1 from hit rolls for attacks that target them. **Ferocious Attack:** While both units in this Regiment of Renown are within each other’s combat range, their **Allopex’s Ferocious Bites** have Crit (2 Hits)."
         }
       ],
@@ -2225,19 +2189,19 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "abilityName": "Dead Cunning, for a Gargant",
           "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Dead Cunning, for a Gargant Effect",
+          "abilityName": "Dead Cunning, for a Gargant",
           "effect": "For the rest of the turn, add 1 to the Attacks characteristic of this unit’s weapons. Then, roll a dice. On a 4+, this unit has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**timberrrrr!** Effect",
+          "abilityName": "Timberrrrr!",
           "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
         }
       ],
@@ -2252,31 +2216,34 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Cruising Into Position Declare",
+          "abilityName": "Cruising Into Position",
+          "declare": "Pick all units in this Regiment of Renown that have not been deployed.",
           "effect": "Set up all of those units in reserve plying the winds. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Cruising Into Position Declare",
+          "abilityName": "Cruising Into Position",
+          "declare": "Pick all units in this Regiment of Renown that have not been deployed.",
           "effect": "Set up all of those units in reserve plying the winds. They have now been deployed."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "You Call It Yours, I Call It Mine Effect",
+          "abilityName": "You Call It Yours, I Call It Mine",
           "effect": "Add 1 to hit rolls and wound rolls for shooting attacks made by units in this Regiment of Renown that target an enemy unit that is within 6\" of an enemy unit that has an enhancement."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Daredevil Deployment Declare",
+          "abilityName": "Daredevil Deployment",
+          "declare": "Pick the **Arkanaut Frigate** in this Regiment of Renown to use this ability if it is plying the winds.",
           "effect": "Set up the **Arkanaut Frigate** anywhere on the battlefield more than 9\" from all enemy units. Then, set up all other units in this Regiment of Renown wholly within 6\" of the **Arkanaut Frigate** and more than 9\" from all enemy units."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "The Good Ship Aelsling Effect",
+          "abilityName": "The Good Ship Aelsling",
           "effect": "The Aelsling in this Regiment of Renown has a Health characteristic of 17 instead of 14."
         }
       ],
@@ -2291,13 +2258,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Bitter Roots Effect",
+          "abilityName": "Bitter Roots",
           "effect": "If they do not otherwise have one, terrain features have a friendly **overgrown token** while they are contested by a **Spite-Revenants** unit in this Regiment of Renown."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Concealed in the Shadows Effect",
+          "abilityName": "Concealed in the Shadows",
           "effect": "While they are wholly within 3\" of a terrain feature, the **Spite-Revenants** units in this Regiment of Renown are not visible to enemy units more than 12\" away from them."
         }
       ],
@@ -2312,13 +2279,14 @@
         {
           "header": "Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Gossamid Champion Declare",
+          "abilityName": "Gossamid Champion",
+          "declare": "Pick the **Arch-Revenant** in this Regiment of Renown to use this ability, the pick a visible enemy unit within 12\" of them to be the target.",
           "effect": "Until the start of your next turn, subtract X from charge rolls for the target, where X is the number of damage points allocated to the target this phase by shooting attacks made by the **Gossamid Archers** unit in the Regiment of Renown, to a maximum of 6."
         },
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Flight of the Zephyrspites Effect",
+          "abilityName": "Flight of the Zephyrspites",
           "effect": "If both units in this Regiment of Renown are within each other’s combat range and neither unit is in combat, roll a dice. On a 3+, remove both units from the battlefield, then set them up again within each other’s combat range, wholly within 3\" of a terrain feature and more than 9\" from all enemy units."
         }
       ],
@@ -2333,25 +2301,29 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "An Eye for Loot Declare",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "An Eye for Loot Declare",
+          "abilityName": "An Eye for Loot",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **studying the battlefield**. They have now been deployed."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Swoop in Declare",
+          "abilityName": "Swoop in",
+          "declare": "Pick the **Grundstok Gunhauler** in this Regiment of Renown to use this ability if it is **studying the battlefield**.",
           "effect": "Set up the **Grundstok Gunhauler** on the battlefield more than 6\" from all enemy units that have an artefact of power and more than 9\" from all other enemy units. Then, set up all other units in this Regiment of Renown wholly within 3\" of the **Grundstok Gunhauler** and more than 6\" from all enemy units."
         },
         {
           "header": "Once Per Turn (Army), Your Combat Phase",
           "phaseColor": "red",
-          "abilityName": "What’s Yours Is Mine Declare",
+          "abilityName": "What’s Yours Is Mine",
+          "declare": "Pick an enemy unit in combat with a unit in this Regiment of Renown to be the target. Then, pick an artefact of power the target has.",
           "effect": "Roll a dice. Add 1 to the roll for each unit in this Regiment of Renown that is in combat with the target. On a 6+, the target no longer has that artefact of power."
         }
       ],
@@ -2365,13 +2337,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Stronger Together Effect",
+          "abilityName": "Stronger Together",
           "effect": "While each unit in this Regiment of Renown is wholly within 6\" of each other unit in this Regiment of Renown, add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Waters of the Everspring Effect",
+          "abilityName": "Waters of the Everspring",
           "effect": "**Heal (1)** each unit in this Regiment of Renown."
         }
       ],
@@ -2386,7 +2358,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Fierce Competition Effect",
+          "abilityName": "Fierce Competition",
           "effect": "Each time a unit in this Regiment of Renown uses an ability and any enemy models were slain by that ability, after that ability has been resolved, the unit that used that ability is **pre-eminent** and the other unit in this Regiment of Renown is **overlooked**. Weapons used by an **overlooked** unit in this Regiment of Renown have **Crit**** (Auto-wound)**."
         }
       ],
@@ -2410,42 +2382,47 @@
       "meleeWeapons": [
         {
           "name": "The Trickster’s Staff",
-          "atk": "3+",
+          "atk": 3,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": ""
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Masked in Plain Sight Declare",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
           "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Masked in Plain Sight Declare",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
           "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
         },
         {
           "header": "Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Bait and Switch Declare",
+          "abilityName": "Bait and Switch",
+          "declare": "This unit can use this ability if it is **incognito**. Pick this unit and a friendly INFANTRY HERO to be the targets. One target must be incognito and the other must be on the battlefield.",
           "effect": "Set up the **incognito** target wholly within 6\" of the other target and not in combat. Then, remove the other target from the battlefield and set it up in reserve **incognito**. If this unit is destroyed, before removing it from play, set up the friendly **incognito** unit wholly within 6\" of a battlefield edge and not in combat."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Forceful Command Declare",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Forceful Command Declare",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
         }
       ],
@@ -2469,19 +2446,22 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "In the Shadow of the Ethersea Declare",
+          "abilityName": "In the Shadow of the Ethersea",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **in the ethersea**. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "In the Shadow of the Ethersea Declare",
+          "abilityName": "In the Shadow of the Ethersea",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **in the ethersea**. They have now been deployed."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Launch the Attack Declare",
+          "abilityName": "Launch the Attack",
+          "declare": "Pick each unit in this Regiment of Renown that is **in the ethersea**.",
           "effect": "Set up each unit on the battlefield wholly within 7\" of a battlefield edge, more than 9\" from all enemy units and within the combat range of another unit in this Regiment of Renown. Then, each unit can immediately move D3\". The units cannot move into combat during any part of that move."
         }
       ],
@@ -2496,19 +2476,22 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Supplies Dont Come Cheap Declare",
+          "abilityName": "Supplies Dont Come Cheap",
+          "declare": "Pick a visible terrain feature within 18\" of the **Codewright** in this Regiment of Renown. Each friendly unit wholly within 3\" of that terrain feature is a target.",
           "effect": "Roll a D3 for each target. On a 2+, **Heal (X)** the target, where X is an amount equal to the roll."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "No One Rides for Free Declare",
+          "abilityName": "No One Rides for Free",
+          "declare": "Pick a friendly INFANTRY unit with up to 10 models that is wholly within 9\" of the **Codewright** in this Regiment of Renown and not in combat to be the target.",
           "effect": "Remove the target from the battlefield, then set it up again on the battlefield more than 9\" from all enemy units."
         },
         {
           "header": "Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Long-Range Support Declare",
+          "abilityName": "Long-Range Support",
+          "declare": "Pick an objective within 15\" of the **Codewright** in this Regiment of Renown and that no friendly units are contesting. Each unit contesting that objective is a target.",
           "effect": "Roll a dice for each target. If the roll exceeds the target’s Health characteristic, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -2523,13 +2506,13 @@
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Site of Slaughter Effect",
+          "abilityName": "Site of Slaughter",
           "effect": "Pick an objective wholly outside friendly territory. That objective is considered by you to be the **amphitheatre**."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Finishing Moves Effect",
+          "abilityName": "Finishing Moves",
           "effect": "While each model in a unit in this Regiment of Renown is contesting the **amphitheatre**: That unit’s melee weapons have **Crit**** (Mortal)**.If you control the **amphitheatre**, if the unmodified hit roll or wound roll for an attack that targets that unit is a 1-4, the attack fails and the attack sequence ends."
         }
       ],
@@ -2544,7 +2527,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Hunter’s Cohesion Effect",
+          "abilityName": "Hunter’s Cohesion",
           "effect": "Each time this Regiment of Renown’s **Lord-Aquilor** uses its ’Ride the Winds Aetheric’ ability, you can pick all units in this Regiment of Renown that are not in combat to be the targets. In addition, add 1 to hit rolls for attacks made by this Regiment of Renown’s **Lord-Aquilor** and VANGUARD-PALLADORS units that target a HUNTED enemy unit. **Designer’s Note:** See the ’Astral Compass’ ability on the Vanguard-Hunters warscroll to see how an enemy unit can become Hunted."
         }
       ],
@@ -2559,19 +2542,21 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Searching for Remedies Effect",
+          "abilityName": "Searching for Remedies",
           "effect": "Remove each unit in this Regiment of Renown from the battlefield and set them up again wholly within 6\" of a terrain feature and more than 9\" from all enemy units."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Soothing Pulse Declare",
+          "abilityName": "Soothing Pulse",
+          "declare": "Pick the **Branchwych** in this Regiment of Renown to cast this spell, pick a visible friendly unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "**Heal (3)** the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Soothing Pulse Declare",
+          "abilityName": "Soothing Pulse",
+          "declare": "Pick the **Branchwych** in this Regiment of Renown to cast this spell, pick a visible friendly unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "**Heal (3)** the target."
         }
       ],
@@ -2586,7 +2571,7 @@
         {
           "header": "Once Per Battle (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Hour of Retribution Effect",
+          "abilityName": "Hour of Retribution",
           "effect": "For the rest of the turn: Add 1 to wound rolls for attacks made by units in this Regiment of Renown.Add 1 to save rolls for units in this Regiment of Renown."
         }
       ],
@@ -2601,13 +2586,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Toe to Toe Effect",
+          "abilityName": "Toe to Toe",
           "effect": "Subtract 10 from the control scores of enemy MONSTERS while they are in combat with any units in this Regiment of Renown."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Grimnir’s Defiance Effect",
+          "abilityName": "Grimnir’s Defiance",
           "effect": "Units in this Regiment of Renown cannot be picked to be the target of RAMPAGE abilities used by enemy units."
         }
       ],
@@ -2631,11 +2616,11 @@
       "meleeWeapons": [
         {
           "name": "Zangrom-az",
-          "atk": "2+",
+          "atk": 8,
           "hit": "2+",
-          "wnd": "2",
-          "rnd": 3,
-          "dmg": "",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -2645,13 +2630,13 @@
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Unstoppable Battle Fury Effect",
+          "abilityName": "Unstoppable Battle Fury",
           "effect": "is unit can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**‘i’ll Get There Myself!’** Effect",
+          "abilityName": "‘i’ll Get There Myself!’",
           "effect": "This unit cannot be set up in reserve and cannot be targeted by abilities that would remove it from the battleeld."
         }
       ],
@@ -2673,19 +2658,21 @@
         {
           "header": "Once Per Battle (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Rune of Restored Hearth Effect",
+          "abilityName": "Rune of Restored Hearth",
           "effect": "If the **Runelord** in the Regiment of Renown is contesting an objective, for the rest of the battle, units in this Regiment of Renown have WARD (5+) while they are contesting that objective."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Wrath and Ruin Declare",
+          "abilityName": "Wrath and Ruin",
+          "declare": "Pick the **Runelord** in this Regiment of Renown to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Roll 6 dice. If the chanting roll was 8+, roll 9 dice instead. For each 5+, inflict 1 mortal damage on the target. If 3 or more damage points are allocated to the target as a result of those dice rolls, ignore positive modifiers to save rolls for the target until the start of your next turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Wrath and Ruin Declare",
+          "abilityName": "Wrath and Ruin",
+          "declare": "Pick the **Runelord** in this Regiment of Renown to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Roll 6 dice. If the chanting roll was 8+, roll 9 dice instead. For each 5+, inflict 1 mortal damage on the target. If 3 or more damage points are allocated to the target as a result of those dice rolls, ignore positive modifiers to save rolls for the target until the start of your next turn."
         }
       ],
@@ -2700,19 +2687,21 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Incubation Period Declare",
+          "abilityName": "Incubation Period",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Incubation Period Declare",
+          "abilityName": "Incubation Period",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
           "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Bursting with Life Effect",
+          "abilityName": "Bursting with Life",
           "effect": "If a friendly non-NURGLE’S GIFT unit would be destroyed, before the last model is removed from play, roll a dice. Add 1 to the roll for each other friendly non-NURGLE’S GIFT unit that has been destroyed this battle. On a 5+, pick a friendly unit that is festering within and set it up wholly within 6\" of that model. It can be set up in combat."
         }
       ],
@@ -2727,13 +2716,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Duty Bound Effect",
+          "abilityName": "Duty Bound",
           "effect": "While every model in the same unit in the Regiment of Renown is contesting the same objective, add 1 to save rolls and ward rolls for that unit."
         },
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Sigmar’s Justice Declare",
+          "abilityName": "Sigmar’s Justice",
+          "declare": "Pick an enemy unit to be **marked for justice**. You can pick a unit that is in reserve.",
           "effect": "For the rest of the battle, add 1 to wound rolls for combat attacks made by units in this Regiment of Renown that target a unit that is **marked for justice**."
         }
       ],
@@ -2748,13 +2738,14 @@
         {
           "header": "Your Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**go Dat Way!** Declare",
+          "abilityName": "Go Dat Way!",
+          "declare": "Pick the **Dankhold Troggoth** in this Regiment of Renown to be the target if it is within 12\" of the **Loonboss** in this Regiment of Renown.",
           "effect": "For the rest of the turn, the target can still use CHARGE abilities even if it used a RETREAT ability in the same turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Taktikal Cowering Effect",
+          "abilityName": "Taktikal Cowering",
           "effect": "While the **Loonboss** in this Regiment of Renown is within the combat range of the **Dankhold Troggoth** in this Regiment of Renown: That **Loonboss** has WARD (4+).Each time you make a successful ward roll for that **Loonboss**, allocate 1 damage point to that **Dankhold Troggoth** after the damage sequence for that **Loonboss** has been resolved (ward rolls cannot be made for those damage points)."
         }
       ],
@@ -2769,37 +2760,43 @@
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         }
       ],
@@ -2814,7 +2811,8 @@
         {
           "header": "Once Per Battle (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Justice Will Be Served Declare",
+          "abilityName": "Justice Will Be Served",
+          "declare": "Pick the **Neave Blacktalon** in this Regiment of Renown to be the target if it is in combat with an enemy HERO.",
           "effect": "The target can use 2 FIGHT abilities this phase. Each time it does so, if it is in combat with an enemy HERO, all of its attacks must target an enemy HERO. In addition, after the first FIGHT ability is used, the target has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -2824,9 +2822,10 @@
   ],
   "battleTraits": [
     {
-      "name": "Depict Rune Effect",
+      "name": "Depict Rune",
       "header": "Once Per Battle Round (Army), Start of Battle Round",
       "phaseColor": "navy",
+      "flavor": "The Lumineth magically inscribe runes of power into the lands themselves to enhance their armies and heal the realms of Chaos corruption.",
       "effect": "Pick 1 of the following runes to depict on your **battle scripture**. The effect and conditional **enhanced** effects of that rune last for the rest of the battle round. Each rune remains on your **battle scripture** for the rest of the battle or until it is removed or replaced by another ability. **Varinor, Rune of Strength:** Pick up to 2 friendly LUMINETH REALM-LORDS units for each instance of this rune depicted on your **battle scripture** to be the targets. Add 1 to run rolls and charge rolls for each target. In addition, the following **enhanced** effects apply: While **Ydriliqi, Rune of the River** is depicted on your **battle scripture**, add 1 to wound rolls for each target’s combat attacks.While **Oreali, Rune of the Wind** is depicted on your **battle scripture**, each target can use SHOOT and/or CHARGE abilities even if it used a RETREAT ability in the same turn.**Alaithi, Rune of the Mountain:** Pick up to 2 friendly LUMINETH REALM-LORDS units for each instance of this rune depicted on your **battle scripture** to be the targets. Each target has WARD (5+). In addition, the following **enhanced** effects apply: While **Varinor, Rune of Strength** is depicted on your **battle scripture**, the targets’ melee weapons have Anti-charge (+1 Rend).While **Ydriliqi, Rune of the River** is depicted on your **battle scripture**, subtract 1 from wound rolls for attacks made by enemy units while they are in combat with any of the targets.**Ydriliqi, Rune of the River:** Pick up to 2 friendly LUMINETH REALM-LORDS units for each instance of this rune depicted on your **battle scripture** to be the targets. Subtract 2 from charge rolls for enemy units while they are within 12\" of any of the targets. In addition, the following **enhanced** effects apply: While **Alaithi, Rune of the Mountain** is depicted on your **battle scripture**, ignore negative modifiers to hit rolls and wound rolls for attacks made by the targets.If **Oreali, Rune of the Wind** is depicted on your **battle scripture**, each target can immediately move up to 3\". They can pass through the combat ranges of enemy units and can end that move in combat.**Oreali, Rune of the Wind:** Pick up to 2 friendly LUMINETH REALM-LORDS units for each instance of this rune depicted on your **battle scripture** to be the targets. Subtract 1 from hit rolls for attacks made by enemy units while they are in combat with any of the targets. In addition, the following **enhanced** effects apply: While **Varinor, Rune of Strength** is depicted on your **battle scripture**, add 4\" to each target’s Move characteristic.While **Alaithi, Rune of the Mountain** is depicted on your **battle scripture**, add 5 to each target’s control score.**Thalari, Rune of the Zenith:** Add 2 to casting rolls for friendly LUMINETH REALM-LORDS units. In addition, if you have 4 or more unique runes depicted on your **battle scripture**, add 4\" to the Move characteristic of friendly LUMINETH REALM-LORDS units and friendly LUMINETH REALM-LORDS units’ attacks score critical hits on unmodified hit rolls of 5+. **Designer’s Note:** We recommend noting the runes you have inscribed in each battle round on a piece of paper to keep track of which are currently depicted on your **battle scripture**. Feel free to note them by type (Strength, River, Mountain etc.), by initial (each has a different first letter) or, if you are feeling particularly adventurous, you can try your hand at aelven calligraphy and learn to draw each rune!"
     }
   ],
@@ -2835,22 +2834,30 @@
       "name": "Facets of Brilliance",
       "items": [
         {
-          "name": "Masterful Tactician Effect",
+          "name": "Masterful Tactician",
           "header": "Reaction: You declared the ‘Redeploy’ command for a visible friendly LUMINETH REALM-LORDS unit wholly within 12\" of this unit",
           "phaseColor": "navy",
-          "effect": "If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead."
+          "flavor": "This shrewd commander has a crystal-clear understanding of the flow of battle, knowing precisely when to direct their warriors to bolster a weak point in their line or exploit one in that of the enemy.",
+          "effect": "If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead.",
+          "points": 0
         },
         {
-          "name": "Acolyte of the Runes Declare",
+          "name": "Acolyte of the Runes",
           "header": "Start of Battle Round",
           "phaseColor": "navy",
-          "effect": "That HERO can be picked as an additional target the next time you use the ‘Depict Rune’ ability."
+          "flavor": "This aelf regularly meditates upon the aelven runic scripture. Over time, they have become particularly sensitive to the sigils’ power.",
+          "declare": "Pick a friendly LUMINETH REALM-LORDS HERO wholly within 12\" of this unit to be the target.",
+          "effect": "That HERO can be picked as an additional target the next time you use the ‘Depict Rune’ ability.",
+          "points": 0
         },
         {
-          "name": "Flawless Commander Declare",
+          "name": "Flawless Commander",
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "effect": "Each target can use the ‘Normal Move’ ability as if it were your movement phase."
+          "flavor": "This aelf has dedicated their life to mastering battlefield manoeuvres. Infantry formations that march under their banner operate in perfect unison, swiftly making way for each other and allowing them to advance with awe-inspiring discipline.",
+          "declare": "Pick up to 3 visible friendly LUMINETH REALM-LORDS INFANTRY units wholly within 18\" of this unit to be the targets.",
+          "effect": "Each target can use the ‘Normal Move’ ability as if it were your movement phase.",
+          "points": 0
         }
       ]
     },
@@ -2858,21 +2865,26 @@
       "name": "Aspects of Enlightenment",
       "items": [
         {
-          "name": "Flawless Commander Effect",
+          "name": "Flawless Commander",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "Add 2\" to the Move characteristic of friendly LUMINETH REALM-LORDS INFANTRY units while they are wholly within 12\" of this unit."
+          "flavor": "Under this aelf’s command, the serried ranks of the Lumineth advance in a perfect march.",
+          "effect": "Add 2\" to the Move characteristic of friendly LUMINETH REALM-LORDS INFANTRY units while they are wholly within 12\" of this unit.",
+          "points": 0
         },
         {
-          "name": "Aetherquartz Requisitioner Effect",
+          "name": "Aetherquartz Requisitioner",
           "header": "Once Per Battle, Reaction: You declared a SPELL ability for a LUMINETH REALM-LORDS WIZARD within this unit’s combat range",
           "phaseColor": "navy",
+          "flavor": "This aelf keeps an emergency supply of aetherquartz that can be used to enhance a critical spell.",
           "effect": "Add 3 to the casting roll for that spell."
         },
         {
-          "name": "Martial Perfectionist Declare",
+          "name": "Martial Perfectionist",
           "header": "Any Combat Phase",
           "phaseColor": "red",
+          "flavor": "This aelf expects their warriors to commit fully to each and every task; they will accept no half measures.",
+          "declare": "Pick a visible enemy unit within 12\" of this unit that is damaged or that had any models slain this turn to be the target.",
           "effect": "Roll a dice. On a 3+, add 1 to wound rolls for combat attacks made by friendly LUMINETH REALM-LORDS INFANTRY units that target that enemy unit for the rest of the turn."
         }
       ]
@@ -2883,22 +2895,28 @@
       "name": "Heirlooms of Hysh",
       "items": [
         {
-          "name": "Phoenix Stone Effect",
+          "name": "Phoenix Stone",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "The first time this unit would be destroyed, before removing it from play, roll a dice. On a 3+, this unit is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (D3)** this unit."
+          "flavor": "This ancient crystal, at once hot and cold to the touch, shatters just as the bearer’s anima is about to flee their body, releasing swirling flames that reknit flesh rather than burn, granting the bearer a precious second chance to fulfil their destiny.",
+          "effect": "The first time this unit would be destroyed, before removing it from play, roll a dice. On a 3+, this unit is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (D3)** this unit.",
+          "points": 0
         },
         {
-          "name": "Silver Wand Effect",
+          "name": "Silver Wand",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "If this unit is non-NOT A WIZARD, it can use the ‘Unbind’ ability as if it had WIZARD (1). Otherwise, add 1 to casting rolls for this unit."
+          "flavor": "This slender wand, unassuming in its delicate grace and simplicity, is covered with finely engraved, winding Lumineth runes. It is imbued with the quiet dignity of the one who crafted it, a power that can be channelled by the bearer to dispel wild outbursts of enemy magics and focus their own spellweaving.",
+          "effect": "If this unit is non-NOT A WIZARD, it can use the ‘Unbind’ ability as if it had WIZARD (1). Otherwise, add 1 to casting rolls for this unit.",
+          "points": 0
         },
         {
-          "name": "Waystone Effect",
+          "name": "Waystone",
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "effect": "Remove this unit from the battlefield and set it up again wholly within friendly territory and more than 9\" from all enemy units."
+          "flavor": "This small sliver of dark rock hovers above the bearer’s outstretched palm, leading them along hidden paths towards that which they desire. Its use requires exceptional discipline or stillness of the mind, for what one thinks one desires is ever elusive – often perilously so.",
+          "effect": "Remove this unit from the battlefield and set it up again wholly within friendly territory and more than 9\" from all enemy units.",
+          "points": 0
         }
       ]
     }
@@ -2909,23 +2927,29 @@
       "points": 0,
       "items": [
         {
-          "name": "Beacon of Hysh Declare",
+          "name": "Beacon of Hysh",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The caster imbues allies with an aura of brilliance that blinds their opponents.",
+          "declare": "Pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, pick a visible friendly non-MONSTER LUMINETH REALM-LORDS unit wholly with 12\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, if the unmodified hit roll for an attack that targets that friendly unit is 1-3, the attack fails and the attack sequence ends.",
           "spellPoints": 6
         },
         {
-          "name": "Overwhelming Heat Declare",
+          "name": "Overwhelming Heat",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The caster summons the searing light and oppressive heat of the Hyshian deserts to sap their foes’ strength and inflict them with crippling thirst.",
+          "declare": "Pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Halve the target’s Move characteristic until the start of your next turn, then roll a dice. If the roll equals or exceeds the target’s Save characteristic, inflict D3 mortal damage on it.",
           "spellPoints": 7
         },
         {
-          "name": "Piercing Refraction Declare",
+          "name": "Piercing Refraction",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The caster looses a thin, burning ray of light that leaps between a group of foes in a dazzling series of perfectly straight beams, scorching minute holes through them that can prove instantly lethal.",
+          "declare": "Pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.",
           "spellPoints": 7
         }
@@ -2936,23 +2960,29 @@
       "points": 0,
       "items": [
         {
-          "name": "Focused Erosion Declare",
+          "name": "Focused Erosion",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The caster calls upon nearby spirits of wind, water and stone, which work together to assail the weapons of the foe in a sentient storm that dulls blades and spoils ammunition.",
+          "declare": "Pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Subtract 1 from the Rend characteristic of the target’s weapons until the start of your next turn.",
           "spellPoints": 6
         },
         {
-          "name": "Elemental Push Declare",
+          "name": "Elemental Push",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Carried upon a shifting patch of earth or sped by a benevolent zephyr, a group of Lumineth are carried to a more advantageous position by the spirits of the land.",
+          "declare": "Pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, pick a visible friendly LUMINETH REALM-LORDS unit wholly within 12\" of them that was not set up this turn to be the target, then make a casting roll of 2D6. Subtract 1 from the roll if the target is in combat.",
           "effect": "The target can move up to 5\". It can pass through the combat ranges of enemy units but cannot end that move in combat.",
           "spellPoints": 6
         },
         {
-          "name": "Realmshield Declare",
+          "name": "Realmshield",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Whether buffeting air spirits that hinder incoming attacks or minor earth aelementors that move to obstruct the Lumineth’s foes, the land around the caster is stirred to provide protection to the aelves.",
+          "declare": "Pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, friendly LUMINETH REALM-LORDS units have WARD (5+) while they are wholly within 12\" of the caster.",
           "spellPoints": 7
         }
@@ -2963,23 +2993,29 @@
       "points": 10,
       "items": [
         {
-          "name": "Beam of Hysh Declare",
+          "name": "Beam of Hysh",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Tracing the rune of Varinor in the air, the caster looses a brilliant lance of searing light.",
+          "declare": "Pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, pick a visible enemy unit within 18\" of them that has not been picked to be the target of this ability this battle round to be the target, then make a casting roll of 2D6. Add 1 to the casting value of this spell for each time it has been cast by a friendly WIZARD this turn.",
           "effect": "Inflict D3+X mortal damage on the target, where X is the number of times, to a maximum of 3, that this spell has previously been cast by a friendly WIZARD this turn.",
           "spellPoints": 6
         },
         {
-          "name": "Unseen Force Declare",
+          "name": "Unseen Force",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Focusing on the balance of the cosmos, the caster turns the foe’s own aggression against them, channelling an invisible barrier to hold back their advance.",
+          "declare": "Pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, the target cannot use RUN abilities. In addition, if that enemy unit has already been picked to be the target of this ability this battle round, subtract 1 from hit rolls for the target’s combat attacks.",
           "spellPoints": 6
         },
         {
-          "name": "Beacons of Protection Declare",
+          "name": "Beacons of Protection",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Glowing with inner light, the Lumineth’s spellcasters envelop themselves and nearby allies in a radiant shield.",
+          "declare": "Pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, ignore the first damage point allocated to friendly non-MONSTER LUMINETH REALM-LORDS units each phase while they are wholly within 9\" of a friendly LUMINETH REALM-LORDS WIZARD. Add 3\" to the range for each additional time this spell has been successfully cast by a friendly WIZARD this battle round.",
           "spellPoints": 6
         }
@@ -2993,23 +3029,29 @@
       "points": 0,
       "items": [
         {
-          "name": "Summon Hyshian Twinstones Declare",
+          "name": "Summon Hyshian Twinstones",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The caster calls forth two giant crystal teardrops that orbit around each other.",
+          "declare": "If there is not a friendly **Hyshian Twinstones** endless spell on the battlefield, pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Hyshian Twinstones** endless spell wholly within 18\" of the caster, visible to them and more than 9\" from all enemy units.",
           "spellPoints": 6
         },
         {
-          "name": "Summon Rune of Petrification Declare",
+          "name": "Summon Rune of Petrification",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The caster conjures a hovering sigil formed from the very crust of the realm.",
+          "declare": "If there is not a friendly **Rune of Petrification** on the battlefield, pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Rune of Petrification** wholly within 12\" of the caster and visible to them.",
           "spellPoints": 7
         },
         {
-          "name": "Summon Sanctum of Amyntok Declare",
+          "name": "Summon Sanctum of Amyntok",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Triple manifestations of the rune Yngra form a protective barrier around the summoner.",
+          "declare": "If there is not a friendly **Sanctum of Amyntok** on the battlefield, pick a friendly LUMINETH REALM-LORDS WIZARD to cast this spell, then make a casting roll of 2D6.",
           "effect": "Set up a **Sanctum of Amyntok** wholly within 12\" of the caster and more than 3\" from all enemy units. A **Sanctum of Amyntok** has 3 parts that must be set up touching each other so that they form a ring.",
           "spellPoints": 7
         }

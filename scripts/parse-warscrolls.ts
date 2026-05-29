@@ -103,6 +103,63 @@ function inferPhaseColor(header: string): AbilityPhaseColor {
   return 'navy'
 }
 
+// Separa el cuerpo de una ability en nombre + declare/effect. El nombre es el
+// texto anterior a la primera etiqueta (Declare:/Effect:/Costs:/Keywords Used:);
+// si no hay etiqueta, se parte por el primer ":". Muchas abilities traen el título
+// como "<b>NOMBRE</b>" sin ":" seguido directo de "<b>Declare:</b>" o "<b>Effect:</b>",
+// por lo que partir por el primer ":" dejaría "NOMBRE Declare/Effect" pegado.
+function splitAbility(text: string): {
+  abilityName: string
+  declare?: string
+  effect?: string
+} {
+  const labels = [/\bDeclare:/i, /\bEffect:/i, /\bCosts:/i, /\bKeywords Used:/i]
+  let idx = -1
+  for (const re of labels) {
+    const m = text.match(re)
+    if (m) {
+      const i = text.indexOf(m[0])
+      if (idx === -1 || i < idx) idx = i
+    }
+  }
+  let name: string
+  let rest: string
+  if (idx !== -1) {
+    name = text.slice(0, idx)
+    rest = text.slice(idx)
+  } else {
+    const c = text.indexOf(':')
+    if (c !== -1) {
+      name = text.slice(0, c)
+      rest = text.slice(c + 1)
+    } else {
+      name = text
+      rest = ''
+    }
+  }
+  // Limpiar markdown bold (**…**) y ":" final del nombre.
+  name = name.replace(/\*\*/g, '').replace(/:\s*$/, '').trim()
+
+  const declareMatch = rest.match(/\bDeclare:\s*/i)
+  const effectMatch = rest.match(/\bEffect:\s*/i)
+  let declare: string | undefined
+  let effect: string | undefined
+  if (declareMatch && effectMatch) {
+    const dIdx = rest.indexOf(declareMatch[0])
+    const eIdx = rest.indexOf(effectMatch[0])
+    declare = rest.slice(dIdx + declareMatch[0].length, eIdx).trim()
+    effect = rest.slice(eIdx + effectMatch[0].length).trim()
+  } else if (effectMatch) {
+    effect = rest.slice(rest.indexOf(effectMatch[0]) + effectMatch[0].length).trim()
+  } else if (declareMatch) {
+    declare = rest.slice(rest.indexOf(declareMatch[0]) + declareMatch[0].length).trim()
+  } else if (rest.trim()) {
+    effect = rest.trim()
+  }
+
+  return { abilityName: toTitleCase(name), ...(declare ? { declare } : {}), ...(effect ? { effect } : {}) }
+}
+
 // Walk DOM and emit text with **bold** markers for inline <b>. Section labels
 // (Declare: / Effect: / etc.) are kept inline so we can split later.
 function walkText($node: Cheerio<AnyNode>, $: CheerioAPI): string {
@@ -210,27 +267,36 @@ function parseWeapons(
         .toArray()
         .map((c) => $(c).text().trim())
 
-      // cells layout: [Rng, Atk, Hit, Wnd, Rnd, Dmg]
-      // for melee, Rng is empty
+      // Tomamos las celdas DESDE EL FINAL porque algunas filas traen una celda de
+      // layout vacía al inicio y otras no (Wahapedia es inconsistente entre filas).
+      // Contar desde el final es robusto: ningún stat real va vacío (Rnd usa "-").
+      //   ranged: [Rng, Atk, Hit, Wnd, Rnd, Dmg]   melee: [Atk, Hit, Wnd, Rnd, Dmg]
+      // Algunas armas especiales (p. ej. artillería con "See below") fusionan las
+      // últimas columnas; ahí quedan vacías y las normalizamos a "-".
+      const stat = (v: string | undefined): string => (v && v.trim() ? v.trim() : '-')
+      const numStat = (v: string | undefined): number | string =>
+        v && v.trim() ? parseNumberOrString(v) : '-'
       if (kind === 'ranged') {
+        const [rng, atk, hit, wnd, rnd, dmg] = cells.slice(-6)
         weapons.push({
           name,
-          rng: cells[0],
-          atk: parseNumberOrString(cells[1] ?? ''),
-          hit: cells[2] ?? '',
-          wnd: cells[3] ?? '',
-          rnd: parseNumberOrString(cells[4] ?? ''),
-          dmg: parseNumberOrString(cells[5] ?? ''),
+          rng: stat(rng),
+          atk: numStat(atk),
+          hit: stat(hit),
+          wnd: stat(wnd),
+          rnd: numStat(rnd),
+          dmg: numStat(dmg),
           ...(abilities ? { abilities } : {}),
         })
       } else {
+        const [atk, hit, wnd, rnd, dmg] = cells.slice(-5)
         weapons.push({
           name,
-          atk: parseNumberOrString(cells[1] ?? ''),
-          hit: cells[2] ?? '',
-          wnd: cells[3] ?? '',
-          rnd: parseNumberOrString(cells[4] ?? ''),
-          dmg: parseNumberOrString(cells[5] ?? ''),
+          atk: numStat(atk),
+          hit: stat(hit),
+          wnd: stat(wnd),
+          rnd: numStat(rnd),
+          dmg: numStat(dmg),
           ...(abilities ? { abilities } : {}),
         })
       }
@@ -267,35 +333,12 @@ function parseAbilities($ds: Cheerio<AnyNode>, $: CheerioAPI): HeroAbility[] {
     $bodyClone.find('.abKeywords').remove()
 
     const text = walkText($bodyClone, $).replace(/\s+/g, ' ').trim()
+    if (!text) return
 
-    // Extract ability name: everything before first ': ' (the all-caps title)
-    const nameEnd = text.indexOf(':')
-    if (nameEnd === -1) return
-    const abilityName = toTitleCase(text.slice(0, nameEnd).trim())
-    let rest = text.slice(nameEnd + 1).trim()
-
-    // Split by Declare: / Effect:
-    let declare: string | undefined
-    let effect: string | undefined
-
-    const declareMatch = rest.match(/\bDeclare:\s*/i)
-    const effectMatch = rest.match(/\bEffect:\s*/i)
-
-    if (declareMatch && effectMatch) {
-      const dIdx = rest.indexOf(declareMatch[0])
-      const eIdx = rest.indexOf(effectMatch[0])
-      declare = rest.slice(dIdx + declareMatch[0].length, eIdx).trim()
-      effect = rest.slice(eIdx + effectMatch[0].length).trim()
-    } else if (effectMatch) {
-      const eIdx = rest.indexOf(effectMatch[0])
-      effect = rest.slice(eIdx + effectMatch[0].length).trim()
-    } else if (declareMatch) {
-      const dIdx = rest.indexOf(declareMatch[0])
-      declare = rest.slice(dIdx + declareMatch[0].length).trim()
-    } else {
-      // No labels — treat all as effect
-      effect = rest
-    }
+    // El nombre es el texto previo a la primera etiqueta (Declare:/Effect:/…), no
+    // el previo al primer ":" (eso pegaba "Effect"/"Declare" al nombre).
+    const { abilityName, declare, effect } = splitAbility(text)
+    if (!abilityName) return
 
     abilities.push({
       header,
@@ -523,9 +566,46 @@ async function updateFactionJson(
     // File doesn't exist — create minimal stub
     faction = { id: factionId, name: factionId, armiesOfRenown: [] }
   }
-  faction.heroes = heroes
+
+  // Preservar datos curados a mano que el scraper no produce: art (imágenes),
+  // canBeReinforced, legends y points como fallback. Se asocian por id; si hay ids
+  // repetidos (variantes con mismo slug) se consumen en orden con una cola FIFO.
+  const prevById = new Map<string, Record<string, unknown>[]>()
+  for (const h of (faction.heroes as Record<string, unknown>[]) ?? []) {
+    const id = h.id as string
+    if (!prevById.has(id)) prevById.set(id, [])
+    prevById.get(id)!.push(h)
+  }
+  let carried = 0
+  const merged: Record<string, unknown>[] = heroes.map((h) => {
+    const prev = prevById.get(h.id)?.shift()
+    if (!prev) return h as unknown as Record<string, unknown>
+    const out: Record<string, unknown> = { ...h }
+    if (prev.art !== undefined) out.art = prev.art
+    if (prev.canBeReinforced !== undefined) out.canBeReinforced = prev.canBeReinforced
+    if (prev.legends !== undefined) out.legends = prev.legends
+    if (out.points === undefined && prev.points !== undefined) out.points = prev.points
+    if (prev.art !== undefined) carried++
+    return out
+  })
+
+  // No destructivo: conservar heroes existentes que el parser NO re-encontró (p. ej.
+  // unidades Legend/legacy que Wahapedia ya no lista en la página de warscrolls).
+  const leftovers: Record<string, unknown>[] = []
+  for (const queue of prevById.values()) leftovers.push(...queue)
+  if (leftovers.length) {
+    merged.push(...leftovers)
+    console.error(
+      `  (conservados ${leftovers.length} units no re-encontrados: ${leftovers
+        .map((h) => h.name)
+        .join(', ')})`,
+    )
+  }
+
+  faction.heroes = merged
   await writeFile(filePath, JSON.stringify(faction, null, 2) + '\n', 'utf-8')
-  return { count: heroes.length, filePath }
+  console.error(`  (preservado art en ${carried}/${merged.length} units)`)
+  return { count: merged.length, filePath }
 }
 
 // ---------- entry ----------

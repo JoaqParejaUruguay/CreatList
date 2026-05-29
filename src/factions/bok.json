@@ -6,33 +6,39 @@
       "name": "Gorechosen Champions",
       "battleTraits": [
         {
-          "name": "Murder-Won Trophies Declare",
+          "name": "Murder-Won Trophies",
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
+          "flavor": "The Gorechosen have ripped countless trophies from the carcasses of worthy foes.",
+          "declare": "Pick a friendly GORECHOSEN CHAMPIONS HERO to be the target.",
           "effect": "Give the target 1 artefact of power from the ’Gorechosen Champions’ Army of Renown rules. **Designer’s Note:** This artefact of power is given to the HERO during the deployment phase, not during army composition."
         },
         {
-          "name": "Brutal Lashmaster Effect",
+          "name": "Brutal Lashmaster",
           "header": "Passive",
           "phaseColor": "navy",
+          "flavor": "A favoured Bloodstoker can drive even other champions to battle.",
           "effect": "Each time a friendly **Bloodstoker** uses the ’Whipped to Fury’ ability, another friendly GORECHOSEN CHAMPIONS HERO within its combat range can be picked to be the target of that ability instead of a non-HERO BLOODBOUND unit."
         },
         {
-          "name": "Legendary Slayers Effect",
+          "name": "Legendary Slayers",
           "header": "Passive",
           "phaseColor": "navy",
+          "flavor": "To be Gorechosen is to have slain hundreds, if not thousands.",
           "effect": "Blood-hungry weapons used by friendly GORECHOSEN CHAMPIONS units have Crit (Mortal)."
         },
         {
-          "name": "The Red God’s Eye Effect",
+          "name": "The Red God’s Eye",
           "header": "Passive",
           "phaseColor": "navy",
+          "flavor": "When the Gorechosen fight in unity, the Blood God's gaze is drawn. None would dare falter under such scrutiny.",
           "effect": "Friendly GORECHOSEN CHAMPIONS units have WARD (6+)."
         },
         {
-          "name": "Hate-Fuelled Killers Effect",
+          "name": "Hate-Fuelled Killers",
           "header": "Passive",
           "phaseColor": "navy",
+          "flavor": "Anger, hate and violence run through the veins of the Gorechosen, allowing them to ignore otherwise fatal blows.",
           "effect": "The first time each friendly GORECHOSEN CHAMPIONS unit would be destroyed, before removing it from play, roll a dice. On a 5+, that unit is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (1)** that unit."
         }
       ],
@@ -41,9 +47,10 @@
           "name": "Default",
           "items": [
             {
-              "name": "Crowned in Butchery Effect",
+              "name": "Crowned in Butchery",
               "header": "Passive",
               "phaseColor": "navy",
+              "flavor": "To yoke the lords of the Gorechosen demands a champion of singular, terrifying will.",
               "effect": "Add 20 to this unit’s control score while it is in combat."
             }
           ]
@@ -54,21 +61,25 @@
           "name": "Default",
           "items": [
             {
-              "name": "Warmonger’s Icon Declare",
+              "name": "Warmonger’s Icon",
               "header": "Once Per Battle, Any Combat Phase",
               "phaseColor": "red",
+              "flavor": "The personal standard of a warhorde's master inspires a frenzied devotion.",
+              "declare": "Pick this unit and up to D3 friendly GORECHOSEN CHAMPIONS units within this unit’s combat range to be the targets.",
               "effect": "The targets have STRIKE-FIRST for the rest of the turn."
             },
             {
-              "name": "The Scarring Blade Effect",
+              "name": "The Scarring Blade",
               "header": "Any Combat Phase",
               "phaseColor": "red",
+              "flavor": "It is said that wounds caused by this dagger never cease leaking blood - and that one who turns it upon themselves in bleak reverence will earn great favour.",
               "effect": "Allocate D3 damage points to this unit (ward rolls cannot be made for those damage points). For the rest of the turn, add X to the Attacks characteristic of melee weapons used by friendly GORECHOSEN CHAMPIONS units for the rest of the turn, where X is equal to the number of damage points allocated to this unit this turn by this ability. For the rest of the battle, this unit cannot use the ‘Hate-fuelled Killers’ ability and cannot be healed."
             },
             {
-              "name": "Bloodmist Skull Effect",
+              "name": "Bloodmist Skull",
               "header": "Passive",
               "phaseColor": "navy",
+              "flavor": "A thick sanguine pall spills from the mouth of this rune-carved skull, burning enemy projectiles to ash mid-flight.",
               "effect": "This unit has WARD (3+) against damage inflicted by shooting attacks."
             }
           ]
@@ -80,21 +91,27 @@
           "name": "Default",
           "items": [
             {
-              "name": "Skin of Brass Declare",
+              "name": "Skin of Brass",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "A shimmering skull manifests over a chosen champion, spilling gore upon them and granting their skin the hue and toughness of freshly forged brass.",
+              "declare": "Pick a friendly GORECHOSEN CHAMPIONS PRIEST to chant this prayer, pick a visible friendly unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
               "effect": "Until the start of your next turn, subtract 1 from the Rend characteristic of weapons used for attacks that target that friendly unit. If the chanting roll was 8+, you can pick another eligible unit to be a second target."
             },
             {
-              "name": "Cowed and Broken Declare",
+              "name": "Cowed and Broken",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "The priest channels Khorne's seething hatred through a Gorechosen, causing the bones of foes who stand in the way of worthier targets to agonisingly twist and snap.",
+              "declare": "Pick a friendly GORECHOSEN CHAMPIONS PRIEST to chant this prayer, pick a visible enemy unit within 12\" of them that is in combat with a friendly unit to be the target, then make a chanting roll of D6.",
               "effect": "Roll 8 dice. If the chanting roll was 8+, add 1 to each roll. For each 4+, inflict 1 mortal damage on the target."
             },
             {
-              "name": "Eruption of Apoplexy Declare",
+              "name": "Eruption of Apoplexy",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "The priest focuses the rage of all the battle's combatants into a single warrior, whose organs rupture under the strain - or whose entire body violently explodes in a magnificent shower of boiling gore and bone shrapnel.",
+              "declare": "Pick a friendly GORECHOSEN CHAMPIONS PRIEST to chant this prayer, pick a visible enemy unit within 12\" of them that is in combat with a friendly unit to be the target, then make a chanting roll of D6.",
               "effect": "Inflict D6 mortal damage on the target. If the target is destroyed, before removing the last model in that unit from play, inflict D3 mortal damage on every unit (friendly and enemy) within 6\" of that model, or D6 mortal damage instead if the chanting roll was 8+."
             }
           ]
@@ -105,9 +122,11 @@
           "name": "Default",
           "items": [
             {
-              "name": "Summon Wrath-Axe Declare",
+              "name": "Summon Wrath-Axe",
               "header": "Your Hero Phase",
               "phaseColor": "amber",
+              "flavor": "A Wrath-axe is a manifestation of Khorne's otherworldly anger, its razor-sharp edges glowing red-hot from the Blood God's rage. At signs of weakness or wizardry, such a blazing axe appears in the air, splitting reality with its downwards stroke.",
+              "declare": "If there is not a friendly **Wrath-axe** on the battlefield, pick a friendly BLADES OF KHORNE PRIEST to chant this prayer, then make a chanting roll of D6.",
               "effect": "Set up a **Wrath-axe** wholly within 12\" of the chanter, visible to them and more than 9\" from all enemy units."
             }
           ]
@@ -118,22 +137,58 @@
       "name": "The Baleful Lords",
       "battleTraits": [
         {
-          "name": "The Blood Tithe Effect",
-          "header": "Passive",
+          "name": "Born of Butchery",
+          "header": "Once Per Turn, Your Movement Phase",
+          "phaseColor": "gray",
+          "flavor": "So long as gore flows in rivers and hate chokes mortal souls, the Baleful Lords shall rise again and anew.",
+          "declare": "Pick a friendly non-UNIQUE BALEFUL LORDS unit that has been destroyed to be the target.",
+          "effect": "Roll a number of dice equal to the current battle round number plus the number of units (friendly and enemy) that have been destroyed this battle. If the roll contains 8 or more results of 3+, set up a replacement unit identical to the target on the battlefield, wholly within 7\" of the battlefield edge and more than 9\" from all enemy units."
+        },
+        {
+          "name": "Bellow of Hatred",
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "flavor": "The enmity released by this blood-curdling scream stuns nearby enemies.",
+          "declare": "Pick a friendly BALEFUL LORDS unit that has not used a RAMPAGE ability this turn to be the target.",
+          "effect": "For the rest of the turn, enemy units cannot use commands while they are in combat with the target. The target cannot use RAMPAGE abilities for the rest of the turn."
+        },
+        {
+          "name": "Mage-Eaters",
+          "header": "Once Per Turn (Army), Reaction: Opponent declared a SPELL ability",
           "phaseColor": "navy",
-          "effect": "Each time a unit is destroyed during the battle, you receive 1 **blood tithe point**."
+          "flavor": "Those who dare wield spells in the presence of these daemons are soon punished.",
+          "effect": "Make a magic-eater roll of D6. On a 3+, that spell is unbound. If the spell was unbound and the magic-eater roll was 5+, inflict D3 mortal damage on the caster."
         },
         {
-          "name": "Heads Must Roll Declare",
-          "header": "Once Per Turn, Any Hero Phase",
-          "phaseColor": "amber",
-          "effect": "Add 1 to the Rend characteristic of those units’ melee weapons until the start of your next turn."
+          "name": "First in His Sight",
+          "header": "Once Per Turn (Army), End of Enemy Turn",
+          "phaseColor": "navy",
+          "flavor": "Of all Khorne's daemon legions the Baleful Lords are highest in his favour, and the inferno of his rage burns hot in their immortal veins.",
+          "effect": "**Heal (D3)** each friendly BALEFUL LORDS HERO that is in combat."
         },
         {
-          "name": "Murderlust Declare",
-          "header": "Once Per Turn, Any Hero Phase",
-          "phaseColor": "amber",
-          "effect": "Each of those units can move D6\" (roll for each)."
+          "name": "Drawn by Blood",
+          "header": "Once Per Turn (Army), End of Your Turn",
+          "phaseColor": "purple",
+          "flavor": "For the Baleful Lords, nothing is more pressing than to commit atrocity.",
+          "declare": "Pick a friendly BALEFUL LORDS unit that has not used a RAMPAGE ability this turn to use this ability.",
+          "effect": "That unit can move D6\". It can end that move in combat but only with units it was in combat with at the start of the phase. If that unit destroyed any enemy units this turn, then instead: That unit can move 2D6\". It can end that move in combat with any units that had any damage points allocated to them this turn."
+        },
+        {
+          "name": "The Price of Mercy",
+          "header": "Once Per Turn (Army), End of Your Turn",
+          "phaseColor": "purple",
+          "flavor": "Inaction is hateful to all Khorne's daemons, but to the Baleful Lords, it is utterly anathemic.",
+          "declare": "You must use this ability. Pick each friendly BALEFUL LORDS unit that did not charge or use a FIGHT ability this turn to be a target.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict 1 mortal damage on the target."
+        },
+        {
+          "name": "Sunder the Sorcerous",
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "flavor": "The Baleful Lords are veterans of impossible battles across the mind-bending vistas of the Realm of Chaos. No mere spell, nor its caster, can oppose them.",
+          "declare": "Pick each enemy MANIFESTATION within 3\" of a friendly BALEFUL LORDS unit to be a target.",
+          "effect": "Roll 2D6 for each target. If the roll equals or exceeds the banishment value of the target: That target is banished and removed from play.Inflict D3 mortal damage on the enemy unit that summoned the target."
         }
       ],
       "heroicTraits": [
@@ -141,9 +196,10 @@
           "name": "Default",
           "items": [
             {
-              "name": "Unrivalled Battlelust Effect",
+              "name": "Unrivalled Battlelust",
               "header": "Once Per Battle (Army), Any Combat Phase",
               "phaseColor": "red",
+              "flavor": "With a terrifying roar, this marshal amongst Bloodthirsters goads their kin to even greater heights of carnage.",
               "effect": "For the rest of the turn, add 1 to the Attacks characteristic of friendly BALEFUL LORDS units while they are wholly within 12\" of this unit."
             }
           ]
@@ -151,130 +207,14 @@
       ],
       "artefactsOfPower": [
         {
-          "name": "The Anvil of Apotheosis",
-          "items": []
-        },
-        {
-          "name": "Step 1 - Set a Destiny Point Limit",
-          "items": []
-        },
-        {
-          "name": "Step 2 - Fill Out The Starting Warscroll",
-          "items": []
-        },
-        {
-          "name": "Step 3 - Pick an Archetype",
-          "items": []
-        },
-        {
-          "name": "Step 4 - Pick Your Hero's Origin And/Or Flaw",
-          "items": []
-        },
-        {
-          "name": "Origins",
+          "name": "Default",
           "items": [
             {
-              "name": "Titan Slayer Effect",
-              "header": "Passive -2DP",
-              "phaseColor": "navy",
-              "effect": "This unit cannot be picked to be the target of RAMPAGE abilities used by enemy units."
-            },
-            {
-              "name": "Red Raider Effect",
-              "header": "Passive -2DP",
-              "phaseColor": "navy",
-              "effect": "Add 1 to hit rolls for this unit if it charged in the same turn."
-            },
-            {
-              "name": "Hunter of Souls Effect",
-              "header": "Passive -2DP",
-              "phaseColor": "navy",
-              "effect": "You can re-roll run rolls for this unit."
-            },
-            {
-              "name": "Devoted Followers Effect",
-              "header": "Passive -6DP",
-              "phaseColor": "navy",
-              "effect": "While this unit is within the combat range of a friendly non-HERO unit, this unit is not visible to enemy units more than 6\" away."
-            }
-          ]
-        },
-        {
-          "name": "Flaws",
-          "items": [
-            {
-              "name": "A True Berserker Effect",
-              "header": "Passive +2DP",
-              "phaseColor": "navy",
-              "effect": "This unit has a maximum control score of 1 that cannot be modified."
-            },
-            {
-              "name": "Willing Sacrifice Effect",
-              "header": "Passive +3DP",
-              "phaseColor": "navy",
-              "effect": "This unit cannot be healed."
-            },
-            {
-              "name": "Khorne's Retribution Declare",
-              "header": "End of Any Turn +4DP",
-              "phaseColor": "purple",
-              "effect": "If an enemy unit has not been destroyed by this unit this battle, inflict 1 mortal damage on this unit."
-            },
-            {
-              "name": "Kin-Killer Declare",
-              "header": "End of Any Turn +4DP",
-              "phaseColor": "purple",
-              "effect": "Inflict D3 mortal damage on every other friendly unit within 3\" of this unit."
-            }
-          ]
-        },
-        {
-          "name": "Step 5 - Pick a Battle Mount",
-          "items": []
-        },
-        {
-          "name": "Step 6 - Pick any Battle Mount Upgrades",
-          "items": [
-            {
-              "name": "Pulverising Charge Declare",
-              "header": "Any Charge Phase",
-              "phaseColor": "orange",
-              "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
-            },
-            {
-              "name": "Anathemic Runescars Effect",
+              "name": "Crown of the Slaughterborn",
               "header": "Passive",
               "phaseColor": "navy",
-              "effect": "The unit has WARD (4+) against damage inflicted by SPELL abilities and abilities used by MANIFESTATIONS."
-            },
-            {
-              "name": "Eager Killer Effect",
-              "header": "Reaction: You declared a CHARGE ability for this hero",
-              "phaseColor": "navy",
-              "effect": "Add D3 to the charge roll."
-            },
-            {
-              "name": "Anointed with Gore Declare",
-              "header": "Any Combat Phase",
-              "phaseColor": "red",
-              "effect": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target."
-            }
-          ]
-        },
-        {
-          "name": "Step 7 - Pick any Other Upgrades",
-          "items": [
-            {
-              "name": "Ruthless Savagery Effect",
-              "header": "Passive",
-              "phaseColor": "navy",
-              "effect": "If an unmodified charge roll for this unit was 8+, it has STRIKE-FIRST for the rest of the turn."
-            },
-            {
-              "name": "Blind to All but Hate Declare",
-              "header": "End of Enemy Turn",
-              "phaseColor": "navy",
-              "effect": "Until the end of your next turn, add 1 to wound rolls for combat attacks that target that enemy unit."
+              "flavor": "A prize won on the battlefields of the Great Game, this spiked circlet of brass and iron torments stirring souls and ensures bloody wounds shall not heal.",
+              "effect": "Enemy units within 12\" of this unit cannot be healed and cannot have slain models returned to them."
             }
           ]
         }
@@ -298,11 +238,11 @@
       "meleeWeapons": [
         {
           "name": "Savage Maws and Goreslick Claws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Anti-HERO (+1 Rend)",
             "Blood-hungry"
@@ -313,25 +253,27 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "First of the Pack Effect",
+          "abilityName": "First of the Pack",
           "effect": "While this unit is wholly within 12\" of a friendly **Flesh Hounds** unit, add 2 to charge rolls for this unit. In addition, while any friendly **Flesh Hounds** units are wholly within 12\" of this unit, they can ignore the effect of the ‘Beast’ ability."
         },
         {
           "header": "Once Per Turn, Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Prey of the Blood God Effect",
+          "abilityName": "Prey of the Blood God",
           "effect": "If this unit’s quarry is on the battlefield, pick an enemy HERO to be this unit’s quarry. You can pick a HERO in reserve."
         },
         {
           "header": "Enemy Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Stalk the Prey Declare",
+          "abilityName": "Stalk the Prey",
+          "declare": "Pick this unit and up to 1 friendly **Flesh Hounds** unit to be the targets.",
           "effect": "Remove the targets from the battleeld and set them up again on the battleeld more than 6\" from this unit’s quarry and more than 9\" from all other enemy units. If picked to be a target, the unit of **Flesh Hounds** must also be set up wholly within 12\" of this unit."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Stalk the Prey Declare",
+          "abilityName": "Stalk the Prey",
+          "declare": "Pick this unit and up to 1 friendly **Flesh Hounds** unit to be the targets.",
           "effect": "Remove the targets from the battleeld and set them up again on the battleeld more than 6\" from this unit’s quarry and more than 9\" from all other enemy units. If picked to be a target, the unit of **Flesh Hounds** must also be set up wholly within 12\" of this unit."
         }
       ],
@@ -364,11 +306,11 @@
       "meleeWeapons": [
         {
           "name": "Brutal Fists",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "-",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 8,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": "-",
+          "dmg": 2,
           "abilities": [
             "Blood-hungry",
             "Crit (2 Hits)"
@@ -379,13 +321,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Brass Collar of Khorne Effect",
+          "abilityName": "Brass Collar of Khorne",
           "effect": "This unit can use UNBIND abilities as if it had WIZARD (1)."
         },
         {
           "header": "Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Bestial Leap Effect",
+          "abilityName": "Bestial Leap",
           "effect": "If this unit charged this phase, roll a dice. On a 3+, this unit can move 2D6\" as if it had FLY but must end that move in combat."
         }
       ],
@@ -401,8 +343,8 @@
         "Bloodbound"
       ],
       "art": "/heroes/scyla-anfingrimm.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "lord-of-khorne-on-juggernaut",
@@ -417,22 +359,22 @@
       "meleeWeapons": [
         {
           "name": "Wrathforged Axe",
-          "atk": "3+",
+          "atk": 6,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Blood-hungry"
           ]
         },
         {
           "name": "Juggernaut’s Brazen Hooves",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
           "abilities": [
             "Companion"
           ]
@@ -442,13 +384,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Lord of the Brass Stampede Effect",
+          "abilityName": "Lord of the Brass Stampede",
           "effect": "If this unit charged this turn, for the rest of the turn, add 1 to charge rolls for friendly BLADES OF KHORNE CAVALRY units while they are wholly within 12\" of this unit."
         },
         {
           "header": "Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Slaughterous Charge Declare",
+          "abilityName": "Slaughterous Charge",
+          "declare": "If this unit charged this turn, pick a visible enemy unit within 1\" of it to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -478,11 +421,11 @@
       "meleeWeapons": [
         {
           "name": "Blade of Blood",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "2",
+          "wnd": "3+",
           "rnd": 2,
-          "dmg": "",
+          "dmg": 2,
           "abilities": [
             "Blood-hungry",
             "Crit (Mortal)"
@@ -490,11 +433,11 @@
         },
         {
           "name": "Juggernaut’s Brazen Hooves",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
           "abilities": [
             "Anti-CAVALRY (+1 Rend)",
             "Companion"
@@ -505,13 +448,15 @@
         {
           "header": "Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Slaughterous Charge Declare",
+          "abilityName": "Slaughterous Charge",
+          "declare": "If this unit charged this turn, pick a visible enemy unit within 1\" of it to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         },
         {
           "header": "Once Per Battle, Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Herald of Trampling Death Declare",
+          "abilityName": "Herald of Trampling Death",
+          "declare": "Pick a friendly **Bloodcrushers** unit within this unit’s combat range to be the target.",
           "effect": "For the rest of the turn, weapons used by this unit and the target have Charge (+1 Damage)."
         }
       ],
@@ -543,11 +488,11 @@
       "meleeWeapons": [
         {
           "name": "Blade of Blood",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "2",
+          "wnd": "3+",
           "rnd": 2,
-          "dmg": "",
+          "dmg": 2,
           "abilities": [
             "Blood-hungry",
             "Crit (2 Hits)"
@@ -558,7 +503,7 @@
         {
           "header": "Reaction: You declared a FIGHT ability for this unit",
           "phaseColor": "navy",
-          "abilityName": "The Blood Must Flow Effect",
+          "abilityName": "The Blood Must Flow",
           "effect": "Pick a friendly **Bloodletters** unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved. For the rest of the turn, add 1 to hit rolls for combat attacks made by this unit and that friendly **Bloodletters** unit."
         }
       ],
@@ -591,11 +536,11 @@
       "meleeWeapons": [
         {
           "name": "Ensorcelled Axe",
-          "atk": "3+",
+          "atk": 4,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Blood-hungry"
           ]
@@ -605,13 +550,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Icon of the Blood God Effect",
+          "abilityName": "Icon of the Blood God",
           "effect": "If a friendly BLOODBOUND unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6."
         },
         {
           "header": "Once Per Battle (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Rage of Khorne Effect",
+          "abilityName": "Rage of Khorne",
           "effect": "Add 1 to the Attacks characteristics of melee weapons used by friendly BLOODBOUND units for the rest of the turn."
         }
       ],
@@ -641,11 +586,11 @@
       "meleeWeapons": [
         {
           "name": "Torture Blade and Blood Whip",
-          "atk": "3+",
-          "hit": "4+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Blood-hungry"
           ]
@@ -655,7 +600,8 @@
         {
           "header": "Once Per Turn (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Whipped to Fury Declare",
+          "abilityName": "Whipped to Fury",
+          "declare": "Pick a friendly non-HERO BLOODBOUND unit within this unit’s combat range to be the target.",
           "effect": "For the rest of the turn, the target can use CHARGE abilities even if it used a RUN ability in the same turn."
         }
       ],
@@ -685,11 +631,11 @@
       "meleeWeapons": [
         {
           "name": "Kingslayer Axe",
-          "atk": "3+",
+          "atk": 4,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 3,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 3,
           "abilities": [
             "Blood-hungry",
             "Crit (2 Hits)"
@@ -700,13 +646,14 @@
         {
           "header": "Reaction: Opponent declared a command for a unit within 8\" of this unit",
           "phaseColor": "navy",
-          "abilityName": "Trophies of Glorious Deaths Effect",
+          "abilityName": "Trophies of Glorious Deaths",
           "effect": "Roll a dice. On an 5+, that command has no effect, it still counts as having been used and the command points spent to use it are still lost. This reaction cannot be used more than once per command."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Killer of Kings Declare",
+          "abilityName": "Killer of Kings",
+          "declare": "Pick each enemy unit and MANIFESTATION in combat with this unit to be a target.",
           "effect": "Roll 2D6 for each target. If the roll exceeds the target’s Health characteristic, 1 model from that unit is slain or, if the target is a MANIFESTATION, it is automatically destroyed."
         }
       ],
@@ -736,22 +683,22 @@
       "meleeWeapons": [
         {
           "name": "Flesh Hound’s Blood‑dark Claws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Companion"
           ]
         },
         {
           "name": "Axe of Khorne",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "2",
+          "wnd": "3+",
           "rnd": 2,
-          "dmg": "",
+          "dmg": 2,
           "abilities": [
             "Blood-hungry"
           ]
@@ -761,13 +708,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Lord of the Bloodbound Effect",
+          "abilityName": "Lord of the Bloodbound",
           "effect": "Add 1 to wound rolls for friendly BLOODBOUND INFANTRY units while they are wholly within 12\" of this unit."
         },
         {
           "header": "Once Per Turn (Army), Your Combat Phase",
           "phaseColor": "red",
-          "abilityName": "**’bring Me Their Skull!’** Declare",
+          "abilityName": "’bring Me Their Skull!’",
+          "declare": "Pick another friendly BLOODBOUND INFANTRY HERO wholly within 12\" of this unit to be the target.",
           "effect": "The target has STRIKE-FIRST for the rest of the turn."
         }
       ],
@@ -798,11 +746,11 @@
       "meleeWeapons": [
         {
           "name": "Ritual Dagger",
-          "atk": "3+",
+          "atk": 2,
           "hit": "3+",
-          "wnd": "2",
-          "rnd": "D3",
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D3",
           "abilities": [
             "Blood-hungry"
           ]
@@ -812,7 +760,8 @@
         {
           "header": "Once Per Battle (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Desecrating Blood Runes Declare",
+          "abilityName": "Desecrating Blood Runes",
+          "declare": "Pick an objective or terrain feature within this unit’s combat range to be the target.",
           "effect": "For the rest of the battle, add 1 to wound rolls for combat attacks made by friendly BLOODBOUND units while they are wholly within 12\" of the target."
         }
       ],
@@ -843,11 +792,11 @@
       "meleeWeapons": [
         {
           "name": "Brazen Anvil",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 3,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
           "abilities": [
             "Anti-MONSTER (+1 Rend)",
             "Blood-hungry"
@@ -858,13 +807,15 @@
         {
           "header": "Once Per Battle (Army), Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Tempered by Fury Declare",
+          "abilityName": "Tempered by Fury",
+          "declare": "Pick another friendly BLOODBOUND HERO within 8\" of this unit to be the target.",
           "effect": "Pick 1 of the target’s melee weapons. Add 1 to the Rend characteristic of that weapon for the rest of the battle."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Bone-Crushing Strikes Declare",
+          "abilityName": "Bone-Crushing Strikes",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a dice. If the roll is equal to or less than the target’s Control characteristic, the target has STRIKE-LAST for the rest of the turn."
         }
       ],
@@ -894,11 +845,11 @@
       "meleeWeapons": [
         {
           "name": "The Slayer Sword",
-          "atk": "2+",
-          "hit": "3+",
-          "wnd": "2",
+          "atk": 6,
+          "hit": "2+",
+          "wnd": "3+",
           "rnd": 2,
-          "dmg": "",
+          "dmg": 2,
           "abilities": [
             "Anti-HERO (+1 Rend)",
             "Blood-hungry"
@@ -909,19 +860,21 @@
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Heroes’ Bane Declare",
+          "abilityName": "Heroes’ Bane",
+          "declare": "Pick an enemy HERO in combat with this unit to be the target.",
           "effect": "For the rest of the turn, while the target is in combat with this unit, this unit has STRIKE-FIRST but all of its combat attacks must target that enemy HERO."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "The Eternal Duel Effect",
+          "abilityName": "The Eternal Duel",
           "effect": "If an enemy HERO had any damage points allocated to it by this unit’s combat attacks this turn and that HERO was destroyed this turn, **Heal (X)** this unit, where X is the number of damage points this unit has."
         },
         {
           "header": "Once Per Battle (Army), End of Enemy Turn",
           "phaseColor": "navy",
-          "abilityName": "Drawn by Blood Declare",
+          "abilityName": "Drawn by Blood",
+          "declare": "Pick an enemy HERO unit that used a FIGHT ability this turn to be the target.",
           "effect": "Remove this unit from the battlefield and set it up again on the battlefield in combat with the target and not in combat with any other enemy units."
         }
       ],
@@ -953,11 +906,11 @@
       "meleeWeapons": [
         {
           "name": "Bloodbathed Weapon",
-          "atk": "3+",
+          "atk": 4,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Blood-hungry"
           ]
@@ -967,13 +920,14 @@
         {
           "header": "Once Per Turn, Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Blood Sacrifice Declare",
+          "abilityName": "Blood Sacrifice",
+          "declare": "Pick a unit (friendly or enemy) within this unit’s combat range to be the target.",
           "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll.This unit gains 1 ritual point."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Scorn of Sorcery Effect",
+          "abilityName": "Scorn of Sorcery",
           "effect": "This unit can use UNBIND abilities as if it had WIZARD (1)."
         }
       ],
@@ -1004,11 +958,11 @@
       "meleeWeapons": [
         {
           "name": "Axe of Khorne",
-          "atk": "3+",
+          "atk": 6,
           "hit": "3+",
-          "wnd": "2",
-          "rnd": 3,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3,
           "abilities": [
             "Crit (Mortal)",
             "Blood-hungry"
@@ -1019,25 +973,26 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Ascended Warlord Effect",
+          "abilityName": "Ascended Warlord",
           "effect": "Roll a dice. On a 3+, add 1 to the Attacks characteristic of this unit’s **Axe of Khorne** for each other friendly BLADES OF KH0RNE unit that is within this unit’s combat range and is in combat."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Ascended Warlord Effect",
+          "abilityName": "Ascended Warlord",
           "effect": "Roll a dice. On a 3+, add 1 to the Attacks characteristic of this unit’s **Axe of Khorne** for each other friendly BLADES OF KH0RNE unit that is within this unit’s combat range and is in combat."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Reality Splitting Axe Declare",
+          "abilityName": "Reality Splitting Axe",
+          "declare": "Pick an enemy unit that had any damage points allocated to it this turn by combat attacks made by this unit to be the target.",
           "effect": "Roll a dice. On a 5+, 1 model in that unit is slain."
         },
         {
           "header": "Reaction: Opponent declared a SPELL ability",
           "phaseColor": "navy",
-          "abilityName": "Loathe the Arcane Effect",
+          "abilityName": "Loathe the Arcane",
           "effect": "This unit can use this ability if it is not in combat. This unit can move 3\" but must end that move closer to the unit that used the SPELL ability. It cannot move into combat during any part of that move."
         }
       ],
@@ -1072,11 +1027,11 @@
       "meleeWeapons": [
         {
           "name": "Axe of Khorne",
-          "atk": "3+",
+          "atk": 6,
           "hit": "3+",
-          "wnd": "2",
+          "wnd": "3+",
           "rnd": 2,
-          "dmg": "",
+          "dmg": 2,
           "abilities": [
             "Crit (Mortal)",
             "Blood-hungry"
@@ -1084,11 +1039,11 @@
         },
         {
           "name": "Grizzlemaw's Blood-dark Claws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Anti-WIZARD (+1 Rend)",
             "Companion"
@@ -1099,19 +1054,22 @@
         {
           "header": "Once Per Turn (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Master of the Goretide Declare",
+          "abilityName": "Master of the Goretide",
+          "declare": "Spend 3 **blood tithe points** and pick a friendly BLOODBOUND unit that started the battle with 3 or more models and that has been destroyed to be the target.",
           "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 6\" of the battlefield edge and more than 9\" from all enemy units."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Reality-Splitting Axe Declare",
+          "abilityName": "Reality-Splitting Axe",
+          "declare": "Pick an enemy unit that had any damage points allocated to it this turn by combat attacks made by this unit to be the target.",
           "effect": "Roll a dice. On a 5+, 1 model in that unit is slain."
         },
         {
           "header": "Once Per Battle, Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Retinue of Blood Declare",
+          "abilityName": "Retinue of Blood",
+          "declare": "Pick each friendly BLOODBOUND HERO within this unit’s combat range to be the targets.",
           "effect": "The target’s melee weapons have **Charge**** (+1 Damage)** for the rest of the turn."
         }
       ],
@@ -1145,11 +1103,11 @@
       "meleeWeapons": [
         {
           "name": "The Bloodstorm Blades",
-          "atk": "3+",
+          "atk": 6,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Blood-hungry",
             "Crit (2 Hits)"
@@ -1160,13 +1118,14 @@
         {
           "header": "Any Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "The Slaughterborn Declare",
+          "abilityName": "The Slaughterborn",
+          "declare": "This unit can only use this ability if it has been destroyed.",
           "effect": "Roll 2D6. On an 8+, set up a replacement unit on the battlefield more than 9\" from all enemy units."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Murderous Paragon Effect",
+          "abilityName": "Murderous Paragon",
           "effect": "If this unit is in combat, add 1 to the Attacks characteristic of melee weapons used by friendly **Wrathmongers** units while they are wholly within 12\" of this unit."
         }
       ],
@@ -1197,22 +1156,22 @@
       "meleeWeapons": [
         {
           "name": "Axe of Khorne",
-          "atk": "3+",
+          "atk": 4,
           "hit": "3+",
-          "wnd": "2",
-          "rnd": 3,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 3,
           "abilities": [
             "Blood-hungry"
           ]
         },
         {
           "name": "Flesh Hound’s Blood‑dark Claws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Companion"
           ]
@@ -1222,19 +1181,22 @@
         {
           "header": "Once Per Battle (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Howl of Blood-Curdling Savagery Declare",
+          "abilityName": "Howl of Blood-Curdling Savagery",
+          "declare": "If this unit is in combat, pick a visible friendly BLOODBOUND unit that is wholly within 12\" of this unit and not in combat to be the target. Then, make a charge roll of 2D6.",
           "effect": "The target can move a distance up to the value of the charge roll. That unit can move through the combat ranges of any enemy units and must end that move within 1/2\" of a visible enemy unit. If it does so, the target has charged."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Howl of Blood-Curdling Savagery Declare",
+          "abilityName": "Howl of Blood-Curdling Savagery",
+          "declare": "If this unit is in combat, pick a visible friendly BLOODBOUND unit that is wholly within 12\" of this unit and not in combat to be the target. Then, make a charge roll of 2D6.",
           "effect": "The target can move a distance up to the value of the charge roll. That unit can move through the combat ranges of any enemy units and must end that move within 1/2\" of a visible enemy unit. If it does so, the target has charged."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Reality-Splitting Axe Declare",
+          "abilityName": "Reality-Splitting Axe",
+          "declare": "This unit can use this ability even if it has been destroyed. Pick an enemy HERO that was allocated any damage points by this unit’s **Axe of Khorne** this turn to be the target.",
           "effect": "Roll a dice. On a 5+, the target is automatically destroyed and cannot be replaced for the rest of the battle."
         }
       ],
@@ -1265,11 +1227,11 @@
       "meleeWeapons": [
         {
           "name": "Slaupnir",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "2",
+          "wnd": "3+",
           "rnd": 2,
-          "dmg": "",
+          "dmg": 2,
           "abilities": [
             "Blood-hungry",
             "Charge (+1 Damage)"
@@ -1280,25 +1242,28 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Borne on Wings of Blood Declare",
+          "abilityName": "Borne on Wings of Blood",
+          "declare": "Pick this unit if it has not been deployed.",
           "effect": "Set up this unit in reserve soaring above the battlefield. It has now been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Borne on Wings of Blood Declare",
+          "abilityName": "Borne on Wings of Blood",
+          "declare": "Pick this unit if it has not been deployed.",
           "effect": "Set up this unit in reserve soaring above the battlefield. It has now been deployed."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "The Red Angel of Slaughter Declare",
+          "abilityName": "The Red Angel of Slaughter",
+          "declare": "Pick this unit if it is **soaring above the battlefield**.",
           "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units. Then, pick a visible enemy unit within 10\" of this unit and roll a dice. On a 2+, inflict an amount of mortal damage on that unit equal to the roll."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "The Gaze of Khorne Effect",
+          "abilityName": "The Gaze of Khorne",
           "effect": "If a friendly BLOODBOUND unit wholly within 12\" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6. However, friendly BLOODBOUND units cannot use RETREAT abilities while they are within 12\" of this unit."
         }
       ],
@@ -1317,8 +1282,8 @@
         "Bloodbound"
       ],
       "art": "/heroes/valkia-the-bloody.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "bloodthirster-of-insensate-rage",
@@ -1333,11 +1298,11 @@
       "meleeWeapons": [
         {
           "name": "Great Axe of Khorne",
-          "atk": "3+",
-          "hit": "2+",
-          "wnd": "2",
-          "rnd": 5,
-          "dmg": "",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 5,
           "abilities": [
             "Anti-INFANTRY (+1 Rend)",
             "Blood-hungry"
@@ -1348,25 +1313,27 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Outrageous Carnage Effect",
+          "abilityName": "Outrageous Carnage",
           "effect": "Each time an attack made by this unit scores a critical hit, inflict D3 mortal damage on each enemy unit within 8\" of it after the FIGHT ability has been resolved (and continue the attack sequence)."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Great Axe of Khorne** is 3."
         },
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Shattering Charge Declare",
+          "abilityName": "Shattering Charge",
+          "declare": "If this unit charged this turn, pick an enemy unit within 1\" of it to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, inflict an additional 3 mortal damage on it."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Shattering Charge Declare",
+          "abilityName": "Shattering Charge",
+          "declare": "If this unit charged this turn, pick an enemy unit within 1\" of it to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, inflict an additional 3 mortal damage on it."
         }
       ],
@@ -1428,25 +1395,28 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Mighty Axe of Khorne** is 4 ."
         },
         {
           "header": "Once Per Turn (Army), Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Beckon the Hunt Declare",
+          "abilityName": "Beckon the Hunt",
+          "declare": "Pick a friendly non-UNIQUE BLADES OF KHORNE DAEMON unit to be the target.",
           "effect": "For the rest of the turn, when making charge rolls for the target, roll l additional dice, to a maximum of 3, and discard 1 dice of your choice."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Ensnaring Lash Declare",
+          "abilityName": "Ensnaring Lash",
+          "declare": "Pick an enemy MONSTER in combat with this unit to be the target.",
           "effect": "If the target is in combat with this unit when the target is picked to use a FIGHT ability: It must pick this unit to be the target of the pile-in move (Core Rules, 15.3).Subtract 1 from hit rolls and wound rolls for attacks made as part of that FIGHT ability against this unit."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Ensnaring Lash Declare",
+          "abilityName": "Ensnaring Lash",
+          "declare": "Pick an enemy MONSTER in combat with this unit to be the target.",
           "effect": "If the target is in combat with this unit when the target is picked to use a FIGHT ability: It must pick this unit to be the target of the pile-in move (Core Rules, 15.3).Subtract 1 from hit rolls and wound rolls for attacks made as part of that FIGHT ability against this unit."
         }
       ],
@@ -1479,22 +1449,22 @@
       "meleeWeapons": [
         {
           "name": "Slaughter",
-          "atk": "3+",
-          "hit": "2+",
-          "wnd": "2",
-          "rnd": 4,
-          "dmg": "",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 4,
           "abilities": [
             "Blood-hungry"
           ]
         },
         {
           "name": "Carnage",
-          "atk": "3+",
-          "hit": "2+",
-          "wnd": "2",
-          "rnd": 8,
-          "dmg": "",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 8,
           "abilities": [
             "Crit (Mortal)"
           ]
@@ -1504,25 +1474,27 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Skarbrand’s Rage Effect",
+          "abilityName": "Skarbrand’s Rage",
           "effect": "While this unit has 10 or more damage points, or if it did not use a FIGHT ability last turn, the effects of the ’Blood-drenched’ ability apply to this unit."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Inescapable Wrath Effect",
+          "abilityName": "Inescapable Wrath",
           "effect": "Add 1 to the number of dice rolled when making charge rolls for this unit, to a maximum of 3."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Roar of Total Rage Declare",
+          "abilityName": "Roar of Total Rage",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll either 3 dice or a number of dice equal to the number of damage points this unit has. For each 4+, inflict 1 mortal damage on the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Roar of Total Rage Declare",
+          "abilityName": "Roar of Total Rage",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll either 3 dice or a number of dice equal to the number of damage points this unit has. For each 4+, inflict 1 mortal damage on the target."
         }
       ],
@@ -1584,31 +1556,34 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Battle Damaged Effect",
+          "abilityName": "Battle Damaged",
           "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Mighty Axe of Khorne and Bloodflail** is 4."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Wrathful Dominance Effect",
+          "abilityName": "Wrathful Dominance",
           "effect": "Add I to hit rolls for this unit’s attacks that target an enemy HERO."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Vengeance of Khorne Declare",
+          "abilityName": "Vengeance of Khorne",
+          "declare": "Pick an enemy HERO in combat with this unit to be the target.",
           "effect": "Roll 8 dice. For each 4+, inflict 1 mortal damage on the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Vengeance of Khorne Declare",
+          "abilityName": "Vengeance of Khorne",
+          "declare": "Pick an enemy HERO in combat with this unit to be the target.",
           "effect": "Roll 8 dice. For each 4+, inflict 1 mortal damage on the target."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Commander of Tyrants Declare",
+          "abilityName": "Commander of Tyrants",
+          "declare": "Pick another visible friendly non-UNIQUE BLADES OF KHORNE DAEMON unit to be the target.",
           "effect": "Add 1 to the Attacks characteristic of each target’s melee weapons for the rest of the turn."
         }
       ],
@@ -1641,11 +1616,11 @@
       "meleeWeapons": [
         {
           "name": "Blade of Blood and Hellblades",
-          "atk": "3+",
+          "atk": 7,
           "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Blood-hungry",
             "Crit (Mortal)"
@@ -1656,13 +1631,14 @@
         {
           "header": "Once Per Turn (Army), Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Offering of Blood Declare",
+          "abilityName": "Offering of Blood",
+          "declare": "Pick a friendly unit within 3\" of this unit to be the target.",
           "effect": "Allocate 3 damage points to the target (ward rolls cannot be made for those damage points). For the rest of the turn, add 1 to this unit’s power level, to a maximum of 2."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Blood Marked Effect",
+          "abilityName": "Blood Marked",
           "effect": "This unit has WARD (4+) against damage inflicted by SPELL abilities and abilities used by MANIFESTATIONS."
         }
       ],
@@ -1694,11 +1670,11 @@
       "meleeWeapons": [
         {
           "name": "Blood-dark Claws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry",
             "Companion"
@@ -1709,13 +1685,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Beast Effect",
+          "abilityName": "Beast",
           "effect": "This unit has a maximum control score of 1."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Hunters of Mystics Effect",
+          "abilityName": "Hunters of Mystics",
           "effect": "If the casting roll for an enemy WIZARD within 12\" of this unit contains 2 or more results of 1 or 2, the spell is miscast. If the chanting roll for an enemy PRIEST within 12\" of this unit is an unmodified 2, the prayer fails and its effect is not resolved. In addition, your opponent cannot give that PRIEST any ritual points for the rest of the phase."
         }
       ],
@@ -1743,11 +1719,11 @@
       "meleeWeapons": [
         {
           "name": "Juggernaut’s Brazen Hooves",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
           "abilities": [
             "Anti-CAVALRY (+1 Rend)",
             "Companion"
@@ -1755,11 +1731,11 @@
         },
         {
           "name": "Bloodcrusher Hellblade",
-          "atk": "3+",
+          "atk": 3,
           "hit": "3+",
-          "wnd": "1",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry",
             "Crit (Mortal)"
@@ -1770,7 +1746,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Crushing Onslaught Effect",
+          "abilityName": "Crushing Onslaught",
           "effect": "If the unmodified charge roll for this unit is 8+: For the rest of the phase, this unit can pass through models in enemy units.Enemy CAVALRY units passed through by this unit in this phase cannot make pile-in moves for the rest of the turn."
         }
       ],
@@ -1800,11 +1776,11 @@
       "meleeWeapons": [
         {
           "name": "Gorebathed Glaive or Axe",
-          "atk": "3+",
+          "atk": 3,
           "hit": "3+",
-          "wnd": "1",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry",
             "Charge (+1 Damage)"
@@ -1812,11 +1788,11 @@
         },
         {
           "name": "Juggernaut’s Brazen Hooves",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
           "abilities": [
             "Companion"
           ]
@@ -1826,7 +1802,8 @@
         {
           "header": "Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Slaughterous Charge Declare",
+          "abilityName": "Slaughterous Charge",
+          "declare": "If this unit charged this turn, pick a visible enemy unit within 1\" of it to be the target.",
           "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
         }
       ],
@@ -1855,11 +1832,11 @@
       "meleeWeapons": [
         {
           "name": "Bloodcrusher Hellblade",
-          "atk": "3+",
+          "atk": 2,
           "hit": "3+",
-          "wnd": "1",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Charge (+1 Damage)",
             "Crit (Mortal)"
@@ -1867,11 +1844,11 @@
         },
         {
           "name": "Juggernaut’s Brazen Hooves",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": "D3",
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
           "abilities": [
             "Anti-CAVALRY (+1 Rend)",
             "Companion"
@@ -1882,7 +1859,8 @@
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "Brass Stampede Declare",
+          "abilityName": "Brass Stampede",
+          "declare": "If this unit charged this turn, pick an enemy unit in combat with it to be the target.",
           "effect": "Roll a dice. On a 3+, this unit can move 2D6\". It can pass through models in the target unit and must end that move in combat."
         }
       ],
@@ -1912,11 +1890,11 @@
       "meleeWeapons": [
         {
           "name": "Goreweapons",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry",
             "Crit (Auto-wound)"
@@ -1927,7 +1905,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "No Respite Effect",
+          "abilityName": "No Respite",
           "effect": "While this unit is contesting an objective you do not control, it has WARD (5+)."
         }
       ],
@@ -1955,11 +1933,11 @@
       "meleeWeapons": [
         {
           "name": "Hellblade",
-          "atk": "3+",
+          "atk": 2,
           "hit": "3+",
-          "wnd": "1",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry",
             "Crit (Mortal)"
@@ -1970,7 +1948,7 @@
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Ceaseless Violence Effect",
+          "abilityName": "Ceaseless Violence",
           "effect": "If this unit is in combat, it can move 3\". It can pass through the combat ranges of enemy units and must end that move in combat."
         }
       ],
@@ -2000,11 +1978,11 @@
       "meleeWeapons": [
         {
           "name": "Reaver Blades and Axes",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry"
           ]
@@ -2014,7 +1992,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**blood for the Blood God!** Effect",
+          "abilityName": "Blood for the Blood God!",
           "effect": "Add 1 to the Rend characteristic of this unit’s melee weapons if it charged in the same turn."
         }
       ],
@@ -2042,11 +2020,11 @@
       "meleeWeapons": [
         {
           "name": "Weapons of the Hunt",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry",
             "Crit (2 Hits)"
@@ -2057,13 +2035,13 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "The Scent of Blood Effect",
+          "abilityName": "The Scent of Blood",
           "effect": "This unit can use the ‘Normal Move’ ability as if it were your movement phase."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Pack Hunters Effect",
+          "abilityName": "Pack Hunters",
           "effect": "While this unit is wholly within 12\" of a friendly **Flesh Hounds** unit or a friendly Karanak, this unit’s combat attacks score critical hits on unmodified hit rolls of 5+."
         }
       ],
@@ -2090,11 +2068,11 @@
       "meleeWeapons": [
         {
           "name": "Daemonforged Weapons",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Blood-hungry",
             "Crit (2 Hits)"
@@ -2105,7 +2083,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Trial of Skulls Effect",
+          "abilityName": "Trial of Skulls",
           "effect": "Add 8 to this unit’s control score while it is in combat."
         }
       ],
@@ -2133,11 +2111,11 @@
       "meleeWeapons": [
         {
           "name": "Wrath-flails",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry",
             "Crit (2 Hits)"
@@ -2148,13 +2126,14 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Crimson Haze Effect",
+          "abilityName": "Crimson Haze",
           "effect": "While this unit is in combat, add 1 to the Attacks characteristic of melee weapons used by friendly BLOODBOUND units, excluding Wrathmongers units, while they are wholly within 12\" of this unit."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Bloodfury Declare",
+          "abilityName": "Bloodfury",
+          "declare": "Pick a visible enemy model within 3\" of this unit to be the target.",
           "effect": "Both players roll off. If you win the roll-off, pick a melee weapon that the target is armed with. Your opponent must pick a visible unit in their army within 3\" of the target (they can pick the target’s own unit, and even if it is a single-model unit). Your opponent must resolve combat attacks for the target using the melee weapon you picked against the unit they picked."
         }
       ],
@@ -2181,11 +2160,11 @@
       "meleeWeapons": [
         {
           "name": "Reaver Blades and Axes",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry"
           ]
@@ -2195,13 +2174,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**blood for the Blood God!** Effect",
+          "abilityName": "Blood for the Blood God!",
           "effect": "Add 1 to the Rend characteristic of this unit’s melee weapons if it charged in the same turn."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Grisly Trophies Effect",
+          "abilityName": "Grisly Trophies",
           "effect": "If this unit is in a **Blades of Khorne** army and any enemy models were slain this turn by this unit’s attacks, you gain 1 **blood tithe point**."
         }
       ],
@@ -2214,8 +2193,8 @@
         "Bloodbound"
       ],
       "art": "/heroes/garreks-reavers.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "gorechosen-of-dromm",
@@ -2229,11 +2208,11 @@
       "meleeWeapons": [
         {
           "name": "Weapons of Wrath",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Blood-hungry",
             "Crit (Mortal)"
@@ -2244,7 +2223,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Dromm, Wounder of Worlds Effect",
+          "abilityName": "Dromm, Wounder of Worlds",
           "effect": "While this unit’s **Dromm, Wounder of Worlds**, is on the battlefield, it has PRIEST (1) and can use UNBIND abilities as if it had WIZARD (1)."
         }
       ],
@@ -2257,8 +2236,8 @@
         "Bloodbound"
       ],
       "art": "/heroes/gorechosen-of-dromm.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "kamandoras-blades",
@@ -2272,11 +2251,11 @@
       "meleeWeapons": [
         {
           "name": "Bloodied Weapons",
-          "atk": "3+",
+          "atk": 5,
           "hit": "3+",
-          "wnd": "2",
+          "wnd": "3+",
           "rnd": 2,
-          "dmg": "",
+          "dmg": 2,
           "abilities": [
             "Blood-hungry"
           ]
@@ -2286,19 +2265,20 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Khornate Hound Effect",
+          "abilityName": "Khornate Hound",
           "effect": "This unit’s **Kannat** is a token. Each time you declare a FIGHT ability for this unit while its **Kannat** is on the battlefield, as a reaction, you can remove its **Kannat** from the battlefield and then add 1 to the Rend characteristic of this unit’s **Bloodied Weapons** for the rest of the phase."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Khornate Hound Effect",
+          "abilityName": "Khornate Hound",
           "effect": "This unit’s **Kannat** is a token. Each time you declare a FIGHT ability for this unit while its **Kannat** is on the battlefield, as a reaction, you can remove its **Kannat** from the battlefield and then add 1 to the Rend characteristic of this unit’s **Bloodied Weapons** for the rest of the phase."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "**gather the Skulls!** Declare",
+          "abilityName": "Gather the Skulls!",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. If the roll exceeds the target’s Health characteristic, 1 model in the target unit is slain and you earn 1 blood tithe point."
         }
       ],
@@ -2311,8 +2291,8 @@
         "Bloodbound"
       ],
       "art": "/heroes/kamandoras-blades.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "magores-fiends",
@@ -2327,22 +2307,22 @@
       "meleeWeapons": [
         {
           "name": "Goreaxe",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "1",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
           "rnd": 1,
-          "dmg": "",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry"
           ]
         },
         {
           "name": "Blood-dark Claws",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": 1,
-          "dmg": "",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
           "abilities": [
             "Blood-hungry",
             "Anti-WIZARD (+1 Rend)",
@@ -2354,7 +2334,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "No Respite Effect",
+          "abilityName": "No Respite",
           "effect": "Each time a model in this unit is slain by a combat attack and that model was in combat with the attacking unit, roll 2 dice. For each 5+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
         }
       ],
@@ -2367,8 +2347,8 @@
         "Bloodbound"
       ],
       "art": "/heroes/magores-fiends.jpg",
-      "legends": true,
-      "canBeReinforced": false
+      "canBeReinforced": false,
+      "legends": true
     },
     {
       "id": "khorgorath",
@@ -2383,11 +2363,11 @@
       "meleeWeapons": [
         {
           "name": "Claws and Fangs",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "1",
-          "rnd": 2,
-          "dmg": "",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
           "abilities": [
             "Companion"
           ]
@@ -2397,19 +2377,21 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Horrific Predators Declare",
+          "abilityName": "Horrific Predators",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Horrific Predators Declare",
+          "abilityName": "Horrific Predators",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Feast Upon Their Bones Effect",
+          "abilityName": "Feast Upon Their Bones",
           "effect": "Subtract 3 from the control scores of enemy non-MONSTER units while they are in combat with this unit."
         }
       ],
@@ -2476,13 +2458,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Grind Their Bones, Seize Their Skulls Effect",
+          "abilityName": "Grind Their Bones, Seize Their Skulls",
           "effect": "If any enemy models are slain by a FIGHT ability used by this unit, after that FIGHT ability has been resolved, this unit can immediately use a SHOOT ability as if it were your shooting phase."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Gruesome Bombardment Effect",
+          "abilityName": "Gruesome Bombardment",
           "effect": "If any damage points are allocated to an enemy unit by a SHOOT ability used by this unit, subtract 3 from that enemy unit’s control score for the rest of the turn."
         }
       ],
@@ -2507,25 +2489,27 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Words of Hate Effect",
+          "abilityName": "Words of Hate",
           "effect": "While this terrain feature has an **Invoker**: Add l to chanting rolls for the **Invoker**.The **Invoker** cannot use MOVE abilities.Instead of measuring range or visibility to the **Invoker**, measure to this terrain feature instead.All attacks that would target the **Invoker** target this terrain feature instead.If this terrain feature is destroyed, before removing it from the battlefield, inflict D3 mortal damage on the **Invoker**. Then, set up the **Invoker** on the battlefield wholly within 3\" of this terrain feature and not in combat. That unit is no longer an **Invoker**. If it is not possible to set up the **Invoker**, it is slain."
         },
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Ascend the Altar Declare",
+          "abilityName": "Ascend the Altar",
+          "declare": "If this terrain feature does not have an Invoker, pick a friendly BLADES OF KHORNE INFANTRY PRIEST within 3\" of it and not in combat to be the target.",
           "effect": "Place the target on this terrain feature. The target is now an **Invoker** (see ’Words of Hate’)."
         },
         {
           "header": "Once Per Turn, Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Hatred of Sorcery Declare",
+          "abilityName": "Hatred of Sorcery",
+          "declare": "If this terrain feature has an Invoker, pick up to D3 enemy ENDLESS SPELLS within 18\" of this terrain feature to be the targets(s) and make a banishment roll of 2D6 for each target.",
           "effect": "Resolve the effect of the ’Banish Manifestation’ ability for each target. If any ENDLESS SPELLS are banished by this ability, you gain 1 **blood tithe point**."
         },
         {
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "abilityName": "Descend the Altar Effect",
+          "abilityName": "Descend the Altar",
           "effect": "If this terrain feature has an Invoker that was not placed on it this turn, set up the **Invoker** on the battlefield wholly within 6\" of this terrain feature and not in combat. That unit is no longer an **Invoker**."
         }
       ],
@@ -2547,7 +2531,8 @@
         {
           "header": "Once Per Turn, Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Sigil of Doom Declare",
+          "abilityName": "Sigil of Doom",
+          "declare": "Pick a visible friendly BLADES OF KHORNE unit wholly within 8\" of this MANIFESTATION to be the target. Then, pick a BLOOD TITHE ability that you have not unlocked this battle.",
           "effect": "Roll a dice. If the roll equals or exceeds the the **blood tithe** points cost of the chosen ability, until the start of your next turn, the target can use the chosen ability as if it had been unlocked."
         }
       ],
@@ -2571,24 +2556,24 @@
       "meleeWeapons": [
         {
           "name": "Stream of Molten Blood",
-          "atk": "4+",
-          "hit": "3+",
-          "wnd": "-",
-          "rnd": "D3",
-          "dmg": ""
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Multiple Parts Effect",
+          "abilityName": "Multiple Parts",
           "effect": "When a number of damage points equal to this MANIFESTATION’s Health characteristic are allocated to it, this MANIFESTATION is destroyed and both its parts are removed from play. Each time this MANIFESTATION moves, both its parts must end within 8\" of each other. Each part of this MANIFESTATION is armed with a **Stream of Molten Blood**."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Hexgorgers Effect",
+          "abilityName": "Hexgorgers",
           "effect": "For each part of this MANIFESTATION that is within 8\" of a WIZARD (friendly or enemy), subtract 1 from casting rolls for that WIZARD."
         }
       ],
@@ -2612,18 +2597,19 @@
       "meleeWeapons": [
         {
           "name": "Wrath-axe",
-          "atk": "4+",
-          "hit": "2+",
-          "wnd": "2",
-          "rnd": "D3",
-          "dmg": ""
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": "D3"
         }
       ],
       "abilities": [
         {
           "header": "Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Hatred’s Edge Declare",
+          "abilityName": "Hatred’s Edge",
+          "declare": "If this MANIFESTATION charged this turn, pick an enemy unit with a starting size greater than 1 that is in combat with this MANIFESTATION to be the target.",
           "effect": "Roll 2D6. On an 8+, 1 model in the target unit is slain."
         }
       ],
@@ -2645,7 +2631,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "The Piper’s Infectious Melodies Effect",
+          "abilityName": "The Piper’s Infectious Melodies",
           "effect": "While a **Beast of Nurgle** in this Regiment of Renown is within 3\" of this Regiment of Renown’s **Sloppity Bilepiper**, it can use the 'Attention Seekers' ability even if the other **Beast of Nurgle** in this Regiment of Renown has already used it this turn."
         }
       ],
@@ -2660,13 +2646,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Godmarked Legion Effect",
+          "abilityName": "Godmarked Legion",
           "effect": "The unit in this Regiment of Renown gains the ‘Gifts of Chaos’ ability and one of the following faction keywords that matches your army’s faction: BLADES OF KHORNEDISCIPLES OF TZEENTCHMAGGOTKIN OF NURGLEHEDONITES OF SLAANESH"
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Gifts of Chaos Effect",
+          "abilityName": "Gifts of Chaos",
           "effect": "If this unit has the BLADES OF KHORNE keyword, add 1 to the Attacks characteristic of its **Hellforged Weapons** and its **Hellforged Weapons** have the Blood-Hungry weapon ability.If this unit has the DISCIPLES OF TZEENTCH keyword, it has WIZARD (1).If this unit has the MAGGOTKIN OF NURGLE keyword, it has WARD (5+).If this unit has the HEDONITES OF SLAANESH keyword, add 1 run rolls and charge rolls for it."
         }
       ],
@@ -2681,19 +2667,20 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Fickle Motives Effect",
+          "abilityName": "Fickle Motives",
           "effect": "Add 1 to the Attacks characteristic of melee weapons used by friendly KRITTOK’S CLAWPACK units while you have more victory points than your opponent. Subtract 3 from the control scores of friendly KRITTOK’S CLAWPACK units while you have fewer victory points than your opponent."
         },
         {
           "header": "Once Per Turn (Army), Enemy Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Always Three Clawsteps Ahead Declare",
+          "abilityName": "Always Three Clawsteps Ahead",
+          "declare": "Pick a friendly KRITTOK’S CLAWPACK unit that is not in combat to use this ability.",
           "effect": "That unit can use the ’Normal Move’ ability as if it were your movement phase."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Skryre Payloads Effect",
+          "abilityName": "Skryre Payloads",
           "effect": "Friendly KRITTOK’S CLAWPACK **Doom-Flayers** units have WARD (5+) while they are within the combat range of a friendly KRITTOK’S CLAWPACK **Stormvermin** unit."
         }
       ],
@@ -2708,7 +2695,7 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Ironclad Despoilers Effect",
+          "abilityName": "Ironclad Despoilers",
           "effect": "Add 1 to save rolls for units in this Regiment of Renown while they are contesting an objective you control. Add 1 to wound rolls for units in this Regiment of Renown while they are contesting an objective you do not control."
         }
       ],
@@ -2723,19 +2710,21 @@
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Shake the Earth Declare",
+          "abilityName": "Shake the Earth",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, double the amount of mortal damage inflicted.Subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Shake the Earth Declare",
+          "abilityName": "Shake the Earth",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
           "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, double the amount of mortal damage inflicted.Subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**timberrrrr!** Effect",
+          "abilityName": "Timberrrrr!",
           "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
         }
       ],
@@ -2750,13 +2739,13 @@
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Fog of Despair Effect",
+          "abilityName": "Fog of Despair",
           "effect": "Subtract 1 from hit rolls for attacks that target units in this Regiment of Renown while they are wholly within 9\" of the **Harbinger of Decay** in this Regiment of Renown."
         },
         {
           "header": "Once Per Turn (Army), Any Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Nauseating Convalescence Effect",
+          "abilityName": "Nauseating Convalescence",
           "effect": "**Heal (1)** each unit in this Regiment of Renown."
         }
       ],
@@ -2771,19 +2760,22 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Dirge of Desolation Declare",
+          "abilityName": "Dirge of Desolation",
+          "declare": "Pick the **Ashen Elder** in this Regiment of Renown to chant this prayer, pick a terrain feature on the battlefield to be the target, then make a chanting roll of D6.",
           "effect": "Roll a D3 for each enemy unit contesting the target. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If the chanting roll was 12+, you can pick another terrain feature to be a second target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Dirge of Desolation Declare",
+          "abilityName": "Dirge of Desolation",
+          "declare": "Pick the **Ashen Elder** in this Regiment of Renown to chant this prayer, pick a terrain feature on the battlefield to be the target, then make a chanting roll of D6.",
           "effect": "Roll a D3 for each enemy unit contesting the target. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If the chanting roll was 12+, you can pick another terrain feature to be a second target."
         },
         {
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "All-Consuming Search Declare",
+          "abilityName": "All-Consuming Search",
+          "declare": "Pick the **Ashen Elder** in this Regiment of Renown to use this ability. Then, pick an objective or Place of Power that they are contesting and that has not been picked to be the target of this ability this battle to be the target.",
           "effect": "Roll 6 dice. For each 5+, give this unit 1 ritual point."
         }
       ],
@@ -2798,19 +2790,22 @@
         {
           "header": "Your Hero Phase",
           "phaseColor": "amber",
-          "abilityName": "Reinforce Daemonsteel Declare",
+          "abilityName": "Reinforce Daemonsteel",
+          "declare": "Pick the **Daemonsmith** in this Regiment of Renown to cast this spell, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, ignore the first damage point allocated to each friendly HELSMITHS OF HASHUT unit in each phase while they are wholly within 12\" of the caster."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Reinforce Daemonsteel Declare",
+          "abilityName": "Reinforce Daemonsteel",
+          "declare": "Pick the **Daemonsmith** in this Regiment of Renown to cast this spell, then make a casting roll of 2D6.",
           "effect": "Until the start of your next turn, ignore the first damage point allocated to each friendly HELSMITHS OF HASHUT unit in each phase while they are wholly within 12\" of the caster."
         },
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Display of Total Power Declare",
+          "abilityName": "Display of Total Power",
+          "declare": "If neither WAR MACHINE unit in this Regiment of Renown used any SHOOT abilities this turn, pick an enemy unit to be the target.",
           "effect": "For the rest of the turn: While that enemy unit is on the battlefield, the WAR MACHINE units in this Regiment of Renown can only pick that enemy unit to be the target of their shooting attacks.Each of those WAR MACHINE units counts as if it had 3 **daemonic power points**. The first time you use this ability, you can use it without any command points being spent."
         }
       ],
@@ -2825,19 +2820,20 @@
         {
           "header": "Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "Blighted Growth Effect",
+          "abilityName": "Blighted Growth",
           "effect": "Set up this Regiment of Renown’s **Feculent Gnarlmaw** wholly within friendly territory and more than 3\" from all objectives and other terrain features. After you have done so, it has been deployed."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Blighted Growth Effect",
+          "abilityName": "Blighted Growth",
           "effect": "Set up this Regiment of Renown’s **Feculent Gnarlmaw** wholly within friendly territory and more than 3\" from all objectives and other terrain features. After you have done so, it has been deployed."
         },
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Multitudinous Diseases Declare",
+          "abilityName": "Multitudinous Diseases",
+          "declare": "If this Regiment of Renown’s Plaguebearer’s unit is wholly within 12\" of this Regiment of Renown’s **Feculent Gnarlmaw**, pick that Plaguebearers unit to be the target.",
           "effect": "**Heal (1)** the target. If the target is contesting an objective, you can also return 1 slain model to the target unit."
         }
       ],
@@ -2852,13 +2848,14 @@
         {
           "header": "Once Per Battle (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "**behold My Genius!** Declare",
+          "abilityName": "Behold My Genius!",
+          "declare": "Pick all friendly VOLT-KLAW’S ENGINECOVEN units to be the targets.",
           "effect": "Until the start of your next turn: Add 1 to hit rolls for the targets’ shooting attacks. Add 3\" to the Range characteristic of the targets’ ranged weapons."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "**hide-Shelter!** Effect",
+          "abilityName": "Hide-Shelter!",
           "effect": "While a friendly VOLT-KLAW’S ENGINECOVEN INFANTRY unit is within the combat range of a friendly VOLT-KLAW’S ENGINECOVEN Ratling Warpblaster, it is not visible to enemy units more than 13\" away."
         }
       ],
@@ -2873,7 +2870,7 @@
         {
           "header": "Once Per Turn (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "Favour of the Gods Effect",
+          "abilityName": "Favour of the Gods",
           "effect": "If any enemy HEROES were slain this turn by the **Gunnar Brand** in this Regiment of Renown: **Heal (5)** each unit in this Regiment of Renown.Add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown for the rest of the battle."
         }
       ],
@@ -2888,7 +2885,7 @@
         {
           "header": "Reaction: You declared a FIGHT ability for a unit in this Regiment of Renown",
           "phaseColor": "navy",
-          "abilityName": "Bestial Domination **used by",
+          "abilityName": "Bestial Domination Used By: the Unit Using That Fight Ability.",
           "effect": "Pick a unit in this Regiment of Renown that has not used a FIGHT ability this turn to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
         }
       ],
@@ -2903,13 +2900,14 @@
         {
           "header": "Your Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**go Dat Way!** Declare",
+          "abilityName": "Go Dat Way!",
+          "declare": "Pick the **Dankhold Troggoth** in this Regiment of Renown to be the target if it is within 12\" of the **Loonboss** in this Regiment of Renown.",
           "effect": "For the rest of the turn, the target can still use CHARGE abilities even if it used a RETREAT ability in the same turn."
         },
         {
           "header": "Passive",
           "phaseColor": "navy",
-          "abilityName": "Taktikal Cowering Effect",
+          "abilityName": "Taktikal Cowering",
           "effect": "While the **Loonboss** in this Regiment of Renown is within the combat range of the **Dankhold Troggoth** in this Regiment of Renown: That **Loonboss** has WARD (4+).Each time you make a successful ward roll for that **Loonboss**, allocate 1 damage point to that **Dankhold Troggoth** after the damage sequence for that **Loonboss** has been resolved (ward rolls cannot be made for those damage points)."
         }
       ],
@@ -2924,13 +2922,14 @@
         {
           "header": "Once Per Battle, Deployment Phase",
           "phaseColor": "green",
-          "abilityName": "A Deluded Quest Declare",
+          "abilityName": "A Deluded Quest",
+          "declare": "Pick an enemy unit to be the target.",
           "effect": "The target has the ENEMY OF THE EVERCHOSEN keyword."
         },
         {
           "header": "Once Per Battle (Army), End of Any Turn",
           "phaseColor": "purple",
-          "abilityName": "A Quest Well Done Effect",
+          "abilityName": "A Quest Well Done",
           "effect": "If the enemy ENEMY OF THE EVERCHOSEN unit is destroyed by a unit in this Regiment of Renown, add 10 to the control score of each unit in this Regiment of Renown for the rest of the battle."
         }
       ],
@@ -2945,37 +2944,43 @@
         {
           "header": "Once Per Turn (Army), Your Shooting Phase",
           "phaseColor": "blue",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Projectile Vomit Declare",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
           "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
         },
         {
           "header": "Once Per Turn (Army), Any Combat Phase",
           "phaseColor": "red",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "Bellowing Mockery Declare",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
           "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
         },
         {
           "header": "Once Per Turn (Army), Any Charge Phase",
           "phaseColor": "orange",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         },
         {
           "header": "KEYWORDS",
           "phaseColor": "navy",
-          "abilityName": "**what’re You Lookin’ At?** Declare",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
           "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
         }
       ],
@@ -2985,69 +2990,83 @@
   ],
   "battleTraits": [
     {
-      "name": "Blood-Drenched Effect",
+      "name": "Blood-Drenched",
       "header": "Once Per Turn, Reaction: You declared the ‘Skulls for the Skull Throne’ ability",
       "phaseColor": "navy",
+      "flavor": "As blood gushes down blades, armour and teeth, the fervent warriors of the Blood God are driven into a divine frenzy.",
       "effect": "After that ability has been resolved, if you unlocked a BLOOD TITHE ability this turn, pick a friendly BLADES OF KHORNE unit to be the target. The following effects apply to the target for the rest of the battle: **Wild-eyed Brutality:** Ignore positive modifiers to save rolls for the target. **Blood Haze:** If the target is BLOODBOUND, its **Blood-hungry** weapons have Crit (Mortal). **Weapons of Murder:** If the target is a non-MONSTER DAEMON unit, add 1 to the Rend characteristic of its **Blood-hungry** weapons, including **Blood-hungry** Companion weapons. **Bloodlords Supreme:** If the target is a MONSTER, add 1 to the Damage characteristic of its **Blood-hungry** weapons."
     },
     {
-      "name": "Blood for the Blood God Effect",
+      "name": "Blood for the Blood God",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "Khorne cares not from where the blood flows...",
       "effect": "Earn 1 blood tithe point each time a unit (friendly or enemy) is destroyed. Blood tithe points are spent to unlock BLOOD TITHE abilities. You can only use BLOOD TITHE abilities that are unlocked. Once a BLOOD TITHE ability is unlocked, you do not need to spend further blood tithe points to use it."
     },
     {
-      "name": "Skulls for the Skull Throne Effect",
+      "name": "Skulls for the Skull Throne",
       "header": "Once Per Turn (Army), Start of Any Turn",
       "phaseColor": "gray",
+      "flavor": "...only that it flows.",
       "effect": "Pick a BLOOD TITHE ability that you have not unlocked and spend the number of blood tithe points required to unlock that ability (shown in the top-right corner of the ability). That BLOOD TITHE ability is now unlocked for the rest of the battle."
     },
     {
-      "name": "Murderlust You Do Not Need to Unlock This Ability to Use It. It Is Already Unlocked. Effect",
+      "name": "Murderlust",
       "header": "Once Per Turn (Army), Reaction: You declared a CHARGE ability",
       "phaseColor": "navy",
+      "flavor": "When worthy opponents are near, the impulse to kill becomes all-consuming.",
       "effect": "Roll a dice. You can replace one of the dice in the charge roll with that value. If you do so, inflict D3 mortal damage on the unit using that CHARGE ability after that ability is resolved."
     },
     {
-      "name": "Divine Scorn Declare",
+      "name": "Divine Scorn",
       "header": "Once per Turn, Start of Any Turn",
       "phaseColor": "gray",
+      "flavor": "The battlefield is Khorne's temple, and Khorne's alone.",
+      "declare": "Pick up to 3 enemy WIZARDS or PRIESTS within 6\" of any friendly BLADES OF KHORNE units to be the target(s).",
       "effect": "Roll a dice for each target. On a 3+, subtract 1 from the target’s power level, to a minimum of 0, until the start of the next turn."
     },
     {
-      "name": "Punish the Pacifist Declare",
+      "name": "Punish the Pacifist",
       "header": "Once Per Turn (Army), Your Combat Phase",
       "phaseColor": "red",
+      "flavor": "To shirk from combat is to sin against the War God.",
+      "declare": "Each unit (friendly and enemy) and enemy MANIFESTATION that is not in combat is a target.",
       "effect": "Roll a dice. On a 1-2, inflict 1 mortal damage on each target. On a 3+, inflict 1 mortal damage on each enemy target."
     },
     {
-      "name": "Murder the Mystic You Can Only Unlock This Ability If You Have Unlock This Ability If You Have Unlocked ‘divine Scorn’. Declare",
+      "name": "Murder the Mystic",
       "header": "Once Per Turn (Army), Your Hero Phase",
       "phaseColor": "amber",
+      "flavor": "Those who cower behind conjured spellcraft will be punished severely.",
+      "declare": "Pick up to 4 enemy MANIFESTATIONS to be the target(s).",
       "effect": "Make a **banishment**** roll** of 2D6 for each target. If the banishment roll equals or exceeds the banishment value listed on that MANIFESTATION’s warscroll, inflict D3 mortal damage on each enemy unit within 3\" of it and then it is **banished** and removed from play."
     },
     {
-      "name": "Glorious Combat or Naught You Can Only Unlock This Ability If You Have Unlock This Ability If You Have Unlocked ‘divine Scorn’ or ‘punish the Pacifist’. Effect",
+      "name": "Glorious Combat or Naught",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "The air boils, charring arrows and melting musket shot.",
       "effect": "Subtract 1 from hit rolls for shooting attacks that target friendly BLADES OF KHORNE units."
     },
     {
-      "name": "Revel in Battle You Can Only Unlock This Ability If You Have Unlock This Ability If You Have Unlocked ‘punish the Pacifist’. Effect",
+      "name": "Revel in Battle",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "No tricks - no deceptions.",
       "effect": "Other than the Companion weapon ability, weapon abilities for combat attacks made by enemy units that charged this turn and that target a friendly BLADES OF KHORNE unit have no effect."
     },
     {
-      "name": "Slaughter Triumphant You Can Only Unlock This Ability If You Have Unlock This Ability If You Have Unlocked ‘murder the Mystic’ or ‘glorious Combat or Naught’. Effect",
+      "name": "Slaughter Triumphant",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "Khorne's fury floods the field, burning out all thought but to slay.",
       "effect": "Add 1 to the Attacks characteristic of weapons used by friendly BLADES OF KHORNE units that charged in the same turn."
     },
     {
-      "name": "Cleave Wide the Grin of Khorne You Can Only Unlock This Ability If You Have Unlock This Ability If You Have Unlocked Already ‘revel in Battle’ or ‘glorious Combat or Naught’. Effect",
+      "name": "Cleave Wide the Grin of Khorne",
       "header": "Passive",
       "phaseColor": "navy",
+      "flavor": "Gore begets gore, and death begets death.",
       "effect": "Add 1 to hit rolls for combat attacks made by friendly BLADES OF KHORNE units."
     }
   ],
@@ -3056,22 +3075,29 @@
       "name": "Slaughterers of Thousands",
       "items": [
         {
-          "name": "Magical Scorn Effect",
+          "name": "Magical Scorn",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "Subtract 1 from casting rolls for WIZARDS while they are within 12\" of this unit. Subtract 1 from chanting rolls for enemy PRIESTS while they are within 12\" of this unit."
+          "flavor": "This warrior's loathing of the arcane and esoteric exudes from them in waves.",
+          "effect": "Subtract 1 from casting rolls for WIZARDS while they are within 12\" of this unit. Subtract 1 from chanting rolls for enemy PRIESTS while they are within 12\" of this unit.",
+          "points": 0
         },
         {
-          "name": "Frenzied Taskmaster Declare",
+          "name": "Frenzied Taskmaster",
           "header": "Your Movement Phase",
           "phaseColor": "gray",
-          "effect": "The target can move D6\" but cannot end that move in combat. If the target ends that move within this unit’s combat range, inflict an amount of mortal damage on the target equal to the roll."
+          "flavor": "This champion does not allow their followers to shirk the slaughter.",
+          "declare": "Pick a friendly BLADES OF KHORNE INFANTRY or CAVALRY unit within this unit’s combat range that is not in combat to be the target.",
+          "effect": "The target can move D6\" but cannot end that move in combat. If the target ends that move within this unit’s combat range, inflict an amount of mortal damage on the target equal to the roll.",
+          "points": 0
         },
         {
-          "name": "Skull Collector Effect",
+          "name": "Skull Collector",
           "header": "End of Any Turn",
           "phaseColor": "purple",
-          "effect": "If any damage points were allocated to an enemy HERO by this unit’s combat attacks this turn and that enemy HERO has been destroyed, add 1 to the Attacks characteristic of this unit’s melee weapons for the rest of the battle. This unit can be affected by this ability multiple times and the effects are cumulative."
+          "flavor": "Even other warriors of Khorne are in awe of this champion's fixation on decapitation.",
+          "effect": "If any damage points were allocated to an enemy HERO by this unit’s combat attacks this turn and that enemy HERO has been destroyed, add 1 to the Attacks characteristic of this unit’s melee weapons for the rest of the battle. This unit can be affected by this ability multiple times and the effects are cumulative.",
+          "points": 0
         }
       ]
     }
@@ -3081,22 +3107,29 @@
       "name": "Murderous Artefacts",
       "items": [
         {
-          "name": "Collar of Contempt Effect",
+          "name": "Collar of Contempt",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "This unit can use UNBIND abilities as if it had WIZARD (1). Each time this unit successfully unbinds a spell, inflict D3 mortal damage on the caster."
+          "flavor": "This thrice-damned brass collar is the bane of magical power.",
+          "effect": "This unit can use UNBIND abilities as if it had WIZARD (1). Each time this unit successfully unbinds a spell, inflict D3 mortal damage on the caster.",
+          "points": 0
         },
         {
-          "name": "Butcher’s Blade Declare",
+          "name": "Butcher’s Blade",
           "header": "End of Your Turn",
           "phaseColor": "purple",
-          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+          "flavor": "One cut from this blade can see a target brutally exsanguinated.",
+          "declare": "Pick each enemy unit that had any damage points allocated to it this turn by this unit’s combat attacks to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.",
+          "points": 0
         },
         {
-          "name": "Ar’gath, the King of Blades Effect",
+          "name": "Ar’gath, the King of Blades",
           "header": "Passive",
           "phaseColor": "navy",
-          "effect": "Ward rolls cannot be made for enemy HEROES while they are in combat with this unit."
+          "flavor": "This daemonic blade hungers for the flesh of champions and will not be denied by trickery or magic.",
+          "effect": "Ward rolls cannot be made for enemy HEROES while they are in combat with this unit.",
+          "points": 0
         }
       ]
     }
@@ -3108,21 +3141,27 @@
       "points": 0,
       "items": [
         {
-          "name": "Uncontrollable Rage Declare",
+          "name": "Uncontrollable Rage",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Opening their own veins while chanting hateful catechisms of worship, the priest spreads their own depthless fury to their allies.",
+          "declare": "Pick a friendly BLADES OF KHORNE PRIEST to chant this prayer, pick a visible friendly unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Until the start of your next turn, the effects of the ’Blood-drenched’ ability apply to the target. In addition, if the chanting roll was 8+, ignore the effect of ’Wild-eyed Brutality’ on the target."
         },
         {
-          "name": "Blood Boil Declare",
+          "name": "Blood Boil",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Spitting ritualistic words of wrath into the air, the priest turns the blood coursing through the veins of the enemy red-hot, burning them from the inside out.",
+          "declare": "Pick a friendly BLADES OF KHORNE PRIEST to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Roll a number of dice equal to the number of models in the target unit. For each 5+, inflict 1 mortal damage on the target. In addition, if the chanting roll was 8+, subtract 1 from wound rolls for the target’s attacks until the start of your next turn."
         },
         {
-          "name": "Final Act of Violence Declare",
+          "name": "Final Act of Violence",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "The spat invectives of this priest inspire their faithful to slaughter to their last breath.",
+          "declare": "Pick a friendly BLADES OF KHORNE PRIEST to chant this prayer, pick a visible friendly BLADES OF KHORNE unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Until the start of your next turn, each time a model in the target unit is slain by a combat attack and that model was in combat with the attacking unit, roll a dice. If the chanting roll was 8+, roll 2 dice instead. For each 5+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
         }
       ]
@@ -3132,21 +3171,27 @@
       "points": 0,
       "items": [
         {
-          "name": "Goreflesh Declare",
+          "name": "Goreflesh",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Glistening, steaming blood flows over the flesh of the priest’s followers before coagulating into a gruesome second skin that dulls the strikes of the foe.",
+          "declare": "Pick a friendly BLADES OF KHORNE PRIEST to chant this prayer, pick a visible friendly BLADES OF KHORNE unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Until the start of your next turn, ignore the first damage point allocated to the target in each phase. If the chanting roll was 8+, you can pick another eligible unit to be a second target."
         },
         {
-          "name": "Runes of Loathing Declare",
+          "name": "Runes of Loathing",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "With a guttural curse, the priest carves runes into their flesh that are antithetical to hated sorcery, which sympathetically manifest upon the armour of nearby followers.",
+          "declare": "Pick a friendly BLADES OF KHORNE PRIEST to chant this prayer, pick a friendly BLADES OF KHORNE unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Until the start of your next turn, the target has WARD (3+) against damage inflicted by SPELL abilities, PRAYER abilities and abilities used by MANIFESTATIONS (including FIGHT abilities). If the chanting roll was 8+, you can pick another eligible unit to be a second target."
         },
         {
-          "name": "Gift of Apoplexy Declare",
+          "name": "Gift of Apoplexy",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Chanting words of carnage, the Slaughterpriest invokes a murderous rage in their enemies that will drive them to tear each other apart with hands and teeth should the opportunity to unleash violence on their foes not present itself.",
+          "declare": "Pick a friendly BLADES OF KHORNE PRIEST to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
           "effect": "Until the start of your next turn, each time the target uses an ability that is not a MOVE, CHARGE or FIGHT ability, after that ability is resolved, inflict D3 mortal damage on the target. If the chanting roll was 8+, inflict 3 mortal damage instead of D3."
         }
       ]
@@ -3158,21 +3203,27 @@
       "points": 0,
       "items": [
         {
-          "name": "Summon Hexgorger Skulls Declare",
+          "name": "Summon Hexgorger Skulls",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "Hexgorger Skulls are the physical manifestation of Khorne's hatred of the arcane arts. They drift across the battlefield, seeking to feed upon eldritch energy and those conjurers who attempt to use it.",
+          "declare": "If there is not a friendly **Hexgorger Skulls** invocation on the battlefield, pick a friendly BLADES OF KHORNE PRIEST to chant this prayer, then make a chanting roll of D6.",
           "effect": "Set up a **Hexgorger Skulls** invocation wholly within 12\" of the chanter, visible to them and more than 9\" from all enemy units. A **Hexgorger Skulls** invocation has 2 parts that must be set up within 8\" of each other."
         },
         {
-          "name": "Summon Wrath-Axe Declare",
+          "name": "Summon Wrath-Axe",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "A Wrath-axe is a manifestation of Khorne's otherworldly anger, its razor-sharp edges glowing from the heat of the Blood God's rage. As a chanting priest carves the ground open, these eldritch axes appear to tear the air in twain, reality set ablaze at its passage.",
+          "declare": "If there is not a friendly **Wrath-axe** on the battlefield, pick a friendly BLADES OF KHORNE PRIEST to chant this prayer, then make a chanting roll of D6.",
           "effect": "Set up a **Wrath-axe** wholly within 12\" of the chanter, visible to them and more than 9\" from all enemy units."
         },
         {
-          "name": "Summon Bleeding Icon Declare",
+          "name": "Summon Bleeding Icon",
           "header": "Your Hero Phase",
           "phaseColor": "amber",
+          "flavor": "A common sight in the crimson skies above Khorne's domain, a Bleeding Icon can be summoned to the Mortal Realms to signal the attention - and the displeasure - of the Lord of Battles.",
+          "declare": "If there is not a friendly **Bleeding Icon** on the battlefield, pick a friendly BLADES OF KHORNE PRIEST to chant this prayer, then make a chanting roll of D6.",
           "effect": "Set up a **Bleeding Icon** wholly within 18\" of the chanter and visible to them."
         }
       ]

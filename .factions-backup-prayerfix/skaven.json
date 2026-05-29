@@ -1,0 +1,4427 @@
+{
+  "id": "skaven",
+  "name": "Skaven",
+  "armiesOfRenown": [
+    {
+      "name": "The Great-Grand Gnawhorde",
+      "battleTraits": [
+        {
+          "name": "Disciples of Vizzik Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "While a friendly **Vizzik Skour** is within the combat range of another friendly GNAWHORDE unit: That **Vizzik Skour** has WARD (4+).Each time you make a successful ward roll for that **Vizzik Skour**, allocate 1 damage point to a friendly GNAWHORDE unit within its combat range after the damage sequence has been resolved."
+        },
+        {
+          "name": "Unstoppable Warp-Volley Declare",
+          "header": "Once Per Turn (Army), Any Shooting Phase",
+          "phaseColor": "blue",
+          "effect": "For the rest of the turn: Add 3\" to the Range characteristic of the targets’ ranged weapons.The targets cannot use commands."
+        },
+        {
+          "name": "Frenzied Momentum Declare",
+          "header": "Once Per Turn (Army), Your Movement Phase",
+          "phaseColor": "gray",
+          "effect": "For the rest of the turn: Add 2 to run rolls and charge rolls for the targets. Subtract 1 from the targets’ control scores."
+        },
+        {
+          "name": "Reckless Abandon Declare",
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "For the rest of the turn: Add 1 to the Attacks characteristic of the targets’ melee weapons.Add 1 to hit rolls for combat attacks that target those friendly units."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Harbinger of the Great Ascendancy Effect",
+              "header": "Once Per Battle, Start of Any Turn",
+              "phaseColor": "gray",
+              "effect": "If this unit is not in combat, you can use 2 different WARPSHATTER THROES abilities this turn instead of 1."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Icon of Great-Total Supremacy Effect",
+              "header": "Once Per Battle, Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "You can return up to D3 slain models to each friendly GNAWHORDE INFANTRY unit with a Health characteristic of up to 3."
+            }
+          ]
+        }
+      ],
+      "spellLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Deafening Frenzy Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Until the start of your next turn: The target has STRIKE-FIRST.The target cannot use commands.",
+              "spellPoints": 8
+            }
+          ]
+        }
+      ],
+      "prayerLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Reverberating Ritual Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Until the start of your next turn, the target can move an extra 3\" when it makes a pile-in move. In addition, if the chanting roll was 8+, add 1 to the target’s control score until the start of your next turn."
+            }
+          ]
+        }
+      ],
+      "manifestationLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Summon Vermintide Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Set up a **Vermintide** wholly within 13\" of the caster, visible to them and more than 9\" from all enemy units.",
+              "spellPoints": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Thanquol’s Mutated Menagerie",
+      "battleTraits": [
+        {
+          "name": "Always Three Clawsteps Ahead Declare",
+          "header": "Once Per Phase, Enemy Movement Phase",
+          "phaseColor": "gray",
+          "effect": "That unit can use the ‘Normal Move’ ability as if it were your movement phase."
+        }
+      ],
+      "heroicTraits": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Pack Tactics Declare",
+              "header": "Once Per Battle, Any Combat Phase",
+              "phaseColor": "red",
+              "effect": "The targets can each use the ‘All-out Attack’ or ‘All-out Defence’ command this phase even if that command has been used by a friendly unit this phase."
+            }
+          ]
+        }
+      ],
+      "artefactsOfPower": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Warpstone Innards Declare",
+              "header": "Once Per Battle, Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "Add 1 to the Attacks characteristic of the target’s melee weapons for the rest of the battle. However, at the end of each turn, allocate D3 damage points to the target."
+            }
+          ]
+        }
+      ],
+      "spellLore": [
+        {
+          "name": "Default",
+          "items": [
+            {
+              "name": "Untapped Mutation Declare",
+              "header": "Your Hero Phase",
+              "phaseColor": "amber",
+              "effect": "For each damage point allocated to the target at the end of this turn by the ‘More-more Mutation!’ ability, add 1 to the target’s control score until the start of your next turn.",
+              "spellPoints": 5
+            }
+          ]
+        }
+      ],
+      "prayerLore": [],
+      "manifestationLore": [
+        {
+          "name": "The Anvil of Apotheosis",
+          "items": []
+        },
+        {
+          "name": "Step 1 - Set a Destiny Point Limit",
+          "items": []
+        },
+        {
+          "name": "Step 2 - Fill Out The Starting Warscroll",
+          "items": []
+        },
+        {
+          "name": "Step 3 - Choose a Great Clan",
+          "items": []
+        },
+        {
+          "name": "Step 4 - Pick Your Hero's Origin And/Or Flaw",
+          "items": []
+        },
+        {
+          "name": "Origins",
+          "items": [
+            {
+              "name": "Natural Swarm-Chief Declare",
+              "header": "Once Per Turn (Army), Any Combat Phase -4DP",
+              "phaseColor": "red",
+              "effect": "The target can move D6\". It can move into combat."
+            },
+            {
+              "name": "Favoured Pack Declare",
+              "header": "Once Per Battle (Army), Deployment Phase -4DP",
+              "phaseColor": "green",
+              "effect": "For the rest of the battle, while the bodyguard is wholly within 6\" of this unit, add 1 to wound rolls for attacks made by the bodyguard and this unit has WARD (4+)."
+            },
+            {
+              "name": "Blessed (or Just Lucky) Effect",
+              "header": "Passive -2DP",
+              "phaseColor": "navy",
+              "effect": "This unit earns D3 additional renown points after each Path to Glory battle."
+            },
+            {
+              "name": "Spiteful Opponent Effect",
+              "header": "Passive -2DP",
+              "phaseColor": "navy",
+              "effect": "Add 1 to the Attacks characteristic of this unit’s melee weapons for each damage point it has."
+            }
+          ]
+        },
+        {
+          "name": "Flaws",
+          "items": [
+            {
+              "name": "Suitably Paranoid Effect",
+              "header": "Passive +4DP",
+              "phaseColor": "navy",
+              "effect": "Subtract 1 from hit rolls and wound rolls for this unit’s attacks while it is within the combat ranges of any other friendly units."
+            },
+            {
+              "name": "Warp-Addled Effect",
+              "header": "Passive +4DP",
+              "phaseColor": "navy",
+              "effect": "Roll a dice each time you declare a command for this unit. On a 4+, unless you spend 1 additional command point to use that command, the command has no effect, it still counts as having been used and the command points spent to use the command are still lost."
+            },
+            {
+              "name": "**he Who Fights and Runs Away...** Effect",
+              "header": "Passive +2DP",
+              "phaseColor": "navy",
+              "effect": "If this unit used a RETREAT ability this turn, it cannot contest objectives for the rest of the turn."
+            },
+            {
+              "name": "**'lead' from the Back** Effect",
+              "header": "Passive +4DP",
+              "phaseColor": "navy",
+              "effect": "Subtract 1 from the number of dice rolled when making charge rolls for this unit, to a minimum of 1."
+            }
+          ]
+        },
+        {
+          "name": "Step 5 - Choose a Skaven Contraption or Moulder·Beast",
+          "items": []
+        },
+        {
+          "name": "Skaven Contraptions",
+          "items": []
+        },
+        {
+          "name": "Moulder-Beasts",
+          "items": [
+            {
+              "name": "Battle Damaged Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Moulder-beast’s Monstrous Limbs** is 3."
+            }
+          ]
+        },
+        {
+          "name": "Step 6 - Pick any Contraption Upgrades or Moulder-Beast Mutations",
+          "items": [
+            {
+              "name": "Warp Lightning Strike Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Each attack made with this weapon in a single phase must target the same enemy unit. Each hit inflicts 1 mortal damage on the target and the attack sequence ends."
+            },
+            {
+              "name": "Revolting Barrage Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Each time this unit uses a SHOOT ability, if all of its attacks targeted the same enemy unit, after that ability has been resolved, roll a dice. If the result is equal to or less than the number of models in that enemy unit that were slain by attacks made by this unit’s **Clawed Catapult** this phase, that enemy unit has STRIKE-LAST for the rest of the turn."
+            },
+            {
+              "name": "Deafening Bell Effect",
+              "header": "Passive",
+              "phaseColor": "navy",
+              "effect": "Subtract 1 from hit rolls for combat attacks made by enemy units while they are within 13\" of this unit."
+            },
+            {
+              "name": "Accelerated Regeneration Effect",
+              "header": "End of Any Turn",
+              "phaseColor": "purple",
+              "effect": "**Heal (D6)** this unit."
+            },
+            {
+              "name": "Best-Best Warpstone Spikes Effect",
+              "header": "Reaction: Opponent declared a SPELL ability",
+              "phaseColor": "navy",
+              "effect": "If this unit or a friendly SKAVEN unit wholly within 13\" of this unit was picked to be the target of that spell, roll a dice. On a 4+, ignore the effect of that spell on this unit or that friendly unit. This unit can use this ability more than once per phase but only once per SPELL ability."
+            }
+          ]
+        },
+        {
+          "name": "Step 7 - Pick any Other Upgrades",
+          "items": []
+        }
+      ]
+    }
+  ],
+  "art": "/Untitled_design___2024_07_02T115242.235.avif",
+  "heroes": [
+    {
+      "id": "clawlord-on-gnaw-beast",
+      "name": "Clawlord on Gnaw-beast",
+      "points": 110,
+      "move": "9\"",
+      "health": 7,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "75 × 42mm",
+      "rangeWeapons": [
+        {
+          "name": "Ratling Pistol",
+          "rng": "10\"",
+          "atk": "D6",
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat",
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Warpforged Halberd",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Gnaw-beast’s Chisel Fangs",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Cornered Rat",
+          "effect": "While this unit is damaged, add 3 to the Attacks characteristic of its **Warpforged Halberd**."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Cruel Commander",
+          "declare": "Pick a friendly non-HERO VERMINUS INFANTRY unit wholly within 13\" of this unit to be the target.",
+          "effect": "Inflict 1 mortal damage on the target. Then, add 5 to the target’s control score until the start of your next turn."
+        }
+      ],
+      "regimentOptions": [
+        "Any VERMINUS"
+      ],
+      "keywords": [
+        "Hero",
+        "Cavalry",
+        "Chaos",
+        "Skaven",
+        "Verminus"
+      ],
+      "art": "/heroes/clawlord-on-gnaw-beast.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "arch-warlock",
+      "name": "Arch-Warlock",
+      "points": 140,
+      "move": "6\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "rangeWeapons": [
+        {
+          "name": "Warpfire Gauntlet",
+          "rng": "10\"",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Stormcage Halberd",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Crushing Piston-claw",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Overseers of the Enginecovens",
+          "effect": "If a friendly SKRYRE unit wholly within 13\" of this unit uses the ’Covering Fire’ command, no command points are spent."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Clanrats",
+        "Any SKRYRE"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/arch-warlock.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "clawlord",
+      "name": "Clawlord",
+      "points": 70,
+      "move": "6\"",
+      "health": 5,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Warpforged Blade",
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Cornered Rat",
+          "effect": "While this unit is damaged, add 3 to the Attacks characteristic of its **Warpforged Blade**."
+        },
+        {
+          "header": "Reaction: You declared a FIGHT ability for this unit",
+          "phaseColor": "navy",
+          "abilityName": "Gnash-Gnaw on Their Bones!",
+          "effect": "Pick a friendly non-HERO VERMINUS INFANTRY unit that has not used a FIGHT ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
+        }
+      ],
+      "regimentOptions": [
+        "Any VERMINUS"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Verminus"
+      ],
+      "art": "/heroes/clawlord.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "deathmaster",
+      "name": "Deathmaster",
+      "points": 130,
+      "move": "7\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "rangeWeapons": [
+        {
+          "name": "Eshin Throwing Stars",
+          "rng": "10\"",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": "D3",
+          "abilities": [
+            "Crit (Auto-wound)",
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Weeping Blade",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Anti-HERO (+1 Rend)",
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Shadowy Killers",
+          "effect": "If the unmodified hit roll for an attack that targets this unit is 1-4, the attack fails and the attack sequence ends."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Running Death",
+          "effect": "While friendly ESHIN units are wholly within 13\" of this unit, they can use SHOOT and/or CHARGE abilities even if they used a RUN ability in the same turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Clanrats",
+        "Any ESHIN"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Eshin"
+      ],
+      "art": "/heroes/deathmaster.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "grey-seer",
+      "name": "Grey Seer",
+      "points": 110,
+      "move": "6\"",
+      "health": 5,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Warpstone Staff",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Warpstone Shards",
+          "effect": "The next time you make a casting roll for this unit this phase, roll 3D6 instead of 2D6. This roll cannot be re-rolled or modified. If the casting roll is 13, the spell is successfully cast and cannot be unbound. After the effect of that spell has been resolved, inflict D3 mortal damage on this unit. If the casting roll is not 13, remove 1 dice of your choice from the casting roll and use the remaining 2D6 as the casting roll."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN"
+      ],
+      "keywords": [
+        "Hero",
+        "Wizard (1)",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Masterclan"
+      ],
+      "art": "/heroes/grey-seer.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "krittok-foulblade",
+      "name": "Krittok Foulblade",
+      "points": 140,
+      "move": "6\"",
+      "health": 6,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "rangeWeapons": [
+        {
+          "name": "Warplock Pistol",
+          "rng": "10\"",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D3",
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Doomfang",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Doomfang",
+          "effect": "This unit has STRIKE-FIRST for the rest of the turn but it cannot use commands this phase."
+        },
+        {
+          "header": "Enemy Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "A Reputation for Cunning",
+          "effect": "You can pick 2 different eligible units to use the ’Always Three Clawsteps Ahead’ ability this phase instead of 1, but at least 1 of those units must have the VERMINUS keyword."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Foster Competition",
+          "effect": "Add 1 to wound rolls for friendly **Stormvermin** units while they are wholly within 13\"of this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Verminus"
+      ],
+      "art": "/heroes/krittok-foulblade.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "master-moulder",
+      "name": "Master Moulder",
+      "points": 80,
+      "move": "6\"",
+      "health": 5,
+      "save": "6+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "rangeWeapons": [
+        {
+          "name": "Warpsyringe Pistol",
+          "rng": "10\"",
+          "atk": "D6",
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Arsenal of Mutation",
+          "atk": 4,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Lord of Flesh-Grafting",
+          "declare": "Pick another friendly MOULDER unit wholly within 13\" of this unit to be the target.",
+          "effect": "**Heal (3)** the target."
+        },
+        {
+          "header": "Your Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Tyrannical Packmaster",
+          "declare": "Pick another friendly MOULDER unit within this unit’s combat range to be the target.",
+          "effect": "Add 1 to charge rolls for the target for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Clanrats",
+        "Any MOULDER"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Moulder"
+      ],
+      "art": "/heroes/master-moulder.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "warlock-bombardier",
+      "name": "Warlock Bombardier",
+      "points": 90,
+      "move": "6\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "rangeWeapons": [
+        {
+          "name": "Doomrocket",
+          "rng": "18\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D6",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Firing Pole",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Explosive Payload",
+          "effect": "Add 1 to hit rolls for this unit’s shooting attacks that target an enemy unit that has 10 or more models."
+        },
+        {
+          "header": "Reaction: You declared a SHOOT ability for this unit, it was not set up this turn and it has not used a MOVE ability this turn",
+          "phaseColor": "navy",
+          "abilityName": "More-More Doom!",
+          "effect": "Roll a dice. On a 2+, set the Damage characteristic of its Doomrocket to D3+3 for the rest of the turn. On a 1, inflict D3 mortal damage on this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Clanrats",
+        "Any SKRYRE"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/warlock-bombardier.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "warlock-engineer",
+      "name": "Warlock Engineer",
+      "points": 100,
+      "move": "6\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "rangeWeapons": [
+        {
+          "name": "Warplock Musket",
+          "rng": "24\"",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D3",
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Warpforged Dagger",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Sniper-Master",
+          "declare": "Pick a visible enemy HERO to be the target.",
+          "effect": "For the rest of the turn, this unit and friendly **Warplock Jezzails** units wholly within 13\" of this unit can ignore the effects of the ‘Guarded Hero’ ability when picking the target for their shooting attacks."
+        },
+        {
+          "header": "Reaction: You declared a SHOOT ability for this unit, it was not set up this turn and it has not used a MOVE ability this turn",
+          "phaseColor": "navy",
+          "abilityName": "More-More Warp Energy!",
+          "effect": "Roll a dice. On a 2+, set the Damage characteristic of this unit’s **Warplock Musket** to 3 for the rest of the turn. On a 1, inflict D3 mortal damage on this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Clanrats",
+        "Any SKRYRE"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/warlock-engineer.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "warlock-galvaneer",
+      "name": "Warlock Galvaneer",
+      "points": 120,
+      "move": "6\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "rangeWeapons": [
+        {
+          "name": "Warpvolt Obliterator",
+          "rng": "18\"",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D3",
+          "abilities": [
+            "Anti-Cavalry (+1 Rend)",
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Rusted Blade",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Lightning Master",
+          "declare": "Pick a friendly **Warpvolt Scourgers** unit within this unit’s combat range to be the target.",
+          "effect": "Roll a dice. On a 2+, set the Attacks characteristic of the target’s **Warpvolt Scourgers** to 10 for the rest of the turn."
+        },
+        {
+          "header": "Any Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "More-More Warpvolt Doom!",
+          "declare": "Pick an enemy unit that had any damage points allocated to it this turn by attacks made with this unit’s **Warpvolt Obliterator** to be the target.",
+          "effect": "Roll a D3 for each other enemy unit within the target’s combat range. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Clanrats",
+        "Any SKRYRE"
+      ],
+      "keywords": [
+        "Hero",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/warlock-galvaneer.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "deathmaster-crixxit",
+      "name": "Deathmaster Crixxit",
+      "points": 150,
+      "move": "7\"",
+      "health": 6,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "40mm",
+      "meleeWeapons": [
+        {
+          "name": "The Blades of Thirteen Cuts",
+          "atk": 13,
+          "hit": "2+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Anti-HERO (+1 Rend)",
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Master of Assassins",
+          "effect": "Double the Damage characteristic of this unit’s melee weapons for attacks that target an enemy HERO."
+        },
+        {
+          "header": "Your Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Diversionary Assault",
+          "declare": "Pick a visible friendly **Gutter Runners** unit wholly within 13\" of this unit to be the target.",
+          "effect": "Add 2 to charge rolls for the target for the rest of the turn"
+        },
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Shadowblood Cloak",
+          "declare": "Pick a visible friendly ESHIN unit that has 2 or more models and that is wholly within 18\" of this unit to be the target.",
+          "effect": "Roll a dice. On a 3+, remove this unit from the battlefield and set it up again wholly within 6\" of the target. This unit can be set up in combat."
+        }
+      ],
+      "regimentOptions": [
+        "Any ESHIN"
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Hero",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Eshin"
+      ],
+      "art": "/heroes/deathmaster-crixxit.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "plague-priest",
+      "name": "Plague Priest",
+      "points": 110,
+      "move": "6\"",
+      "health": 5,
+      "save": "5+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Warpstone-tipped Staff",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Reaction: You declared a FIGHT ability for a friendly PESTILENS unit wholly within 13\" of this unit",
+          "phaseColor": "navy",
+          "abilityName": "Feed on Pestilence",
+          "effect": "Give this unit 1 ritual point."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Clanrats",
+        "Any Pestilens"
+      ],
+      "keywords": [
+        "Hero",
+        "Priest (1)",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Pestilens"
+      ],
+      "art": "/heroes/plague-priest.jpg",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "lord-skreech-verminking",
+      "name": "Lord Skreech Verminking",
+      "points": 380,
+      "move": "10\"",
+      "health": 13,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Glaive of the Rat King",
+          "atk": 7,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "The Thirteen-Headed One",
+          "effect": "Pick 1 of the following effects to apply until the start of your next turn. You cannot pick the same effect more than once per battle. **Master of Dire Sorcery:** Add 1 to casting rolls for friendly MASTERCLAN WIZARDS while they are wholly within 13\" of this unit. **Commander of Vermin:** Add 1 to charge rolls for friendly VERMINUS units while they are wholly within 13\" of this unit. **Knower of Warp-tech:** Add 1 to hit rolls for shooting attacks made by friendly SKRYRE units while they are wholly within 13\" of this unit. **Deliverer of Weeping Blades:** Add 1 to the Rend characteristic of melee weapons used by friendly ESHIN units while they are wholly within 13\" of this unit. **Bringer of Plagues:** Add 1 to chanting rolls for friendly PESTILENS PRIESTS while they are wholly within 13\" of this unit. **Shaper of Fleshcraft:** **Heal (D3)** each friendly MOULDER unit wholly within 13\" of this unit."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "The Dreaded Thirteenth Spell",
+          "declare": "Pick a visible enemy unit within 13\" to be the target, then make a casting roll of 2D6.",
+          "effect": "Roll 13 dice. For each 5+: Inflict 1 mortal damage on the target.You can return 1 slain model to a friendly **Clanrats** unit wholly within 13\" of this unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "The Dreaded Thirteenth Spell",
+          "declare": "Pick a visible enemy unit within 13\" to be the target, then make a casting roll of 2D6.",
+          "effect": "Roll 13 dice. For each 5+: Inflict 1 mortal damage on the target.You can return 1 slain model to a friendly **Clanrats** unit wholly within 13\" of this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Terrifying Monstrosity",
+          "declare": "Pick an enemy INFANTRY unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. On a 3+: The target cannot use commands for the rest of the turn.Subtract an amount equal to the roll from the target’s control score until the start of your next turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Terrifying Monstrosity",
+          "declare": "Pick an enemy INFANTRY unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. On a 3+: The target cannot use commands for the rest of the turn.Subtract an amount equal to the roll from the target’s control score until the start of your next turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (2)",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Daemon",
+        "Masterclan",
+        "Verminus",
+        "Pestilens",
+        "Eshin",
+        "Skryre",
+        "Moulder"
+      ],
+      "art": "/heroes/lord-skreech-verminking.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "thanquol-on-boneripper",
+      "name": "Thanquol on Boneripper",
+      "points": 330,
+      "move": "8\"",
+      "health": 14,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "105 × 70mm",
+      "rangeWeapons": [
+        {
+          "name": "Custom Warpfire Projectors",
+          "rng": "10\"",
+          "atk": 6,
+          "hit": "2+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 1,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Staff of the Horned Rat",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
+        },
+        {
+          "name": "Warpfire Braziers",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Warpfire Braziers** is 4."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Staff of the Horned Rat",
+          "effect": "Add 1 to casting rolls for this unit."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Terrible Madness",
+          "declare": "Pick a visible enemy unit within 13\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "The target cannot use commands until the start of your next turn. In addition, roll a number of dice equal to the number of models in the target unit. For each 6, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Terrible Madness",
+          "declare": "Pick a visible enemy unit within 13\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "The target cannot use commands until the start of your next turn. In addition, roll a number of dice equal to the number of models in the target unit. For each 6, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Boneripper Rampage",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. On a 3-5, inflict D3 mortal damage on the target. On a 6, inflict 2D3 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Boneripper Rampage",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. On a 3-5, inflict D3 mortal damage on the target. On a 6, inflict 2D3 mortal damage on the target."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Warp-Amulet",
+          "effect": "****Heal**** (D3)**** this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Monster",
+        "Wizard (2)",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Masterclan"
+      ],
+      "art": "/heroes/thanquol-on-boneripper.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "verminlord-corruptor",
+      "name": "Verminlord Corruptor",
+      "points": 280,
+      "move": "10\"",
+      "health": 13,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Plaguereapers",
+          "atk": 8,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Lord of Great Plagues",
+          "effect": "If the unmodified chanting roll for a friendly PESTILENS PRIEST this phase was 6, pick 1 of the following effects to apply: **Crimsonweal Curse:** Pick an enemy unit within 13\" of this unit to be the target. For the rest of the battle, each time the target uses a MOVE ability, inflict D3 mortal damage on it after the MOVE ability has been resolved. **The Neverplague:** For the rest of the battle, you can re-roll chanting rolls for friendly PESTILENS PRIESTS. **Undulant Scourge:** Pick a visible enemy unit within 13\" of this unit to be the target. Inflict 2D3 mortal damage on the target."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Plaguemaster",
+          "declare": "Pick up to 3 enemy units in combat with this unit to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+: Inflict an amount of mortal damage on the target equal to the roll.Give this unit 1 ritual point."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Plaguemaster",
+          "declare": "Pick up to 3 enemy units in combat with this unit to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+: Inflict an amount of mortal damage on the target equal to the roll.Give this unit 1 ritual point."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Priest (1)",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Daemon",
+        "Pestilens"
+      ],
+      "art": "/heroes/verminlord-corruptor.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "verminlord-deceiver",
+      "name": "Verminlord Deceiver",
+      "points": 390,
+      "move": "10\"",
+      "health": 13,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Doomstar",
+          "rng": "13\"",
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Warpstiletto",
+          "atk": 8,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 3,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Reaction: You declared the ‘Redeploy’ command for a friendly ESHIN INFANTRY unit wholly within 13\" of this unit",
+          "phaseColor": "navy",
+          "abilityName": "Lord of Assassins",
+          "effect": "If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Burst from the Shadows",
+          "effect": "If this unit is in combat, roll a dice. On a 4+, you can pick a point on the battlefield within 13\" of this unit and within 1\" of any enemy units. Remove this unit from the battlefield and set it up again within 1\" of that point. **Designer’s Note:** This ability allows the unit to set up in combat with a new enemy unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Burst from the Shadows",
+          "effect": "If this unit is in combat, roll a dice. On a 4+, you can pick a point on the battlefield within 13\" of this unit and within 1\" of any enemy units. Remove this unit from the battlefield and set it up again within 1\" of that point. **Designer’s Note:** This ability allows the unit to set up in combat with a new enemy unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Wizard (1)",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Daemon",
+        "Eshin"
+      ],
+      "art": "/heroes/verminlord-deceiver.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "verminlord-warbringer",
+      "name": "Verminlord Warbringer",
+      "points": 280,
+      "move": "10\"",
+      "health": 13,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Doom Glaive and Spike-fist",
+          "atk": 7,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Killing Blow",
+          "declare": "Pick a damaged enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. If the roll is less than the number of damage points the target has, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Killing Blow",
+          "declare": "Pick a damaged enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. If the roll is less than the number of damage points the target has, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Tyrant of Battle",
+          "declare": "Pick up to 2 friendly VERMINUS INFANTRY units wholly within 13\" of this unit to be the targets.",
+          "effect": "The targets can each use the ‘All-out Attack’ or ‘All-out Defence’ command this phase even if that command has been used by a friendly unit this phase."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Wizard (1)",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Daemon",
+        "Verminus"
+      ],
+      "art": "/heroes/verminlord-warbringer.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "verminlord-warpseer",
+      "name": "Verminlord Warpseer",
+      "points": 300,
+      "move": "10\"",
+      "health": 13,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Doom Glaive",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Tectonic Splintering",
+          "declare": "Pick a visible enemy unit within 18\" to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Tectonic Splintering",
+          "declare": "Pick a visible enemy unit within 18\" to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Divine the Future",
+          "effect": "While this unit is on the battlefield, add 2\" to the distance friendly units can move when using the ‘Always Three Clawsteps Ahead’ ability."
+        },
+        {
+          "header": "Once Per Battle, Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Hurl Scry-Orb",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "This unit cannot use the ‘Divine the Future’ ability for the rest of the battle. Roll a dice. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Arch-Manipulator",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. On a 4+, the target has STRIKE-LAST for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Arch-Manipulator",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. On a 4+, the target has STRIKE-LAST for the rest of the turn."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN"
+      ],
+      "keywords": [
+        "Hero",
+        "Monster",
+        "Wizard (2)",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Daemon",
+        "Masterclan"
+      ],
+      "art": "/heroes/verminlord-warpseer.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "vizzik-skour-prophet-of-the-horned-rat",
+      "name": "Vizzik Skour Prophet of the Horned Rat",
+      "points": 340,
+      "move": "10\"",
+      "health": 15,
+      "save": "5+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "130mm",
+      "meleeWeapons": [
+        {
+          "name": "Unholy Gnawstaff",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": "D6",
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        },
+        {
+          "name": "Host of Vermin",
+          "atk": 10,
+          "hit": "5+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)",
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "The Death Frenzy",
+          "declare": "Pick a visible enemy unit within 13\"of this unit or a visible friendly SKAVEN INFANTRY unit within 13\" of this unit to be the target, then make a chanting roll of D6.",
+          "effect": "If the target is an enemy unit, subtract 1 from the Attacks characteristic of the target’s melee weapons until the start of your next turn. If the target is a friendly unit, it can use 2 FIGHT abilities this turn. After the first is used, however, the target has STRIKE-LAST for the rest of the turn. If the chanting roll was 12+, you can pick 2 targets instead of 1."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "The Death Frenzy",
+          "declare": "Pick a visible enemy unit within 13\"of this unit or a visible friendly SKAVEN INFANTRY unit within 13\" of this unit to be the target, then make a chanting roll of D6.",
+          "effect": "If the target is an enemy unit, subtract 1 from the Attacks characteristic of the target’s melee weapons until the start of your next turn. If the target is a friendly unit, it can use 2 FIGHT abilities this turn. After the first is used, however, the target has STRIKE-LAST for the rest of the turn. If the chanting roll was 12+, you can pick 2 targets instead of 1."
+        },
+        {
+          "header": "Once Per Battle, Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Prophet of the Horned Rat",
+          "effect": "You can re-roll chanting rolls for this unit until the start of your next turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Gaze of the Gnaw",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. On a 2+, for the rest of the turn: If this unit is in combat with the target when the target is picked to use a FIGHT ability, all of the target’s attacks must target this unit.Subtract 1 from hit rolls and wound rolls for the target’s combat attacks that target this unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Gaze of the Gnaw",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. On a 2+, for the rest of the turn: If this unit is in combat with the target when the target is picked to use a FIGHT ability, all of the target’s attacks must target this unit.Subtract 1 from hit rolls and wound rolls for the target’s combat attacks that target this unit."
+        },
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Fissures in Reality",
+          "declare": "Pick each enemy unit in combat with this unit to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN"
+      ],
+      "keywords": [
+        "Warmaster",
+        "Unique",
+        "Hero",
+        "Monster",
+        "Priest (2)",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Daemon",
+        "Masterclan"
+      ],
+      "art": "/heroes/vizzik-skour-prophet-of-the-horned-rat.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "grey-seer-on-screaming-bell",
+      "name": "Grey Seer on Screaming Bell",
+      "points": 310,
+      "move": "6\"",
+      "health": 15,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Warpstone Staff",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
+        },
+        {
+          "name": "Rat Ogor’s Tearing Claws",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        },
+        {
+          "name": "Crushing Bulk",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Crushing Bulk** is 4."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Altar of the Horned Rat",
+          "effect": "Friendly SKAVEN INFANTRY units have WARD (6+) while they are wholly within 13\" of this unit."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Peal of Doom",
+          "effect": "Roll a dice and apply the corresponding effect: **1****Magical Backlash:** Inflict D3 mortal damage on this unit.**2-4****Wall of Unholy Sound:** Until the start of your next turn, subtract 1 from hit rolls for combat attacks made by enemy units while they are within 13\" of this unit.**5-6****Apocalyptic Doom:** Roll a D3 for each enemy unit within 13\" of this unit. On a 2+, inflict an amount of mortal damage on that unit equal to the roll."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Cracks Call",
+          "declare": "Pick a visible enemy unit that does not have FLY and is within 13\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "If the casting roll exceeds the target’s Move characteristic, inflict an amount of mortal damage on the target equal to the difference between the casting roll and its Move characteristic."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Cracks Call",
+          "declare": "Pick a visible enemy unit that does not have FLY and is within 13\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "If the casting roll exceeds the target’s Move characteristic, inflict an amount of mortal damage on the target equal to the difference between the casting roll and its Move characteristic."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN"
+      ],
+      "keywords": [
+        "Hero",
+        "War Machine",
+        "Wizard (2)",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Masterclan"
+      ],
+      "art": "/heroes/grey-seer-on-screaming-bell.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "plague-priest-on-plague-furnace",
+      "name": "Plague Priest on Plague Furnace",
+      "points": 350,
+      "move": "6\"",
+      "health": 15,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Great Plague Censer",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 3,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        },
+        {
+          "name": "Warpstone-tipped Staff",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        },
+        {
+          "name": "Foetid Blades",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        },
+        {
+          "name": "Crushing Bulk",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Great Plague Censer** is 2."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Altar of the Great Corruptor",
+          "effect": "Friendly PESTILENS units have WARD (6+) while they are wholly within 13\" of this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Corrupting Influence",
+          "effect": "Subtract 1 from ward rolls for enemy units while they are within 13\" of this unit."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Clanrats",
+        "Any PESTILENS"
+      ],
+      "keywords": [
+        "Hero",
+        "Priest (1)",
+        "War Machine",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Pestilens"
+      ],
+      "art": "/heroes/plague-priest-on-plague-furnace.avif",
+      "canBeReinforced": false
+    },
+    {
+      "id": "scourge-of-ghyran-grey-seer-on-screaming-bell",
+      "name": "Scourge of Ghyran Grey Seer on Screaming Bell",
+      "points": 330,
+      "move": "6\"",
+      "health": 15,
+      "save": "4+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Warpstone Staff",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
+        },
+        {
+          "name": "Rat Ogor’s Tearing Claws",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Crushing Bulk",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Companion",
+            "Charge (+1 Damage)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Crushing Bulk** is 4."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "The Bell Tolls",
+          "effect": "If the current battle round number is odd, add 2\" to the Move characteristic of friendly SKAVEN units while they are wholly within 13\" of this unit. If the current battle round number is even, subtract 1 from hit rolls for attacks made by enemy units that target a friendly SKAVEN unit while it is wholly within 13\" of this unit."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Gnaw Through Reality",
+          "declare": "Make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, this unit counts as a friendly **Gnawhole** for the purposes of the ‘Gnawhole Ambush’, ‘Tunnels Through Reality’ and ‘The Endless Vermintide’ abilities."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Gnaw Through Reality",
+          "declare": "Make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, this unit counts as a friendly **Gnawhole** for the purposes of the ‘Gnawhole Ambush’, ‘Tunnels Through Reality’ and ‘The Endless Vermintide’ abilities."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Echoes of the Vermindoom",
+          "declare": "Pick each friendly SKAVEN unit wholly within 13\" of this unit to be the targets.",
+          "effect": "**Heal (D3)** each target."
+        }
+      ],
+      "regimentOptions": [
+        "0-1 Skaven Overclaw",
+        "Any SKAVEN",
+        "0-1 WEAPON TEAM SKRYRE",
+        "0-1 WAR MACHINE SKRYRE"
+      ],
+      "keywords": [
+        "Hero",
+        "War Machine",
+        "Wizard (2)",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Masterclan"
+      ],
+      "art": "/heroes/scourge-of-ghyran-grey-seer-on-screaming-bell.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "acolyte-globadiers",
+      "name": "Acolyte Globadiers",
+      "points": 90,
+      "move": "6\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "28.5mm",
+      "rangeWeapons": [
+        {
+          "name": "Poisoned Wind Globes",
+          "rng": "10\"",
+          "atk": 1,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Rusty Knife",
+          "atk": 1,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Gas Clouds",
+          "effect": "Add 1 to the Damage characteristic of this unit’s **Poisoned Wind Globes** for attacks that target an enemy unit that has 10 or more models."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Hidden Weapon Team",
+          "effect": "While this unit is within the combat range of a friendly **Clanrats** unit that has 5 or more models, and there are no other friendly WEAPON TEAM units within that unit’s combat range, this unit is not visible to enemy units more than 13\" away."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Weapon Team",
+        "Champion",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/acolyte-globadiers.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "clanrats",
+      "name": "Clanrats",
+      "points": 150,
+      "move": "6\"",
+      "health": 1,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 20,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Rusty Weapon",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Seething Swarm",
+          "effect": "You can return D3 slain models to this unit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Musician (1/20)",
+        "Standard Bearer (1/20)",
+        "Chaos",
+        "Skaven",
+        "Verminus"
+      ],
+      "art": "/heroes/clanrats.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "plague-monks",
+      "name": "Plague Monks",
+      "points": 140,
+      "move": "6\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 20,
+      "baseSize": "25mm",
+      "meleeWeapons": [
+        {
+          "name": "Foetid Weapons",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Spreaders of Filth and Disease",
+          "effect": "Each time a model in this unit is slain by a combat attack and that model was in combat with the attacking unit, roll a dice. On a 6+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Musician (1/20)",
+        "Standard Bearer (1/20)",
+        "Chaos",
+        "Skaven",
+        "Pestilens"
+      ],
+      "art": "/heroes/plague-monks.png",
+      "canBeReinforced": true
+    },
+    {
+      "id": "plaguepack",
+      "name": "Plaguepack",
+      "points": 130,
+      "move": "6\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "meleeWeapons": [
+        {
+          "name": "Weapons of Corruption",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        },
+        {
+          "name": "Plague Censer",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Enshrouding Fumes",
+          "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Plague Rat",
+          "effect": "This unit’s **Plague rat** is a token. If you make a unmodified chanting roll of 1 for this unit while its **Plague rat** is on the battlefield, you can remove its **Plague rat** from the battlefield and then re-roll that chanting roll."
+        }
+      ],
+      "keywords": [
+        "Priest (1)",
+        "Infantry",
+        "Champion (1/5)",
+        "Chaos",
+        "Skaven",
+        "Pestilens"
+      ],
+      "art": "/heroes/plaguepack.avif",
+      "canBeReinforced": false
+    },
+    {
+      "id": "rat-ogors",
+      "name": "Rat Ogors",
+      "points": 140,
+      "move": "6\"",
+      "health": 4,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "50mm",
+      "rangeWeapons": [
+        {
+          "name": "Warpfire Gun",
+          "rng": "10\"",
+          "atk": "2D6",
+          "hit": "2+",
+          "wnd": "4+",
+          "rnd": 2,
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Claws, Blades and Fangs",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Unleashed Warp-Fury",
+          "effect": "Inflict D3 mortal damage on this unit. Then, add 1 to the Attacks characteristic of this unit’s melee weapons for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Moulder"
+      ],
+      "art": "/heroes/rat-ogors.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "ratling-gun",
+      "name": "Ratling Gun",
+      "points": 170,
+      "move": "6\"",
+      "health": 3,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "60 × 35mm",
+      "rangeWeapons": [
+        {
+          "name": "Ratling Gun",
+          "rng": "15\"",
+          "atk": "3D6",
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Rusty Knives",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Hidden Weapon Team",
+          "effect": "While this unit is within the combat range of a friendly **Clanrats** unit that has 5 or more models, and there are no other friendly WEAPON TEAM units within that unit’s combat range, this unit is not visible to enemy units more than 13\" away."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Weapon Team",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/ratling-gun.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "stormfiends",
+      "name": "Stormfiends",
+      "points": 240,
+      "move": "6\"",
+      "health": 6,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 3,
+      "baseSize": "60mm",
+      "rangeWeapons": [
+        {
+          "name": "Ratling Cannons",
+          "rng": "15\"",
+          "atk": "3D6",
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1
+        },
+        {
+          "name": "Windlaunchers",
+          "rng": "15\"",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": "D3"
+        },
+        {
+          "name": "Warpfire Projectors",
+          "rng": "10\"",
+          "atk": "2D6",
+          "hit": "2+",
+          "wnd": "4+",
+          "rnd": 2,
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Doomflayer Gauntlets",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": "D3",
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Grinderfists",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 2
+        },
+        {
+          "name": "Shock Gauntlets",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Clubbing Blows",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": "-",
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Grinderfist Tunnellers",
+          "declare": "Pick this unit if it is **in the tunnels below** and includes any models armed with **Grinderfists**.",
+          "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Shock Gauntlets",
+          "effect": "Each time an attack made with this unit’s **Shock Gauntlets** scores a critical hit, that attack scores D6 hits on the target unit instead of 1. Make a wound roll for each hit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Skryre",
+        "Moulder"
+      ],
+      "art": "/heroes/stormfiends.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "stormvermin",
+      "name": "Stormvermin",
+      "points": 110,
+      "move": "6\"",
+      "health": 1,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "28.5mm",
+      "meleeWeapons": [
+        {
+          "name": "Stormvermin Weapons",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Anti-charge (+1 Rend)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Elite Bodyguard",
+          "effect": "Friendly SKAVEN INFANTRY HEROES have WARD (5+) while they are within this unit’s combat range."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Musician (1/10)",
+        "Standard Bearer (1/10)",
+        "Chaos",
+        "Skaven",
+        "Verminus"
+      ],
+      "art": "/heroes/stormvermin.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "warpfire-throwers",
+      "name": "Warpfire Throwers",
+      "points": 130,
+      "move": "6\"",
+      "health": 3,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "60 × 35mm",
+      "rangeWeapons": [
+        {
+          "name": "Warpfire Thrower",
+          "rng": "10\"",
+          "atk": "2D6",
+          "hit": "2+",
+          "wnd": "4+",
+          "rnd": 2,
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Rusty Knives",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Hidden Weapon Team",
+          "effect": "While this unit is within the combat range of a friendly **Clanrats** unit that has 5 or more models, and there are no other friendly WEAPON TEAM units within that unit’s combat range, this unit is not visible to enemy units more than 13\" away."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Weapon Team",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/warpfire-throwers.png",
+      "canBeReinforced": true
+    },
+    {
+      "id": "warplock-jezzails",
+      "name": "Warplock Jezzails",
+      "points": 120,
+      "move": "6\"",
+      "health": 2,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "60 × 35mm",
+      "rangeWeapons": [
+        {
+          "name": "Warplock Jezzail",
+          "rng": "18\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Rusty Knives",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Warpstone Snipers",
+          "effect": "If this unit has not used a MOVE ability this turn and was not set up this turn, add 6\" to the Range characteristic of this unit’s **Warplock Jezzails** for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/warplock-jezzails.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "warpvolt-scourgers",
+      "name": "Warpvolt Scourgers",
+      "points": 170,
+      "move": "6\"",
+      "health": 3,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 3,
+      "baseSize": "60 × 35mm",
+      "rangeWeapons": [
+        {
+          "name": "Warpvolt Scourger",
+          "rng": "15\"",
+          "atk": "2D6",
+          "hit": "2+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Anti-CAVALRY (+1 Rend)",
+            "Crit (2 Hits)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Rusty Knives",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Hidden Weapon Team",
+          "effect": "While this unit is within the combat range of a friendly **Clanrats** unit that has 5 or more models, and there are no other friendly WEAPON TEAM units within that unit’s combat range, this unit is not visible to enemy units more than 13\" away."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Weapon Team",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/warpvolt-scourgers.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "gutter-runners",
+      "name": "Gutter Runners",
+      "points": 160,
+      "move": "7\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 10,
+      "rangeWeapons": [
+        {
+          "name": "Saboteur Bombs",
+          "rng": "10\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": "-",
+          "dmg": "D3",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Punch Dagger and Blade",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Bomb Rats",
+          "declare": "This unit’s **Bomb Rats** are tokens. If there are fewer than 2 friendly **Bomb Rats **next to enemy units, pick an enemy unit in combat with this unit that does not have a friendly **Bomb Rat** next to it to be the target.",
+          "effect": "Place this unit’s **Bomb Rat** next to the target."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Detonate",
+          "declare": "This unit can use this ability even if it has been destroyed. Pick each enemy unit that has a friendly **Bomb Rat** token to be a target.",
+          "effect": "Roll a D3 for each enemy unit within a target’s combat range. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. Then, remove the target’s **Bomb Rat**."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Chaos",
+        "Skaven",
+        "Eshin"
+      ],
+      "art": "/heroes/gutter-runners.jpg",
+      "canBeReinforced": true,
+      "legends": true
+    },
+    {
+      "id": "night-runners",
+      "name": "Night Runners",
+      "points": 130,
+      "move": "7\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 10,
+      "baseSize": "28.5mm",
+      "rangeWeapons": [
+        {
+          "name": "Slings and Poisoned Stars",
+          "rng": "10\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)",
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Poisoned Blades",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Grappling Hooks",
+          "declare": "If this unit was not set up this turn, pick a terrain feature within 3\" of this unit to be the target.",
+          "effect": "Remove this unit from the battlefield and set it up again wholly within 3\" of the target and more than 3\" from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Smoke Bombs",
+          "declare": "If this unit is in combat or charged this turn, this unit can make a pile-in move. Then, if this unit is in combat, you must pick 1 or more enemy units to be the target(s) of this unit’s attacks.",
+          "effect": "Resolve combat attacks against the target unit(s). Then, if this unit is in combat, roll a dice. On a 3+, this unit can move a distance up to its Move characteristic. It can pass through the combat ranges of enemy units but can only end that move in combat with units it was in combat with at the start of that move. It does not have to end the move in combat."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Smoke Bombs",
+          "declare": "If this unit is in combat or charged this turn, this unit can make a pile-in move. Then, if this unit is in combat, you must pick 1 or more enemy units to be the target(s) of this unit’s attacks.",
+          "effect": "Resolve combat attacks against the target unit(s). Then, if this unit is in combat, roll a dice. On a 3+, this unit can move a distance up to its Move characteristic. It can pass through the combat ranges of enemy units but can only end that move in combat with units it was in combat with at the start of that move. It does not have to end the move in combat."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Champion",
+        "Ward (6+)",
+        "Chaos",
+        "Skaven",
+        "Eshin"
+      ],
+      "art": "/heroes/night-runners.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "gutter-runners",
+      "name": "Gutter Runners",
+      "points": 110,
+      "move": "7\"",
+      "health": 1,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "25mm",
+      "rangeWeapons": [
+        {
+          "name": "Poisoned Stars",
+          "rng": "10\"",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Punch Dagger and Blade",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "5+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Deliver the Killing Strike",
+          "effect": "Add 3 to the Attacks characteristic of this unit’s **Punch Dagger and Blade** for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Sneaky Infiltrators",
+          "effect": "While each model in this unit is within 1\" of any terrain features, this unit cannot be targeted by shooting attacks unless the attacking model is within 9\" of it."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Eshin"
+      ],
+      "art": "/heroes/gutter-runners.jpg",
+      "canBeReinforced": true,
+      "legends": true
+    },
+    {
+      "id": "plague-censer-bearer",
+      "name": "Plague Censer Bearer",
+      "points": 160,
+      "move": "6\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "baseSize": "32mm",
+      "meleeWeapons": [
+        {
+          "name": "Plague Censer",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Frenzied Assault",
+          "effect": "If this unit charged in the same turn, add 1 to the Attacks characteristic of its melee weapons for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Enshrouding Fumes",
+          "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
+        }
+      ],
+      "keywords": [
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Pestilens"
+      ],
+      "art": "/heroes/plague-censer-bearer.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "skabbiks-plaguepack",
+      "name": "Skabbik’s Plaguepack",
+      "points": 100,
+      "move": "6\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "meleeWeapons": [
+        {
+          "name": "Plaguepack Weapons",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        },
+        {
+          "name": "Plague Censer",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 2,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Enshrouding Fumes",
+          "effect": "Subtract 1 from hit rolls for shooting attacks that target this unit."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Skritter",
+          "effect": "This unit’s **Skritter** is a token. If you make a chanting roll of 1 for this unit while its **Skritter** is on the battlefield, you can remove its **Skritter** from the battlefield and then re-roll that chanting roll."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Priest (1)",
+        "Infantry",
+        "Champion",
+        "Chaos",
+        "Skaven",
+        "Pestilens"
+      ],
+      "art": "/heroes/skabbiks-plaguepack.jpg",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "skittershanks-clawpack",
+      "name": "Skittershank’s Clawpack",
+      "points": 100,
+      "move": "7\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 5,
+      "rangeWeapons": [
+        {
+          "name": "Poisoned Stars",
+          "rng": "10\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat",
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Weeping Blade",
+          "atk": 5,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Anti-HERO (+1 Rend)"
+          ]
+        },
+        {
+          "name": "Poisoned Blades",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Sneaky Infiltrators",
+          "effect": "While each model in this unit is within 1\" of a terrain feature, this unit cannot be targeted by shooting attacks unless the attacking model is within 9\" of it."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Shadowy Killers",
+          "effect": "If the unmodified hit roll for an attack that targets this unit is 1-4, the attack fails and the attack sequence ends."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Eshin"
+      ],
+      "art": "/heroes/skittershanks-clawpack.webp",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "spiteclaws-swarm",
+      "name": "Spiteclaw’s Swarm",
+      "points": 100,
+      "move": "6\"",
+      "health": 2,
+      "save": "5+",
+      "control": 1,
+      "unitSize": 5,
+      "meleeWeapons": [
+        {
+          "name": "Wicked Halberd",
+          "atk": 6,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
+        },
+        {
+          "name": "Rusty Weapon",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Seething Swarm",
+          "effect": "You can return D3 slain models to this unit."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Verminus"
+      ],
+      "art": "/heroes/spiteclaws-swarm.jpg",
+      "canBeReinforced": false,
+      "legends": true
+    },
+    {
+      "id": "zikkits-tunnelpack",
+      "name": "Zikkit’s Tunnelpack",
+      "points": 110,
+      "move": "6\"",
+      "health": 2,
+      "save": "6+",
+      "control": 1,
+      "unitSize": 4,
+      "rangeWeapons": [
+        {
+          "name": "Skryre Bombs",
+          "rng": "10\"",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 2,
+          "dmg": 1,
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Warp Drill",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3"
+        },
+        {
+          "name": "Tunnelling Gear",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        },
+        {
+          "name": "Mangy Claws",
+          "atk": 2,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Ka-Boom!",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "This unit’s **Tik Tik** is a token. If this unit’s Tik Tik is on the battlefield, remove it from the battlefield and roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll and the target has STRIKE-LAST for the rest of the turn"
+        },
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Tunneling Team",
+          "effect": "Set up this unit in reserve **drilling beneath the surface**. It has now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Tunneling Team",
+          "effect": "Set up this unit in reserve **drilling beneath the surface**. It has now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Tunnelpack Ambush",
+          "declare": "Pick this unit if it is **drilling beneath the surface**.",
+          "effect": "Set up this unit anywhere on the battlefield more than 9\" from all enemy units."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Infantry",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/zikkits-tunnelpack.jpg",
+      "canBeReinforced": true,
+      "legends": true
+    },
+    {
+      "id": "brood-terror",
+      "name": "Brood Terror",
+      "points": 230,
+      "move": "6\"",
+      "health": 12,
+      "save": "5+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "90mm",
+      "rangeWeapons": [
+        {
+          "name": "Warpflame Scourger",
+          "rng": "15\"",
+          "atk": "2D6",
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Chain-flail",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        },
+        {
+          "name": "Bladed Limbs",
+          "atk": 3,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Regenerating Terror",
+          "effect": "**Heal (D6)** this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Warpstone Fumes",
+          "effect": "Roll a dice. On a 2+, for the rest of the turn, subtract 1 from hit rolls for attacks made by enemy units while they are within 6\" of this unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Warpstone Fumes",
+          "effect": "Roll a dice. On a 2+, for the rest of the turn, subtract 1 from hit rolls for attacks made by enemy units while they are within 6\" of this unit."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Chaos",
+        "Skaven",
+        "Moulder"
+      ],
+      "art": "/heroes/brood-terror.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "hell-pit-abomination",
+      "name": "Hell Pit Abomination",
+      "points": 200,
+      "move": "D6+5\"",
+      "health": 14,
+      "save": "5+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "meleeWeapons": [
+        {
+          "name": "Gnashing Teeth and Flailing Fists",
+          "atk": 13,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 2,
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Companion"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Battle Damaged",
+          "effect": "While this unit has 10 or more damage points, the Attacks characteristic of its **Gnashing Teeth and Flailing Fists** is 8."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Regenerating Monstrosity",
+          "effect": "**Heal (D6)** this unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Avalanche of Flesh",
+          "declare": "Pick an enemy INFANTRY unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. On a 3+, roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Avalanche of Flesh",
+          "declare": "Pick an enemy INFANTRY unit in combat with this unit to be the target.",
+          "effect": "Roll a dice. On a 3+, roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Too Horrible to Die",
+          "effect": "The first time this unit would be destroyed, before removing it from the battlefield, roll a dice and apply the corresponding effect: **1****Dead:** This unit is destroyed.**2-4****The Rats Emerge:** Roll a D3 for each enemy unit in combat with this unit. On a 2+, inflict an amount of mortal damage on that unit equal to the roll. Then, this unit is destroyed.**5-6****It’s Alive!:** This unit is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (D6)** this unit."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Chaos",
+        "Skaven",
+        "Moulder"
+      ],
+      "art": "/heroes/hell-pit-abomination.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "scourge-of-ghyran-brood-terror",
+      "name": "Scourge of Ghyran Brood Terror",
+      "points": 240,
+      "move": "6\"",
+      "health": 12,
+      "save": "5+",
+      "control": 5,
+      "unitSize": 1,
+      "baseSize": "90mm",
+      "rangeWeapons": [
+        {
+          "name": "Warpflame Scourger",
+          "rng": "15\"",
+          "atk": "2D6",
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Chain-flail",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 2,
+          "dmg": 3,
+          "abilities": [
+            "Crit (Mortal)"
+          ]
+        },
+        {
+          "name": "Loosely Attached Bladed Limbs",
+          "atk": 5,
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 2
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Lend a Claw",
+          "declare": "Pick up to 4 other friendly non-SKRYRE MOULDER units wholly within 12\" of this unit to be the targets.",
+          "effect": "Subtract 1 from the Attacks characteristic of this unit’s **Loosely Attached Bladed Limbs** for the rest of the phase for each target picked. Add 1 to hit rolls for the targets’ attacks for the rest of the phase, including those made with Companion weapons."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Lend a Claw",
+          "declare": "Pick up to 4 other friendly non-SKRYRE MOULDER units wholly within 12\" of this unit to be the targets.",
+          "effect": "Subtract 1 from the Attacks characteristic of this unit’s **Loosely Attached Bladed Limbs** for the rest of the phase for each target picked. Add 1 to hit rolls for the targets’ attacks for the rest of the phase, including those made with Companion weapons."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Regenerating Terror",
+          "effect": "**Heal (D6)** this unit."
+        }
+      ],
+      "keywords": [
+        "Monster",
+        "Ward (5+)",
+        "Chaos",
+        "Skaven",
+        "Moulder"
+      ],
+      "art": "/heroes/scourge-of-ghyran-brood-terror.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "doom-flayers",
+      "name": "Doom-Flayers",
+      "points": 100,
+      "move": "2D6+3\"",
+      "health": 4,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 2,
+      "baseSize": "50mm",
+      "meleeWeapons": [
+        {
+          "name": "Whirling Blades",
+          "atk": "2D6",
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)",
+            "Charge (+1 Damage)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Whirling Doom",
+          "declare": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.",
+          "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/doom-flayers.jpg",
+      "canBeReinforced": true
+    },
+    {
+      "id": "doomwheel",
+      "name": "Doomwheel",
+      "points": 100,
+      "move": "2D6+7\"",
+      "health": 8,
+      "save": "4+",
+      "control": 1,
+      "unitSize": 1,
+      "baseSize": "105 × 70mm",
+      "rangeWeapons": [
+        {
+          "name": "Warp Bolts",
+          "rng": "13\"",
+          "atk": "D6",
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3",
+          "abilities": [
+            "Shoot in Combat"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Grinding Wheels",
+          "atk": 6,
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Charge (+1 Damage)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Rolling Doom",
+          "effect": "This unit can move a distance up to its Move characteristic. This unit can pass through other models and the combat ranges of enemy units, but it cannot end that move in combat. Then, pick up to 3 enemy units that this unit passed across during that move to be the targets. Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. **Designer’s Note:** This unit can use this ability even if it is in combat."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Rolling Doom",
+          "effect": "This unit can move a distance up to its Move characteristic. This unit can pass through other models and the combat ranges of enemy units, but it cannot end that move in combat. Then, pick up to 3 enemy units that this unit passed across during that move to be the targets. Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. **Designer’s Note:** This unit can use this ability even if it is in combat."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/doomwheel.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "plagueclaw",
+      "name": "Plagueclaw",
+      "points": 100,
+      "move": "3\"",
+      "health": 8,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Plagueclaw Catapult",
+          "rng": "24\"",
+          "atk": 2,
+          "hit": "3+",
+          "wnd": "2+",
+          "rnd": 1,
+          "dmg": "D6",
+          "abilities": [
+            "Anti-INFANTRY (+1 Rend)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Crew’s Teeth and Knives",
+          "atk": "D6",
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Bubonic Barrage",
+          "effect": "Each time this unit uses a SHOOT ability, if all of its attacks targeted the same enemy unit, after that ability has been resolved, roll a dice. If the result is equal to or less than the number of models in that enemy unit that were slain by attacks made by this unit’s **Plagueclaw Catapult** this phase, that enemy unit has STRIKE-LAST for the rest of the turn."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Chaos",
+        "Skaven",
+        "Pestilens"
+      ],
+      "art": "/heroes/plagueclaw.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "ratling-warpblaster",
+      "name": "Ratling Warpblaster",
+      "points": 110,
+      "move": "6\"",
+      "health": 7,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "105 × 70mm",
+      "rangeWeapons": [
+        {
+          "name": "Hail of Warpstone Bullets",
+          "rng": "20\"",
+          "atk": "3D6+3",
+          "hit": "4+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Thrall-rats’ Claws",
+          "atk": 4,
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Overwhelming Fire",
+          "effect": "Add 1 to hit rolls for this unit’s shooting attacks that target an enemy unit that has 10 or more models."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "More-More Warpstone Bullets!",
+          "effect": "If this unit is within the combat range of a friendly SKRYRE HERO, this unit’s **Hail of Warpstone Bullets** has an Attacks characteristic of 6D6+3 instead of 3D6+3 for the rest of the turn. However, for each unmodified hit roll of 1 for an attack made with this unit’s **Hail of Warpstone Bullets**, inflict 1 mortal damage on this unit after the SHOOT ability has been resolved."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/ratling-warpblaster.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "warp-lightning-cannon",
+      "name": "Warp Lightning Cannon",
+      "points": 120,
+      "move": "3\"",
+      "health": 8,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "120 × 92mm",
+      "rangeWeapons": [
+        {
+          "name": "Warp Lightning Blast",
+          "rng": "20\"",
+          "atk": "2D6",
+          "hit": "4+",
+          "wnd": "-",
+          "rnd": "-",
+          "dmg": "-"
+        }
+      ],
+      "meleeWeapons": [
+        {
+          "name": "Crew’s Teeth and Knives",
+          "atk": "D6",
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "More-More Warp Lightning!",
+          "effect": "If this unit is within the combat range of a friendly SKRYRE HERO, add 6 to the Attacks characteristic of this unit’s **Warp Lightning Blast** for the rest of the turn. However, for each unmodified hit roll of 1 for an attack made with this unit’s **Warp Lightning Blast**, inflict D3 mortal damage on this unit after the SHOOT ability has been resolved."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Warp Lightning Blast",
+          "effect": "Each attack made with this weapon in a single phase must target the same enemy unit. Each hit inflicts 1 mortal damage on the target and the attack sequence ends."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/warp-lightning-cannon.webp",
+      "canBeReinforced": false
+    },
+    {
+      "id": "warp-grinder",
+      "name": "Warp-Grinder",
+      "points": 120,
+      "move": "5\"",
+      "health": 8,
+      "save": "4+",
+      "control": 2,
+      "unitSize": 1,
+      "baseSize": "90 × 52mm",
+      "meleeWeapons": [
+        {
+          "name": "Warpstone Drill-fang",
+          "atk": "D3",
+          "hit": "4+",
+          "wnd": "2+",
+          "rnd": 3,
+          "dmg": 5
+        },
+        {
+          "name": "Crew’s Teeth and Knives",
+          "atk": "D6",
+          "hit": "4+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Tunnel Skulkers",
+          "declare": "Pick this unit and up to 1 friendly non-MONSTER SKAVEN unit if those units have not been deployed.",
+          "effect": "Set up those units in reserve **in the tunnels below**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Tunnel Skulkers",
+          "declare": "Pick this unit and up to 1 friendly non-MONSTER SKAVEN unit if those units have not been deployed.",
+          "effect": "Set up those units in reserve **in the tunnels below**. They have now been deployed."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Warp-Ambush",
+          "declare": "Pick this unit if it is **in the tunnels below**, then pick an enemy unit more than 6\" from all other enemy units to be the target.",
+          "effect": "Roll a dice. On a 4+, set up this unit within 3\" of the target and more than 6\" from all other enemy units. Then, set up the unit that was **in the tunnels below** with this unit within 3\" of the target and more than 6\" from all other enemy units."
+        }
+      ],
+      "keywords": [
+        "War Machine",
+        "Chaos",
+        "Skaven",
+        "Skryre"
+      ],
+      "art": "/heroes/warp-grinder.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "gnawhole",
+      "name": "Gnawhole",
+      "points": 0,
+      "move": "-",
+      "health": 6,
+      "save": "4+",
+      "control": 0,
+      "unitSize": 1,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Volatile Ground",
+          "effect": "Models can pass through this terrain feature but cannot be set up on or end moves on any part of this terrain feature. Each time an enemy unit ends a move that passed through or across this terrain feature, roll a D3. On a 2+, inflict an amount of mortal damage on that unit equal to the roll."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Tunnels Through Reality",
+          "declare": "Pick a friendly SKAVEN unit that is not in combat and is wholly within 6\" of this terrain feature to be the target.",
+          "effect": "Remove the target from the battlefield and set it up again wholly within 6\" of another friendly **Gnawhole** and more than 9\" from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Your Turn",
+          "phaseColor": "purple",
+          "abilityName": "The Endless Vermintide",
+          "declare": "Pick a friendly non-HERO SKAVEN INFANTRY unit that has been destroyed to be the target.",
+          "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 6\" of a friendly **Gnawhole** and more than 3\" from all enemy units."
+        }
+      ],
+      "keywords": [
+        "Faction Terrain",
+        "Chaos",
+        "Skaven"
+      ],
+      "art": "/heroes/gnawhole.jpg",
+      "canBeReinforced": false
+    },
+    {
+      "id": "bell-of-doom",
+      "name": "Bell of Doom",
+      "move": "3D6\"",
+      "health": 7,
+      "save": "6+",
+      "control": 7,
+      "meleeWeapons": [
+        {
+          "name": "Volatile Warp Energy",
+          "atk": "2D6",
+          "hit": "4+",
+          "wnd": "4+",
+          "rnd": 1,
+          "dmg": 1
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Toll of Doom",
+          "effect": "Subtract 1 from wound rolls for attacks that target friendly SKAVEN INFANTRY units while they are wholly within 13\" of this MANIFESTATION."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Fly",
+        "Ward (6+)",
+        "Chaos",
+        "Skaven"
+      ],
+      "art": "/heroes/bell-of-doom.jpg"
+    },
+    {
+      "id": "vermintide",
+      "name": "Vermintide",
+      "move": "7\"",
+      "health": 13,
+      "save": "6+",
+      "control": 7,
+      "meleeWeapons": [
+        {
+          "name": "Chittering Bites",
+          "atk": 13,
+          "hit": "5+",
+          "wnd": "5+",
+          "rnd": "-",
+          "dmg": 1,
+          "abilities": [
+            "Crit (Auto-wound)"
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "More-More Rats",
+          "effect": "**Heal (D6)** this MANIFESTATION."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Ward (6+)",
+        "Chaos",
+        "Skaven"
+      ],
+      "art": "/heroes/vermintide.jpg"
+    },
+    {
+      "id": "warp-lightning-vortex",
+      "name": "Warp Lightning Vortex",
+      "move": "-",
+      "health": 7,
+      "save": "6+",
+      "control": 7,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Multiple Parts",
+          "effect": "When a number of damage points equal to this MANIFESTATION’s Health characteristic are allocated to it, this MANIFESTATION is destroyed and all its parts are removed from play."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Warp Vortex",
+          "effect": "Subtract 2 from run rolls and charge rolls for enemy units while they are within 6\" of this MANIFESTATION. In addition, if an enemy unit passes across this MANIFESTATION and/or the round-cornered triangle formed by drawing a line around all the bases of the MANIFESTATION’s parts, inflict D3 mortal damage on that enemy unit after the MOVE ability has been resolved."
+        },
+        {
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Warp Lightning Bolts",
+          "declare": "If this MANIFESTATION was not set up this turn, pick each enemy unit within 6\" of this MANIFESTATION to be the targets.",
+          "effect": "Roll a dice for each target. On a 4+, inflict D3 mortal damage on the target."
+        }
+      ],
+      "keywords": [
+        "Manifestation",
+        "Endless Spell",
+        "Ward (6+)",
+        "Chaos",
+        "Skaven"
+      ],
+      "art": "/heroes/warp-lightning-vortex.jpg"
+    },
+    {
+      "id": "diseased-revellers",
+      "name": "Diseased Revellers",
+      "points": 310,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "The Piper’s Infectious Melodies",
+          "effect": "While a **Beast of Nurgle** in this Regiment of Renown is within 3\" of this Regiment of Renown’s **Sloppity Bilepiper**, it can use the 'Attention Seekers' ability even if the other **Beast of Nurgle** in this Regiment of Renown has already used it this turn."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/diseased-revellers.jpg"
+    },
+    {
+      "id": "enforcers-of-the-tithe",
+      "name": "Enforcers of the Tithe",
+      "points": 470,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Collect the Tithe",
+          "declare": "Pick the GOTHIZZAR HARVESTER in this Regiment of Renown to use this ability, then pick a NON-HERO INFANTRY unit (friendly or enemy) within its combat range to be the target.",
+          "effect": "Roll a dice. If the roll equals or exceeds the target’s Health characteristic, 1 model in the target unit is slain, then give the unit using this ability 1 **bone-tithe point**."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Soul Tax",
+          "declare": "Pick the **Mortisan Ossifector** in this Regiment of Renown to cast this spell, then: Pick a friendly unit, excluding units in this Regiment of Renown, to be the target.Pick a unit in this Regiment of Renown to be the **recipient**.The target and the **recipient** must be wholly within 12\" of and visible to the caster. Then, make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: The target has a maximum control score of 1.Add 1 to hit rolls and wound rolls for the **recipient**’s combat attacks."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Soul Tax",
+          "declare": "Pick the **Mortisan Ossifector** in this Regiment of Renown to cast this spell, then: Pick a friendly unit, excluding units in this Regiment of Renown, to be the target.Pick a unit in this Regiment of Renown to be the **recipient**.The target and the **recipient** must be wholly within 12\" of and visible to the caster. Then, make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: The target has a maximum control score of 1.Add 1 to hit rolls and wound rolls for the **recipient**’s combat attacks."
+        },
+        {
+          "header": "Your Movement Phase",
+          "phaseColor": "gray",
+          "abilityName": "Rebuild on the March",
+          "declare": "Pick the **Gothizzar Harvester** in this Regiment of Renown to use this ability if it has 6 **bone-tithe points**. Then, pick another unit in this Regiment of Renown that has been destroyed to be the target.",
+          "effect": "Reset the **Gothizzar Harvester**’s **bone-tithe points** to 0. Then, set up a replacement of the target unit with half the number of models (rounding up) wholly within 9\" of the **Gothizzar Harvester** and more than 9\" from all enemy units."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/enforcers-of-the-tithe.jpg"
+    },
+    {
+      "id": "lord-skaldiors-chosen",
+      "name": "Lord Skaldior’s Chosen",
+      "points": 530,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Ironclad Despoilers",
+          "effect": "Add 1 to save rolls for units in this Regiment of Renown while they are contesting an objective you control. Add 1 to wound rolls for units in this Regiment of Renown while they are contesting an objective you do not control."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/lord-skaldiors-chosen.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of the Deceiver",
+      "points": 170,
+      "keywords": [],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "mask-of-the-deceiver",
+      "name": "Mask of The Deceiver",
+      "move": "5\"",
+      "health": 6,
+      "save": "5+",
+      "control": 2,
+      "meleeWeapons": [
+        {
+          "name": "The Trickster’s Staff",
+          "atk": 3,
+          "hit": "3+",
+          "wnd": "3+",
+          "rnd": 1,
+          "dmg": "D3"
+        }
+      ],
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Masked in Plain Sight",
+          "declare": "This unit must be deployed using this ability.",
+          "effect": "Set up this unit in reserve **incognito**. It has now been deployed. Friendly **incognito** units are destroyed at the end of the fifth battle round and not at the start of the fourth battle round"
+        },
+        {
+          "header": "Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Bait and Switch",
+          "declare": "This unit can use this ability if it is **incognito**. Pick this unit and a friendly INFANTRY HERO to be the targets. One target must be incognito and the other must be on the battlefield.",
+          "effect": "Set up the **incognito** target wholly within 6\" of the other target and not in combat. Then, remove the other target from the battlefield and set it up in reserve **incognito**. If this unit is destroyed, before removing it from play, set up the friendly **incognito** unit wholly within 6\" of a battlefield edge and not in combat."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Forceful Command",
+          "declare": "Pick a visible friendly unit wholly within 12\" of this unit to be the target, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn: The target cannot use MOVE abilities.The target’s melee weapons have Anti-charge (+1 Rend)."
+        }
+      ],
+      "keywords": [
+        "Unique",
+        "Hero",
+        "Wizard (2)",
+        "Infantry",
+        "Ward (5+)",
+        "Chaos",
+        "Disciples Of Tzeentch",
+        "Daemon"
+      ],
+      "art": "/heroes/mask-of-the-deceiver.jpg"
+    },
+    {
+      "id": "one-eyed-grunnock",
+      "name": "One-eyed Grunnock",
+      "points": 410,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Shake the Earth",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, double the amount of mortal damage inflicted.Subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Shake the Earth",
+          "declare": "Pick an enemy unit in combat with this unit to be the target.",
+          "effect": "Roll a D3. On a 2+: Inflict an amount of mortal damage on the target equal to the roll. If the target is INFANTRY, double the amount of mortal damage inflicted.Subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Timberrrrr!",
+          "effect": "When the MEGA-GARGANT in this regiment of renown is slain, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of that model. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than that model."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/one-eyed-grunnock.webp"
+    },
+    {
+      "id": "phulgoths-shudderhood",
+      "name": "Phulgoth’s Shudderhood",
+      "points": 530,
+      "abilities": [
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Fog of Despair",
+          "effect": "Subtract 1 from hit rolls for attacks that target units in this Regiment of Renown while they are wholly within 9\" of the **Harbinger of Decay** in this Regiment of Renown."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Nauseating Convalescence",
+          "effect": "**Heal (1)** each unit in this Regiment of Renown."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/phulgoths-shudderhood.png"
+    },
+    {
+      "id": "seeker-of-the-dread-dirge",
+      "name": "Seeker of the Dread Dirge",
+      "points": 260,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Dirge of Desolation",
+          "declare": "Pick the **Ashen Elder** in this Regiment of Renown to chant this prayer, pick a terrain feature on the battlefield to be the target, then make a chanting roll of D6.",
+          "effect": "Roll a D3 for each enemy unit contesting the target. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If the chanting roll was 12+, you can pick another terrain feature to be a second target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Dirge of Desolation",
+          "declare": "Pick the **Ashen Elder** in this Regiment of Renown to chant this prayer, pick a terrain feature on the battlefield to be the target, then make a chanting roll of D6.",
+          "effect": "Roll a D3 for each enemy unit contesting the target. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. If the chanting roll was 12+, you can pick another terrain feature to be a second target."
+        },
+        {
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "All-Consuming Search",
+          "declare": "Pick the **Ashen Elder** in this Regiment of Renown to use this ability. Then, pick an objective or Place of Power that they are contesting and that has not been picked to be the target of this ability this battle to be the target.",
+          "effect": "Roll 6 dice. For each 5+, give this unit 1 ritual point."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/seeker-of-the-dread-dirge.jpg"
+    },
+    {
+      "id": "seekers-of-silver",
+      "name": "Seekers of Silver",
+      "points": 380,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Splinters of Sorcery",
+          "declare": "Pick a friendly WIZARD in this Regiment of Renown to cast this spell, pick a visible terrain feature within 12\" of them that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "If the target does not have the ‘Place of Power’ terrain ability, it gains that ability for the rest of the battle. If the target has the ‘Place of Power’ terrain ability, pick an enemy unit within 12\" of it and roll 9 dice. For each 5+, inflict 1 mortal damage on that enemy unit."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Splinters of Sorcery",
+          "declare": "Pick a friendly WIZARD in this Regiment of Renown to cast this spell, pick a visible terrain feature within 12\" of them that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+          "effect": "If the target does not have the ‘Place of Power’ terrain ability, it gains that ability for the rest of the battle. If the target has the ‘Place of Power’ terrain ability, pick an enemy unit within 12\" of it and roll 9 dice. For each 5+, inflict 1 mortal damage on that enemy unit."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Bubbles of Unreality",
+          "declare": "Pick a terrain feature with the ‘Place of Power’ terrain ability to be the target.",
+          "effect": "The next time a friendly WIZARD in this Regiment of Renown uses a SUMMON SPELL ability this phase, you can measure the range and visibility of that SPELL ability from the target instead of from the caster."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/seekers-of-silver.jpg"
+    },
+    {
+      "id": "the-coven-of-thryx",
+      "name": "The Coven of Thryx",
+      "points": 280,
+      "abilities": [
+        {
+          "header": "Once Per Battle (Army), Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Sparks of Profane Potential",
+          "effect": "If the **Magister** in the Regiment of Renown has been deployed, set up one of the following MANIFESTATIONS within 1\" of them: 1 **Burning Sigil of Tzeentch**1 **Tome of Eyes**1 **Daemonic Simulacrum**"
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Skilled Summoner",
+          "declare": "Pick the **Magister** in this Regiment of Renown to cast this spell, pick 1 of the MANIFESTATIONS from the list below that is not on the battlefield, then make a casting roll of 2D6: 1 **Burning Sigil of Tzeentch**1 **Tome of Eyes**1 **Daemonic Simulacrum**",
+          "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Daemonic Simulacrum**, it must also be set up more than 9\" away from all enemy units."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Skilled Summoner",
+          "declare": "Pick the **Magister** in this Regiment of Renown to cast this spell, pick 1 of the MANIFESTATIONS from the list below that is not on the battlefield, then make a casting roll of 2D6: 1 **Burning Sigil of Tzeentch**1 **Tome of Eyes**1 **Daemonic Simulacrum**",
+          "effect": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished. Then, set up the MANIFESTATION you picked within 1\" of the caster and visible to them. If that MANIFESTATION is a **Daemonic Simulacrum**, it must also be set up more than 9\" away from all enemy units."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Flickering Wyrdflame",
+          "declare": "Pick an enemy unit that had any damage points inflicted on it this turn by WYRDFLAME SPELL abilities or attacks made with weapons that have the WYRDFLAME weapon ability to be the target.",
+          "effect": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll."
+        },
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Bolt of Tzeentch",
+          "declare": "Pick the **Magister** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Inflict D3 mortal damage on the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Bolt of Tzeentch",
+          "declare": "Pick the **Magister** in this Regiment of Renown to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Inflict D3 mortal damage on the target."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-coven-of-thryx.webp"
+    },
+    {
+      "id": "the-curse-steel-battery",
+      "name": "The Curse-Steel Battery",
+      "points": 380,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Reinforce Daemonsteel",
+          "declare": "Pick the **Daemonsmith** in this Regiment of Renown to cast this spell, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, ignore the first damage point allocated to each friendly HELSMITHS OF HASHUT unit in each phase while they are wholly within 12\" of the caster."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Reinforce Daemonsteel",
+          "declare": "Pick the **Daemonsmith** in this Regiment of Renown to cast this spell, then make a casting roll of 2D6.",
+          "effect": "Until the start of your next turn, ignore the first damage point allocated to each friendly HELSMITHS OF HASHUT unit in each phase while they are wholly within 12\" of the caster."
+        },
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Display of Total Power",
+          "declare": "If neither WAR MACHINE unit in this Regiment of Renown used any SHOOT abilities this turn, pick an enemy unit to be the target.",
+          "effect": "For the rest of the turn: While that enemy unit is on the battlefield, the WAR MACHINE units in this Regiment of Renown can only pick that enemy unit to be the target of their shooting attacks.Each of those WAR MACHINE units counts as if it had 3 **daemonic power points**. The first time you use this ability, you can use it without any command points being spent."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-curse-steel-battery.jpg"
+    },
+    {
+      "id": "the-exiled-one",
+      "name": "The Exiled One",
+      "points": 390,
+      "abilities": [
+        {
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Hatred for All",
+          "declare": "You must use this ability if this unit is not in combat and there are any other visible friendly units within this unit’s combat range. You must pick 1 of those friendly units to be the target.",
+          "effect": "Resolve combat attacks for this unit against the target."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-exiled-one.jpg"
+    },
+    {
+      "id": "the-pustules",
+      "name": "The Pustules",
+      "points": 200,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Blighted Growth",
+          "effect": "Set up this Regiment of Renown’s **Feculent Gnarlmaw** wholly within friendly territory and more than 3\" from all objectives and other terrain features. After you have done so, it has been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Blighted Growth",
+          "effect": "Set up this Regiment of Renown’s **Feculent Gnarlmaw** wholly within friendly territory and more than 3\" from all objectives and other terrain features. After you have done so, it has been deployed."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Multitudinous Diseases",
+          "declare": "If this Regiment of Renown’s Plaguebearer’s unit is wholly within 12\" of this Regiment of Renown’s **Feculent Gnarlmaw**, pick that Plaguebearers unit to be the target.",
+          "effect": "**Heal (1)** the target. If the target is contesting an objective, you can also return 1 slain model to the target unit."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-pustules.jpg"
+    },
+    {
+      "id": "the-red-revelation",
+      "name": "The Red Revelation",
+      "points": 380,
+      "abilities": [
+        {
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "abilityName": "Frenzied Violence",
+          "declare": "Pick the **Slaughterpriest** in this Regiment of Renown to chant this prayer, pick a visible unit in this Regiment of Renown wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+          "effect": "Until the start of your next turn, the target unit has WARD (5+) while every model in that unit is wholly within the combat range of an enemy unit. If the chanting roll was 10+, you can pick another eligible unit to be a second target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Frenzied Violence",
+          "declare": "Pick the **Slaughterpriest** in this Regiment of Renown to chant this prayer, pick a visible unit in this Regiment of Renown wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+          "effect": "Until the start of your next turn, the target unit has WARD (5+) while every model in that unit is wholly within the combat range of an enemy unit. If the chanting roll was 10+, you can pick another eligible unit to be a second target."
+        },
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Glimpse the God",
+          "declare": "Pick each unit in this Regiment of Renown that used a FIGHT ability this turn to be a target.",
+          "effect": "If any damage points were allocated to an enemy unit by the target’s combat attacks this turn, that enemy unit was destroyed this turn, and no damage points were allocated to that enemy unit this turn by combat attacks made by a friendly unit that is not in this Regiment of Renown, for the rest of the battle, add 2 to the Attacks characteristic of the target’s **Blood-hungry** weapons."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/the-red-revelation.jpg"
+    },
+    {
+      "id": "nurgles-gift",
+      "name": "Nurgle’s Gift",
+      "points": 180,
+      "abilities": [
+        {
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "abilityName": "Incubation Period",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
+          "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Incubation Period",
+          "declare": "This ability must be used to deploy this Regiment of Renown.",
+          "effect": "Set up the units in this Regiment of Renown in reserve **festering within**. They have now been deployed."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Bursting with Life",
+          "effect": "If a friendly non-NURGLE’S GIFT unit would be destroyed, before the last model is removed from play, roll a dice. Add 1 to the roll for each other friendly non-NURGLE’S GIFT unit that has been destroyed this battle. On a 5+, pick a friendly unit that is festering within and set it up wholly within 6\" of that model. It can be set up in combat."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/nurgles-gift.jpg"
+    },
+    {
+      "id": "snerks-trogg-fer-hire",
+      "name": "Snerk’s Trogg-Fer-Hire",
+      "points": 220,
+      "abilities": [
+        {
+          "header": "Your Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "Go Dat Way!",
+          "declare": "Pick the **Dankhold Troggoth** in this Regiment of Renown to be the target if it is within 12\" of the **Loonboss** in this Regiment of Renown.",
+          "effect": "For the rest of the turn, the target can still use CHARGE abilities even if it used a RETREAT ability in the same turn."
+        },
+        {
+          "header": "Passive",
+          "phaseColor": "navy",
+          "abilityName": "Taktikal Cowering",
+          "effect": "While the **Loonboss** in this Regiment of Renown is within the combat range of the **Dankhold Troggoth** in this Regiment of Renown: That **Loonboss** has WARD (4+).Each time you make a successful ward roll for that **Loonboss**, allocate 1 damage point to that **Dankhold Troggoth** after the damage sequence for that **Loonboss** has been resolved (ward rolls cannot be made for those damage points)."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/snerks-trogg-fer-hire.jpg"
+    },
+    {
+      "id": "stumblefoot-gargant",
+      "name": "Stumblefoot Gargant",
+      "points": 140,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), Your Shooting Phase",
+          "phaseColor": "blue",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Projectile Vomit",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn. Then, pick a point on the battlefield within 6\" of this unit and pick all other units (friendly and enemy) within 3\" of that point to be the targets.",
+          "effect": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on that target equal to the roll."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Combat Phase",
+          "phaseColor": "red",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "Bellowing Mockery",
+          "declare": "Pick this unit to use this ability if it has not used a RAMPAGE ability this turn, then pick an enemy unit within this unit’s combat range to be the target.",
+          "effect": "Roll a dice. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn."
+        },
+        {
+          "header": "Once Per Turn (Army), Any Charge Phase",
+          "phaseColor": "orange",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        },
+        {
+          "header": "KEYWORDS",
+          "phaseColor": "navy",
+          "abilityName": "What’re You Lookin’ At?",
+          "declare": "Pick this unit to use this ability if it charged this turn and has not used a RAMPAGE ability this turn. Then, pick an enemy unit within 9\" of this unit to be the target.",
+          "effect": "Roll 2D6. This unit can move a number of inches equal to the roll. It can pass through enemy models and must end that move in combat with the target."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/stumblefoot-gargant.jpg"
+    },
+    {
+      "id": "hargaxs-pit-beasts",
+      "name": "Hargax’s Pit-Beasts",
+      "points": 390,
+      "abilities": [
+        {
+          "header": "Reaction: You declared a FIGHT ability for a unit in this Regiment of Renown",
+          "phaseColor": "navy",
+          "abilityName": "Bestial Domination Used By: the Unit Using That Fight Ability.",
+          "effect": "Pick a unit in this Regiment of Renown that has not used a FIGHT ability this turn to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/hargaxs-pit-beasts.jpg"
+    },
+    {
+      "id": "brands-oathbound",
+      "name": "Brand’s Oathbound",
+      "points": 200,
+      "abilities": [
+        {
+          "header": "Once Per Turn (Army), End of Any Turn",
+          "phaseColor": "purple",
+          "abilityName": "Favour of the Gods",
+          "effect": "If any enemy HEROES were slain this turn by the **Gunnar Brand** in this Regiment of Renown: **Heal (5)** each unit in this Regiment of Renown.Add 1 to the Attacks characteristic of melee weapons used by units in this Regiment of Renown for the rest of the battle."
+        }
+      ],
+      "keywords": [],
+      "art": "/heroes/brands-oathbound.jpg"
+    }
+  ],
+  "battleTraits": [
+    {
+      "name": "The Lurking Vermintide Declare",
+      "header": "Deployment Phase",
+      "phaseColor": "green",
+      "effect": "Set up that unit in reserve **in the tunnels below**. It has now been deployed."
+    },
+    {
+      "name": "Always Three Clawsteps Ahead Declare",
+      "header": "Once Per Turn (Army), Enemy Hero Phase",
+      "phaseColor": "amber",
+      "effect": "That unit can use the ’Normal Move’ ability as if it were your movement phase."
+    },
+    {
+      "name": "Too Quick to Hit-Hit Effect",
+      "header": "Passive",
+      "phaseColor": "navy",
+      "effect": "No mortal damage is inflicted on friendly SKAVEN INFANTRY and CAVALRY units by RETREAT abilities."
+    },
+    {
+      "name": "Splinters of the Vermindoom Declare",
+      "header": "Once Per Battle Round (Army), Start of Battle Round",
+      "phaseColor": "navy",
+      "effect": "Set up a **Gnawhole** on the battlefield more than 9\" from all enemy units, more than 3\" from all objectives and more than 1\" from all other terrain features."
+    },
+    {
+      "name": "Gnawhole Ambush Declare",
+      "header": "Your Movement Phase",
+      "phaseColor": "gray",
+      "effect": "Set up that unit wholly within 6\" of a friendly **Gnawhole** and more than 9\" from all enemy units."
+    }
+  ],
+  "heroicTraits": [
+    {
+      "name": "Devious Machinations",
+      "items": [
+        {
+          "name": "Scurry Away Effect",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "If this unit is in combat, roll a dice. On a 3+, this unit can immediately use the ‘Retreat’ ability as if it were your movement phase."
+        },
+        {
+          "name": "Short-Tempered Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "Add 1 to run rolls and charge rolls for friendly SKAVEN units while they are wholly within 13\" of this unit."
+        },
+        {
+          "name": "Skilled Manipulator Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "While this unit is within the combat range of a friendly non-HERO SKAVEN INFANTRY unit: This unit has WARD (4+).Each time you make a successful ward roll for this unit, allocate 1 damage point to a friendly non-HERO SKAVEN INFANTRY unit within this unit’s combat range after the damage sequence for this unit has been resolved (ward rolls cannot be made for those damage points)."
+        }
+      ]
+    },
+    {
+      "name": "Ruinous Realm-Gnawers",
+      "items": [
+        {
+          "name": "Devious Underling Declare",
+          "header": "Deployment Phase",
+          "phaseColor": "green",
+          "effect": "For the rest of the battle: While the target has not been slain, friendly SKAVEN INFANTRY units have WARD (6+) while they are wholly within 13\" of this unit.Once the target has been slain, add 2 to charge rolls for friendly SKAVEN INFANTRY units while they are wholly within 13\" of this unit."
+        },
+        {
+          "name": "Fleshmeddler Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Pick 1 of the target’s melee weapons. Add 1 to the Rend characteristic of that weapon for the rest of the turn."
+        },
+        {
+          "name": "Pit Tinkerer Effect",
+          "header": "Passive",
+          "phaseColor": "navy",
+          "effect": "You can re-roll the random characteristic rolls for the Move characteristic of friendly SKRYRE WAR MACHINES while they are wholly within 13\" of this unit. In addition, each time a friendly SKRYRE WAR MACHINE wholly within 18\" of this unit uses the ‘Rolling Doom’ or ‘Whirling Doom’ ability, add 1 to the amount of mortal damage inflicted, if any."
+        }
+      ]
+    }
+  ],
+  "artefactsOfPower": [
+    {
+      "name": "Relics of Ruin",
+      "items": [
+        {
+          "name": "Foulhide Effect",
+          "header": "End of Any Turn",
+          "phaseColor": "purple",
+          "effect": "****Heal (D3)**** this unit."
+        },
+        {
+          "name": "Warpstone Charm Declare",
+          "header": "Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Roll a dice. On a 3+, subtract 1 from save rolls for the target for the rest of the turn."
+        },
+        {
+          "name": "Skavenbrew Declare",
+          "header": "Once Per Battle, Any Combat Phase",
+          "phaseColor": "red",
+          "effect": "Inflict D3 mortal damage on the target. Then, add 1 to the Attacks characteristic of the target’s melee weapons for the rest of the turn."
+        }
+      ]
+    }
+  ],
+  "spellLore": [
+    {
+      "name": "Lore of Ruin",
+      "points": 0,
+      "items": [
+        {
+          "name": "Skitterleap",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "Vanishing in a puff of foul-smelling smoke, the verminkin reappear elsewhere on the battlefield an eye-blink later.",
+          "declare": "Pick a friendly SKAVEN WIZARD to cast this spell, pick a visible friendly SKAVEN HERO wholly within 13\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Remove the target from the battlefield and set it up again on the battlefield more than 9\" from all enemy units.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Wither",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "The spellcaster hurls a glowing green globe of magical energy at the foe. Anyone touched by the globe starts to shrivel and wither away.",
+          "declare": "Pick a friendly SKAVEN WIZARD to cast this spell, pick a visible enemy unit within 13\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "Inflict D3 mortal damage on the target.",
+          "spellPoints": 6
+        },
+        {
+          "name": "Warpgale",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "flavor": "Screeching in an unholy tongue, the caster parts the veil of reality and draws a ravening gale of unnatural energies forth.",
+          "declare": "Pick a friendly SKAVEN WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+          "effect": "The target has STRIKE-LAST for the rest of the turn.",
+          "spellPoints": 6
+        }
+      ]
+    }
+  ],
+  "prayerLore": [
+    {
+      "name": "Noxious Prayers",
+      "points": 0,
+      "items": [
+        {
+          "name": "Filth-Crust Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Add 1 to wound rolls for the target’s combat attacks until the start of your next turn. In addition, if the chanting roll was 8+, the target’s melee weapons have Crit (Mortal) until the start of your next turn."
+        },
+        {
+          "name": "Bile-Torrent Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Roll a number of dice equal to the number of models in the target unit. For each 5+, inflict 1 mortal damage on the target. If the chanting roll was 8+, inflict 1 mortal damage on the target for each 4+ instead."
+        },
+        {
+          "name": "Rabid-Tough Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Subtract 1 from wound rolls for attacks that target that unit until the start of your next turn. In addition, if the chanting roll was 8+, add 1 to save rolls for the target until the start of your next turn."
+        }
+      ]
+    }
+  ],
+  "manifestationLore": [
+    {
+      "name": "Manifestations of Doom",
+      "points": 0,
+      "items": [
+        {
+          "name": "Summon Warp Lightning Vortex Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up the first part of the **Warp Lightning Vortex** within 18\" of the caster and visible to them, then set up the second and third parts exactly 7\" from the first part and exactly 7\" from each other so that they form a triangle.",
+          "spellPoints": 7
+        },
+        {
+          "name": "Summon Vermintide Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Vermintide** wholly within 13\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "spellPoints": 7
+        },
+        {
+          "name": "Summon Bell of Doom Declare",
+          "header": "Your Hero Phase",
+          "phaseColor": "amber",
+          "effect": "Set up a **Bell of Doom** wholly within 13\" of the caster, visible to them and more than 9\" from all enemy units.",
+          "spellPoints": 7
+        }
+      ]
+    }
+  ]
+}

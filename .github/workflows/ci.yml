@@ -1,0 +1,117 @@
+name: CI & Deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  ci:
+    name: Lint, build & backend smoke test
+    runs-on: ubuntu-latest
+
+    # MongoDB efímero para el smoke test del backend. El job espera a que esté
+    # "healthy" antes de correr los steps.
+    services:
+      mongo:
+        image: mongo:7
+        ports:
+          - 27017:27017
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.runCommand({ ping: 1 }).ok'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      # `npm run build` = `tsc -b && vite build` → typecheck + build del frontend.
+      - name: Typecheck & build
+        run: npm run build
+
+      - name: Backend smoke test
+        env:
+          MONGODB_URI: mongodb://localhost:27017/BattleLists_ci
+          JWT_SECRET: ci-test-secret-not-for-production
+          PORT: '3001'
+        run: |
+          set -euo pipefail
+          node server/index.js &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID 2>/dev/null || true" EXIT
+
+          # Esperar a que la API levante.
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:3001/api/health >/dev/null; then break; fi
+            sleep 1
+          done
+
+          BASE=http://localhost:3001/api
+
+          # register -> devuelve token
+          TOKEN=$(curl -sf -X POST "$BASE/auth/register" \
+            -H 'Content-Type: application/json' \
+            -d '{"username":"ci_user","password":"ci_password"}' \
+            | node -pe 'JSON.parse(require("fs").readFileSync(0,"utf8")).token')
+          test -n "$TOKEN"
+
+          # me -> el usuario creado
+          curl -sf "$BASE/auth/me" -H "Authorization: Bearer $TOKEN" | grep -q '"username":"ci_user"'
+
+          # login -> ok
+          curl -sf -X POST "$BASE/auth/login" \
+            -H 'Content-Type: application/json' \
+            -d '{"username":"ci_user","password":"ci_password"}' | grep -q '"token"'
+
+          # guardar y leer estado
+          curl -sf -X PUT "$BASE/state" -H "Authorization: Bearer $TOKEN" \
+            -H 'Content-Type: application/json' \
+            -d '{"lists":[{"id":1,"name":"CI","faction":"Skaven","pointsCap":2000,"createdAt":1}],"units":[]}' \
+            | grep -q '"ok":true'
+          curl -sf "$BASE/state" -H "Authorization: Bearer $TOKEN" | grep -q '"name":"CI"'
+
+          # sin token -> 401
+          test "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/state")" = "401"
+
+          echo "Backend smoke test OK"
+
+  deploy:
+    name: Deploy to Vercel (production)
+    needs: ci
+    # Solo en push a main (no en PRs).
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Vercel CLI
+        run: npm install --global vercel@latest
+
+      - name: Pull Vercel project settings
+        run: vercel pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: Build with Vercel
+        run: vercel build --prod --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: Deploy to Vercel
+        run: vercel deploy --prebuilt --prod --token=${{ secrets.VERCEL_TOKEN }}
