@@ -218,6 +218,33 @@ export const FACTION_COLORS: Record<string, [number, number, number]> = {
   kruleboyz: [90, 30, 22],
   om: [25, 30, 25],
   sob: [40, 15, 35],
+  // Warhammer 40k: grandes bandos e ids de facción de Wahapedia (en mayúsculas, no
+  // chocan con los de Sigmar).
+  imperium: [42, 50, 30],
+  xenos: [160, 35, 22],
+  SM: [215, 55, 30],
+  AM: [95, 20, 26],
+  AC: [45, 60, 34],
+  AS: [0, 45, 24],
+  AdM: [5, 55, 28],
+  GK: [210, 12, 40],
+  AoI: [30, 15, 26],
+  QI: [35, 45, 28],
+  CSM: [0, 50, 20],
+  DG: [75, 30, 24],
+  TS: [200, 55, 30],
+  WE: [355, 65, 28],
+  EC: [300, 45, 30],
+  CD: [350, 40, 20],
+  QT: [15, 40, 18],
+  AE: [190, 40, 28],
+  DRU: [280, 30, 18],
+  GC: [270, 30, 26],
+  LoV: [25, 45, 30],
+  NEC: [140, 45, 22],
+  ORK: [100, 45, 22],
+  TAU: [35, 35, 34],
+  TYR: [290, 35, 24],
 }
 
 // ---------- helpers ----------

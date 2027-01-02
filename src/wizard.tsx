@@ -11,7 +11,7 @@ import {
   type Faction,
   type FormationAbility,
 } from './data'
-import type { NewListInput } from './db'
+import type { GameSystem, NewListInput } from './db'
 
 type Step = 'faction' | 'battlepack' | 'points' | 'formation' | 'review'
 
@@ -104,11 +104,79 @@ export function Wizard({
   )
 }
 
-function WizardShell({ children }: { children: React.ReactNode }) {
+// Primer paso al tocar +: elegir juego. Después sigue el wizard de ese juego.
+export function GameStep({
+  onBack,
+  onPick,
+}: {
+  onBack: () => void
+  onPick: (game: GameSystem) => void
+}) {
+  return (
+    <WizardShell>
+      <WizardHeader title="CHOOSE GAME" onBack={onBack} />
+      <main className="flex-1 px-4 py-5 space-y-4">
+        <GameCard
+          title="AGE OF SIGMAR"
+          subtitle="4ª edición"
+          colorId="order"
+          onClick={() => onPick('aos')}
+        />
+        <GameCard
+          title="WARHAMMER 40,000"
+          subtitle="10ª edición · powered by Wahapedia"
+          colorId="imperium"
+          onClick={() => onPick('40k')}
+        />
+      </main>
+    </WizardShell>
+  )
+}
+
+function GameCard({
+  title,
+  subtitle,
+  colorId,
+  onClick,
+}: {
+  title: string
+  subtitle: string
+  colorId: string
+  onClick: () => void
+}) {
+  const [h, s, l] = factionColor(colorId)
+  const dark = `hsl(${h}, ${Math.max(s - 10, 10)}%, ${Math.max(l - 14, 6)}%)`
+  const mid = `hsl(${h}, ${s}%, ${l}%)`
+  const hi = `hsl(${h}, ${Math.min(s + 10, 65)}%, ${Math.min(l + 12, 50)}%)`
+  return (
+    <button
+      onClick={onClick}
+      className="relative w-full overflow-hidden rounded-xl ring-1 ring-white/5 active:scale-[0.99] transition shadow-lg min-h-[140px]"
+      style={{ background: '#0e0e10' }}
+    >
+      <div
+        className="absolute inset-0 opacity-40 pointer-events-none"
+        style={{ backgroundImage: GRUNGE_NOISE, backgroundSize: '200px 200px' }}
+        aria-hidden
+      />
+      <div
+        className="absolute inset-y-0 right-0 w-[60%]"
+        style={{ clipPath: TORN_CLIP, background: `linear-gradient(115deg, ${dark} 0%, ${mid} 65%, ${hi} 100%)` }}
+        aria-hidden
+      />
+      <div className="relative px-5 py-6 flex flex-col justify-center gap-1 text-left min-h-[140px]">
+        <h3 className="text-white font-serif font-extrabold text-2xl tracking-wide drop-shadow">{title}</h3>
+        <p className="text-sm text-slate-300">{subtitle}</p>
+      </div>
+    </button>
+  )
+}
+
+export function WizardShell({ children }: { children: React.ReactNode }) {
   return <div className="relative flex-1 flex flex-col">{children}</div>
 }
 
-function WizardHeader({ title, onBack }: { title: string; onBack: () => void }) {
+export function WizardHeader({ title, onBack }: { title: string; onBack: () => void }) {
   return (
     <header className="sticky top-0 z-20 bg-gradient-to-b from-red-900 to-red-950 px-2 pt-3 pb-4 shadow-md flex items-center">
       <button
@@ -283,7 +351,7 @@ const TORN_CLIP =
 const GRUNGE_NOISE =
   "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.55 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>\")"
 
-function FactionRow({
+export function FactionRow({
   title,
   colorId,
   art,
@@ -519,7 +587,7 @@ function ReviewStep({
   )
 }
 
-function FactionReviewCard({
+export function FactionReviewCard({
   faction,
   art,
   colorId,
@@ -578,7 +646,7 @@ function FactionReviewCard({
   )
 }
 
-function SummaryTile({ label }: { label: string }) {
+export function SummaryTile({ label }: { label: string }) {
   return (
     <div className="bg-white text-slate-900 rounded-lg px-4 py-3.5 font-bold shadow-md">
       {label}

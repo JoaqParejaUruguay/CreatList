@@ -13,7 +13,9 @@
     "generate-pwa-assets": "node scripts/generate-pwa-assets.mjs",
     "fetch-images": "tsx scripts/fetch-hero-images.ts",
     "parse-warscrolls": "tsx scripts/parse-warscrolls.ts",
-    "extract-factions": "tsx scripts/extract-factions.ts"
+    "extract-factions": "tsx scripts/extract-factions.ts",
+    "fetch-wahapedia": "tsx scripts/fetch-wahapedia.ts",
+    "build-wh40k-data": "tsx scripts/build-wh40k-app-data.ts"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",
@@ -30,7 +32,6 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@tailwindcss/vite": "^4.3.0",
-    "@types/cheerio": "^0.22.35",
     "@types/node": "^24.12.4",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",

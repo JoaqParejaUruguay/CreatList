@@ -122,18 +122,6 @@ function optionAccepts(
   })
 }
 
-/** ¿El líder permite agregar al menos un héroe adicional al regimiento? */
-export function leaderAllowsExtraHero(leader: Hero, roster: Hero[]): boolean {
-  const vocab = keywordVocab(roster)
-  return (leader.regimentOptions ?? []).some((raw) => {
-    const opt = parseRegimentOption(raw)
-    return opt.target.split(/\s+or\s+/i).some((alt) => {
-      const t = classifyTarget(alt.trim(), roster, vocab)
-      return t.kind === 'heroName' || t.kind === 'role'
-    })
-  })
-}
-
 /**
  * Candidatos elegibles para agregar a un regimiento.
  * - Sin líder todavía: solo héroes (el primero es el líder).

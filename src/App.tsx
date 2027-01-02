@@ -1,7 +1,10 @@
 import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { db, type ArmyList, type ListUnit } from './db'
-import { Wizard, PHASE_BG, renderInlineMd } from './wizard'
+import { db, type ArmyList, type GameSystem, type ListUnit, type NewListInput } from './db'
+import { GameStep, Wizard, PHASE_BG, renderInlineMd } from './wizard'
+import { Wizard40k } from './wh40k/Wizard40k'
+import { ListEditor40k } from './wh40k/ListEditor40k'
+import { wh40kFactionId } from './wh40k/data'
 import {
   factionColor,
   findFactionByName,
@@ -46,7 +49,8 @@ function findRegimentLeader(
 export default function App() {
   const [tab, setTab] = useState<Tab>('forge')
   const [selectedId, setSelectedId] = useState<number | null>(null)
-  const [creating, setCreating] = useState(false)
+  // null = no se está creando; 'choose' = eligiendo juego; si no, el wizard de ese juego.
+  const [creating, setCreating] = useState<null | 'choose' | GameSystem>(null)
 
   const lists = useLiveQuery(
     () => db.lists.orderBy('createdAt').reverse().toArray(),
@@ -64,6 +68,12 @@ export default function App() {
 
   const selected = lists?.find((l) => l.id === selectedId) ?? null
 
+  async function createList(input: NewListInput) {
+    const id = await db.lists.add({ ...input, createdAt: Date.now() } as never)
+    setCreating(null)
+    setSelectedId(id as number)
+  }
+
   return (
     <div className="relative min-h-screen flex flex-col bg-slate-900 text-slate-100 w-full sm:mx-auto sm:max-w-md shadow-2xl">
       <div
@@ -76,23 +86,30 @@ export default function App() {
         aria-hidden
       />
       <div className="relative flex-1 flex flex-col">
-      {creating ? (
+      {creating === 'choose' ? (
+        <GameStep onBack={() => setCreating(null)} onPick={setCreating} />
+      ) : creating === 'aos' ? (
         <Wizard
-          onCancel={() => setCreating(false)}
+          onCancel={() => setCreating('choose')}
           existingNames={lists?.map((l) => l.name) ?? []}
-          onCreate={async (input) => {
-            const id = await db.lists.add({
-              ...input,
-              createdAt: Date.now(),
-            } as never)
-            setCreating(false)
-            setSelectedId(id as number)
-          }}
+          onCreate={createList}
+        />
+      ) : creating === '40k' ? (
+        <Wizard40k
+          onBack={() => setCreating('choose')}
+          existingNames={lists?.map((l) => l.name) ?? []}
+          onCreate={createList}
         />
       ) : (
         <>
           <div className="relative flex-1 flex flex-col">
-            {selected ? (
+            {selected?.game === '40k' ? (
+              <ListEditor40k
+                list={selected}
+                total={totalByList.get(selected.id) ?? 0}
+                onBack={() => setSelectedId(null)}
+              />
+            ) : selected ? (
               <ListEditor
                 list={selected}
                 total={totalByList.get(selected.id) ?? 0}
@@ -115,7 +132,7 @@ export default function App() {
 
                 {tab === 'forge' && (
                   <button
-                    onClick={() => setCreating(true)}
+                    onClick={() => setCreating('choose')}
                     aria-label="Crear lista"
                     className="fixed bottom-[calc(5rem+env(safe-area-inset-bottom))] right-4 z-30 w-14 h-14 rounded-full bg-slate-200 text-slate-900 shadow-xl flex items-center justify-center text-3xl font-light hover:bg-white transition active:scale-95 sm:right-[calc(50%-220px)]"
                   >
@@ -201,7 +218,8 @@ function ListCard({
   const over = total > list.pointsCap
   const factionData = findFactionByName(list.faction)
   const art = factionData?.art
-  const [h, s, l] = factionColor(factionData?.id ?? '')
+  const is40k = list.game === '40k'
+  const [h, s, l] = factionColor(factionData?.id ?? (is40k ? wh40kFactionId(list.wh40kFaction) : ''))
   const initials = (list.faction || '?').slice(0, 2).toUpperCase()
 
   async function onDelete() {
@@ -290,14 +308,20 @@ function ListCard({
           <div>
             <h2 className="text-xl font-bold text-white tracking-wide">{list.name}</h2>
             <p className="text-sm text-slate-300 leading-tight mt-0.5">{list.faction}</p>
+            {list.detachment && (
+              <p className="text-sm text-slate-300 leading-tight">{list.detachment}</p>
+            )}
             {list.formation && (
               <p className="text-sm text-slate-300 leading-tight">{list.formation}</p>
             )}
           </div>
-          <div className="mt-3">
+          <div className="mt-3 flex items-center gap-2">
             <span className="inline-flex items-baseline gap-1 px-3 py-1 rounded-md bg-slate-100 text-slate-900">
               <strong className="text-base">{list.pointsCap}</strong>
               <span className="text-xs text-slate-600">points</span>
+            </span>
+            <span className="text-[10px] font-bold tracking-wider px-2 py-1 rounded bg-red-800 text-white">
+              {is40k ? '40K' : 'AOS'}
             </span>
           </div>
         </div>

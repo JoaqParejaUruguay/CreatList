@@ -10,6 +10,8 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+# Service worker que genera vite-plugin-pwa en modo dev
+dev-dist
 *.local
 
 # Variables de entorno del backend (credenciales de Mongo, secreto JWT)
@@ -28,3 +30,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# CSV descargados de Wahapedia por scripts/fetch-wahapedia.ts (se regeneran con --refresh)
+.cache
+# Salida completa de scripts/fetch-wahapedia.ts (se regenera; la app usa src/wh40k/)
+data/wh40k

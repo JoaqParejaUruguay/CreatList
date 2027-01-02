@@ -109,6 +109,38 @@ string en `MONGODB_URI`. Acordate de permitir el acceso desde Vercel en Atlas
 
 ---
 
+## Datos de Warhammer 40k (Wahapedia)
+
+`scripts/fetch-wahapedia.ts` descarga los datos de **40k 10ª edición** desde la
+[exportación oficial de Wahapedia](https://wahapedia.ru/wh40k10ed/the-rules/data-export/)
+y genera un JSON por facción en `data/wh40k/`. Por defecto: **Space Marines sin suplementos**.
+
+```bash
+npm run fetch-wahapedia
+```
+
+| Opción                   | Qué hace                                                        |
+| ------------------------ | --------------------------------------------------------------- |
+| `--faction=necrons`      | Otra facción (el slug de su URL en Wahapedia)                    |
+| `--include-supplements`  | Incluye unidades de suplementos (Blood Angels, Dark Angels, …)   |
+| `--refresh`              | Vuelve a descargar los CSV en vez de usar `.cache/`              |
+| `--mongo`                | Además guarda en MongoDB (`wh40k_units` y `wh40k_factions`), usando `MONGODB_URI` del `.env` |
+
+Ejemplo: `npm run fetch-wahapedia -- --faction=necrons --mongo`
+
+Por unidad trae perfiles, armas, opciones de equipo, habilidades, keywords, composición,
+puntos y a quién puede liderar; además destacamentos (reglas, potenciadores,
+estratagemas) y reglas de facción. Los textos de reglas vienen en HTML.
+
+**Limitación:** la exportación no indica de qué suplemento es cada destacamento, así que
+sin `--include-supplements` los destacamentos y estratagemas de suplementos pueden
+aparecer igual.
+
+Datos de Wahapedia: si publicás algo hecho con ellos, Wahapedia pide mencionarlos:
+**"powered by Wahapedia"**.
+
+---
+
 <details>
 <summary>Notas del template de Vite / ESLint type-aware</summary>
 

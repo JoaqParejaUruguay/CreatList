@@ -1,8 +1,15 @@
 import Dexie, { type EntityTable } from 'dexie'
 
+export type GameSystem = 'aos' | '40k'
+
 export interface ArmyList {
   id: number
   name: string
+  // Sin valor = Age of Sigmar (las listas anteriores a 40k no lo tienen).
+  game?: GameSystem
+  // 40k: slug de la facción (src/wh40k/factions/<slug>.json) y destacamento elegido.
+  wh40kFaction?: string
+  detachment?: string
   battlepack?: string
   faction: string
   formation?: string
@@ -16,7 +23,10 @@ export interface ArmyList {
 
 export interface NewListInput {
   name: string
-  battlepack: string
+  game?: GameSystem
+  wh40kFaction?: string
+  detachment?: string
+  battlepack?: string
   faction: string
   formation?: string
   battleFormation?: string
@@ -37,6 +47,11 @@ export interface ListUnit {
   // no requieren bump de versión de Dexie.
   artefact?: string
   heroicTrait?: string
+  // 40k: ficha de Wahapedia, tamaño elegido (ej. "10 models") y potenciador.
+  // `points` ya incluye el costo del potenciador.
+  wh40kUnitId?: string
+  sizeLabel?: string
+  enhancement?: string
 }
 
 export const db = new Dexie('BattleLists') as Dexie & {

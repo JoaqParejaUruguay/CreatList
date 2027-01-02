@@ -27,11 +27,6 @@ interface BattleTacticsFile {
 const file = data as BattleTacticsFile
 
 export const BATTLE_TACTICS: TacticCard[] = file.cards
-export const BATTLE_TACTICS_SOURCE = file.source
-
-export function tacticById(id: string): TacticCard | undefined {
-  return BATTLE_TACTICS.find((c) => c.id === id)
-}
 
 // Battle size (AFFRAY/STRIKE/DOMINATION) is selected by points cap.
 // In the GHB 2025-26, the brackets are: AFFRAY ≤ 1000, STRIKE = 2000, DOMINATION ≥ 3000.
