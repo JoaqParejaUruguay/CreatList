@@ -1,8 +1,18 @@
 # BattleLists
 
-PWA para armar listas de ejército de **Warhammer Age of Sigmar 4e**. Frontend en
+PWA para armar listas de ejército de **Warhammer Age of Sigmar 4e** y
+**Warhammer 40,000 11ª edición** (por ahora Space Marines). Frontend en
 Vite + React + TypeScript (Tailwind v4, instalable/offline vía `vite-plugin-pwa`) con
 login y sincronización de listas por usuario contra un backend Express + MongoDB.
+
+Al crear una lista se elige el juego:
+
+- **Age of Sigmar**: wizard de facción, formación, regimientos, tácticas y manifestaciones.
+- **Warhammer 40k**: wizard de facción (agrupada en Imperio / Caos / Xenos) y
+  destacamentos. Una lista suma destacamentos hasta **3 DP**, con contador en el
+  selector y "Editar destacamentos" desde la lista; los potenciadores salen de todos los
+  destacamentos elegidos, y la app avisa si se pasa de 3 DP o si un potenciador no
+  corresponde. La **Force Disposition** se muestra como etiquetas.
 
 ## Arquitectura
 
@@ -13,7 +23,11 @@ login y sincronización de listas por usuario contra un backend Express + MongoD
   y estado por usuario en MongoDB. Reutilizable en dos modos:
   - **Local**: `server/index.js` hace `app.listen()` (dev contra Mongo en Docker).
   - **Serverless (Vercel)**: `api/index.js` exporta la app como Vercel Function.
-- La conexión a Mongo es lazy y se cachea para reusarse entre invocaciones serverless.
+- La conexión a Mongo es lazy y se cachea para reusarse entre invocaciones serverless;
+  si falla, el siguiente request reintenta en vez de quedarse con la promesa rechazada.
+- Health checks: `GET /api/health` (la API responde) y `GET /api/health/db`
+  (**temporal**, para diagnosticar producción: indica si `MONGODB_URI`/`JWT_SECRET`
+  existen y hace un ping a Mongo, sin exponer credenciales).
 
 ## Desarrollo local
 
@@ -77,6 +91,14 @@ El workflow `.github/workflows/ci.yml` corre en push y PR a `main`:
    MongoDB efímero como service container, arranca el server y prueba register/login/state).
 2. **`deploy`**: solo en push a `main`, despliega a Vercel con la CLI
    (`vercel pull` → `vercel build --prod` → `vercel deploy --prebuilt --prod`).
+
+### Deploy manual
+
+Sin pasar por GitHub Actions, con el proyecto ya linkeado (`.vercel/project.json`):
+
+```bash
+npx vercel --prod
+```
 
 ### Secrets de GitHub (Settings → Secrets and variables → Actions)
 
