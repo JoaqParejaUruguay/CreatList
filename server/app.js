@@ -38,6 +38,11 @@ async function getDb() {
       cache.db = db
       return db
     })
+    // Si la conexión falla no dejamos la promesa rechazada cacheada: el próximo
+    // request vuelve a intentar en vez de fallar para siempre en esa instancia.
+    cache.promise.catch(() => {
+      cache.promise = null
+    })
   }
   return cache.promise
 }
@@ -200,5 +205,22 @@ app.put('/api/state', requireAuth, async (req, res) => {
 })
 
 app.get('/api/health', (_req, res) => res.json({ ok: true }))
+
+// Diagnóstico TEMPORAL de la conexión a Mongo en producción. No expone secretos:
+// solo dice si las env vars existen y el tipo/mensaje del error (sin credenciales).
+app.get('/api/health/db', async (_req, res) => {
+  const env = {
+    MONGODB_URI: Boolean(process.env.MONGODB_URI),
+    JWT_SECRET: Boolean(process.env.JWT_SECRET),
+  }
+  try {
+    const db = await getDb()
+    await db.command({ ping: 1 })
+    return res.json({ ok: true, env, db: db.databaseName })
+  } catch (err) {
+    const message = String(err?.message ?? err).replace(/\/\/[^@/\s]*@/g, '//***@')
+    return res.status(500).json({ ok: false, env, error: { name: err?.name, message } })
+  }
+})
 
 export default app
