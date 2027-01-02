@@ -71,6 +71,9 @@ export interface Wh40kStratagem {
 
 export interface Wh40kDetachment {
   name: string
+  // 11ª edición: puntos de destacamento (DP). En datos de 10ª no viene.
+  dp?: number
+  forceDisposition?: string[]
   rules: Wh40kRule[]
   enhancements: Wh40kEnhancement[]
   stratagems: Wh40kStratagem[]
@@ -80,6 +83,7 @@ export interface Wh40kFaction {
   id: string
   slug: string
   name: string
+  edition?: number
   source: string
   abilities: Wh40kRule[]
   detachments: Wh40kDetachment[]
@@ -186,6 +190,25 @@ export function maxCopies(u: Wh40kUnit): number {
 export const canTakeEnhancement = (u: Wh40kUnit) => isCharacter(u) && !isEpicHero(u)
 
 export const MAX_ENHANCEMENTS = 3
+
+// 11ª edición: una lista suma destacamentos hasta 3 DP en total.
+export const MAX_DP = 3
+
+// Sin DP (datos de 10ª) un destacamento cuenta como los 3: se elige uno solo.
+export const detachmentDp = (d: Wh40kDetachment) => d.dp ?? MAX_DP
+
+export function totalDp(faction: Wh40kFaction, names: string[]): number {
+  return names.reduce((n, name) => {
+    const d = faction.detachments.find((x) => x.name === name)
+    return n + (d ? detachmentDp(d) : 0)
+  }, 0)
+}
+
+// Destacamentos de una lista. Las listas creadas antes de los DP guardaban uno solo
+// en `detachment`.
+export function listDetachments(list: { detachments?: string[]; detachment?: string }): string[] {
+  return list.detachments ?? (list.detachment ? [list.detachment] : [])
+}
 
 // Orden de las secciones de la lista.
 const ROLE_ORDER = ['Epic Hero', 'Characters', 'Battleline', 'Dedicated Transports', 'Other', 'Fortifications', 'Allied Units']

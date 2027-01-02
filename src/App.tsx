@@ -4,7 +4,7 @@ import { db, type ArmyList, type GameSystem, type ListUnit, type NewListInput } 
 import { GameStep, Wizard, PHASE_BG, renderInlineMd } from './wizard'
 import { Wizard40k } from './wh40k/Wizard40k'
 import { ListEditor40k } from './wh40k/ListEditor40k'
-import { wh40kFactionId } from './wh40k/data'
+import { listDetachments, wh40kFactionId } from './wh40k/data'
 import {
   factionColor,
   findFactionByName,
@@ -308,8 +308,8 @@ function ListCard({
           <div>
             <h2 className="text-xl font-bold text-white tracking-wide">{list.name}</h2>
             <p className="text-sm text-slate-300 leading-tight mt-0.5">{list.faction}</p>
-            {list.detachment && (
-              <p className="text-sm text-slate-300 leading-tight">{list.detachment}</p>
+            {is40k && listDetachments(list).length > 0 && (
+              <p className="text-sm text-slate-300 leading-tight">{listDetachments(list).join(' + ')}</p>
             )}
             {list.formation && (
               <p className="text-sm text-slate-300 leading-tight">{list.formation}</p>

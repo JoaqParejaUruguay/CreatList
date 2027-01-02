@@ -1,14 +1,17 @@
-// Editor de una lista de Warhammer 40k (10ª edición): reglas del ejército y del
-// destacamento, unidades agrupadas por rol, detalle de cada ficha y validaciones
-// básicas (puntos, regla de tres, Epic Hero, potenciadores, Warlord).
+// Editor de una lista de Warhammer 40k: reglas del ejército y de los destacamentos
+// (hasta 3 DP), unidades agrupadas por rol, detalle de cada ficha y validaciones
+// básicas (puntos, DP, regla de tres, Epic Hero, potenciadores, Warlord).
 
 import { useMemo, useState } from 'react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, type ArmyList, type ListUnit } from '../db'
 import { FactionReviewCard } from '../wizard'
 import {
+  MAX_DP,
   MAX_ENHANCEMENTS,
   battleSizeName,
+  listDetachments,
+  totalDp,
   canTakeEnhancement,
   isCharacter,
   maxCopies,
@@ -20,7 +23,8 @@ import {
   type Wh40kUnit,
   type Wh40kWeapon,
 } from './data'
-import { BackHeader, Collapsible, RuleCard, RuleText } from './ui'
+import { BackHeader, Collapsible, ForceDispositionTags, RuleCard, RuleText } from './ui'
+import { DetachmentPicker } from './DetachmentPicker'
 
 export function ListEditor40k({
   list,
@@ -35,6 +39,7 @@ export function ListEditor40k({
   const units = useLiveQuery(() => db.units.where('listId').equals(list.id).toArray(), [list.id])
   const [picking, setPicking] = useState(false)
   const [detailsFor, setDetailsFor] = useState<number | null>(null)
+  const [editingDetachments, setEditingDetachments] = useState(false)
 
   if (faction === undefined) {
     return (
@@ -56,8 +61,27 @@ export function ListEditor40k({
     )
   }
 
-  const detachment = faction.detachments.find((d) => d.name === list.detachment)
+  const detachmentNames = listDetachments(list)
+  const detachments = detachmentNames
+    .map((n) => faction.detachments.find((d) => d.name === n))
+    .filter((d): d is Wh40kDetachment => !!d)
   const selectedUnit = units?.find((u) => u.id === detailsFor)
+
+  if (editingDetachments) {
+    return (
+      <DetachmentPicker
+        faction={faction}
+        initial={detachmentNames}
+        title="DETACHMENTS"
+        confirmLabel="GUARDAR"
+        onBack={() => setEditingDetachments(false)}
+        onConfirm={async (names) => {
+          await db.lists.update(list.id, { detachments: names, detachment: undefined })
+          setEditingDetachments(false)
+        }}
+      />
+    )
+  }
 
   if (picking) {
     return (
@@ -87,7 +111,7 @@ export function ListEditor40k({
       <UnitDetails
         unit={selectedUnit}
         data={data}
-        detachment={detachment}
+        detachments={detachments}
         allUnits={units ?? []}
         onBack={() => setDetailsFor(null)}
       />
@@ -122,10 +146,11 @@ export function ListEditor40k({
       <main className="flex-1 px-3 py-3 space-y-3">
         <FactionReviewCard faction={faction.name} colorId={faction.id} />
         <p className="text-xs text-slate-300 px-1">
-          {list.detachment} · {battleSizeName(list.pointsCap)} ({list.pointsCap.toLocaleString('es-AR')} pts)
+          {battleSizeName(list.pointsCap)} ({list.pointsCap.toLocaleString('es-AR')} pts) ·{' '}
+          {totalDp(faction, detachmentNames)}/{MAX_DP} DP
         </p>
 
-        <Warnings list={list} total={total} units={units ?? []} faction={faction} />
+        <Warnings list={list} total={total} units={units ?? []} faction={faction} detachments={detachments} />
 
         <Collapsible title="Army Rules" subtitle={faction.abilities.map((a) => a.name).join(' · ')}>
           {faction.abilities.map((a) => (
@@ -133,7 +158,15 @@ export function ListEditor40k({
           ))}
         </Collapsible>
 
-        {detachment && <DetachmentSection detachment={detachment} />}
+        {detachments.map((d) => (
+          <DetachmentSection key={d.name} detachment={d} />
+        ))}
+        <button
+          onClick={() => setEditingDetachments(true)}
+          className="w-full py-2.5 rounded-xl bg-black/60 ring-1 ring-white/10 text-white text-sm font-bold tracking-widest hover:bg-black/70"
+        >
+          EDITAR DESTACAMENTOS ({totalDp(faction, detachmentNames)}/{MAX_DP} DP)
+        </button>
 
         <UnitsByRole units={units ?? []} faction={faction} onOpen={setDetailsFor} />
 
@@ -152,7 +185,11 @@ export function ListEditor40k({
 
 function DetachmentSection({ detachment }: { detachment: Wh40kDetachment }) {
   return (
-    <Collapsible title={detachment.name} subtitle="Detachment rules, enhancements & stratagems">
+    <Collapsible
+      title={detachment.name}
+      subtitle={detachment.dp !== undefined ? `${detachment.dp}DP` : undefined}
+    >
+      <ForceDispositionTags values={detachment.forceDisposition} dark />
       {detachment.rules.map((r) => (
         <RuleCard key={r.name} name={r.name} text={r.text} />
       ))}
@@ -232,14 +269,19 @@ function Warnings({
   total,
   units,
   faction,
+  detachments,
 }: {
   list: ArmyList
   total: number
   units: ListUnit[]
   faction: Wh40kFaction
+  detachments: Wh40kDetachment[]
 }) {
   const problems: string[] = []
   if (total > list.pointsCap) problems.push(`Te pasaste por ${total - list.pointsCap} puntos.`)
+  if (detachments.length === 0) problems.push('Elegí al menos un destacamento.')
+  const dp = totalDp(faction, detachments.map((d) => d.name))
+  if (dp > MAX_DP) problems.push(`Los destacamentos suman ${dp} DP (máximo ${MAX_DP}).`)
   if (units.length > 0 && !units.some((u) => u.isGeneral)) problems.push('Elegí un Warlord (un personaje).')
 
   const counts = new Map<string, number>()
@@ -253,7 +295,9 @@ function Warnings({
   if (enh.length > MAX_ENHANCEMENTS) problems.push(`Máximo ${MAX_ENHANCEMENTS} potenciadores (tenés ${enh.length}).`)
   const repeated = enh.filter((e, i) => enh.indexOf(e) !== i)
   for (const e of new Set(repeated)) problems.push(`"${e}" está repetido: cada potenciador va una sola vez.`)
-
+  const available = new Set(detachments.flatMap((d) => d.enhancements.map((e) => e.name)))
+  for (const e of new Set(enh))
+    if (!available.has(e)) problems.push(`"${e}" no es de ninguno de tus destacamentos.`)
   if (problems.length === 0) return null
   return (
     <div className="bg-amber-400 text-slate-900 rounded-lg px-3 py-2.5 text-sm shadow space-y-0.5">
@@ -339,17 +383,18 @@ function UnitPicker({
 function UnitDetails({
   unit,
   data,
-  detachment,
+  detachments,
   allUnits,
   onBack,
 }: {
   unit: ListUnit
   data: Wh40kUnit | undefined
-  detachment: Wh40kDetachment | undefined
+  detachments: Wh40kDetachment[]
   allUnits: ListUnit[]
   onBack: () => void
 }) {
-  const enhancementCost = (name?: string) => detachment?.enhancements.find((e) => e.name === name)?.cost ?? 0
+  const enhancements = detachments.flatMap((d) => d.enhancements.map((e) => ({ ...e, detachment: d.name })))
+  const enhancementCost = (name?: string) => enhancements.find((e) => e.name === name)?.cost ?? 0
   const sizeCost = (label?: string) => data?.points.find((p) => p.label === label)?.cost ?? unit.points
 
   async function setSize(label: string) {
@@ -401,7 +446,7 @@ function UnitDetails({
               </Collapsible>
             )}
 
-            {canTakeEnhancement(data) && detachment && detachment.enhancements.length > 0 && (
+            {canTakeEnhancement(data) && enhancements.length > 0 && (
               <Collapsible title="Enhancement" subtitle={unit.enhancement ?? 'Ninguno'} defaultOpen={!!unit.enhancement}>
                 <select
                   value={unit.enhancement ?? ''}
@@ -409,15 +454,19 @@ function UnitDetails({
                   className="w-full px-3 py-2.5 bg-white text-slate-900 rounded-md font-medium"
                 >
                   <option value="">Ninguno</option>
-                  {detachment.enhancements.map((e) => (
-                    <option key={e.name} value={e.name} disabled={takenElsewhere.has(e.name)}>
-                      {e.name} (+{e.cost} pts){takenElsewhere.has(e.name) ? ' — ya usado' : ''}
-                    </option>
+                  {detachments.map((d) => (
+                    <optgroup key={d.name} label={d.name}>
+                      {d.enhancements.map((e) => (
+                        <option key={e.name} value={e.name} disabled={takenElsewhere.has(e.name)}>
+                          {e.name} (+{e.cost} pts){takenElsewhere.has(e.name) ? ' — ya usado' : ''}
+                        </option>
+                      ))}
+                    </optgroup>
                   ))}
                 </select>
                 {unit.enhancement && (
                   <RuleText
-                    text={detachment.enhancements.find((e) => e.name === unit.enhancement)?.text ?? ''}
+                    text={enhancements.find((e) => e.name === unit.enhancement)?.text ?? ''}
                     className="text-sm text-slate-200"
                   />
                 )}

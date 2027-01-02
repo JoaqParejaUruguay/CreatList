@@ -7,8 +7,10 @@ export interface ArmyList {
   name: string
   // Sin valor = Age of Sigmar (las listas anteriores a 40k no lo tienen).
   game?: GameSystem
-  // 40k: slug de la facción (src/wh40k/factions/<slug>.json) y destacamento elegido.
+  // 40k: slug de la facción (src/wh40k/factions/<slug>.json) y destacamentos elegidos
+  // (hasta 3 DP). `detachment` es el formato viejo, de un solo destacamento.
   wh40kFaction?: string
+  detachments?: string[]
   detachment?: string
   battlepack?: string
   faction: string
@@ -25,7 +27,7 @@ export interface NewListInput {
   name: string
   game?: GameSystem
   wh40kFaction?: string
-  detachment?: string
+  detachments?: string[]
   battlepack?: string
   faction: string
   formation?: string

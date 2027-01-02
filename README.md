@@ -111,19 +111,25 @@ string en `MONGODB_URI`. Acordate de permitir el acceso desde Vercel en Atlas
 
 ## Datos de Warhammer 40k (Wahapedia)
 
-`scripts/fetch-wahapedia.ts` descarga los datos de **40k 10ª edición** desde la
-[exportación oficial de Wahapedia](https://wahapedia.ru/wh40k10ed/the-rules/data-export/)
-y genera un JSON por facción en `data/wh40k/`. Por defecto: **Space Marines sin suplementos**.
+`scripts/fetch-wahapedia.ts` descarga los datos de **40k 11ª edición** desde la
+exportación oficial de Wahapedia y genera un JSON por facción en `data/wh40k/`.
+Por defecto: **Space Marines sin suplementos**. Después, `build-wh40k-data` genera la
+versión liviana que usa la app (`src/wh40k/`):
 
 ```bash
 npm run fetch-wahapedia
+npm run build-wh40k-data
 ```
+
+En 11ª cada destacamento tiene **DP** (puntos de destacamento): una lista suma
+destacamentos hasta **3 DP**.
 
 | Opción                   | Qué hace                                                        |
 | ------------------------ | --------------------------------------------------------------- |
 | `--faction=necrons`      | Otra facción (el slug de su URL en Wahapedia)                    |
 | `--include-supplements`  | Incluye unidades de suplementos (Blood Angels, Dark Angels, …)   |
-| `--refresh`              | Vuelve a descargar los CSV en vez de usar `.cache/`              |
+| `--refresh`              | Vuelve a descargar los CSV en vez de usar `.cache/wh40k11ed/`    |
+| `--edition=10`           | Datos de 10ª edición (sin DP) en vez de 11ª                      |
 | `--mongo`                | Además guarda en MongoDB (`wh40k_units` y `wh40k_factions`), usando `MONGODB_URI` del `.env` |
 
 Ejemplo: `npm run fetch-wahapedia -- --faction=necrons --mongo`

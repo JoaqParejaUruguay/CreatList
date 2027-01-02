@@ -77,10 +77,17 @@ function slimFaction(d: Any, slug: string) {
     id: d.faction.id,
     slug,
     name: d.faction.name,
-    source: `powered by Wahapedia (actualizado ${d.wahapedia_last_update})`,
+    edition: d.edition ?? 10,
+    source: `powered by Wahapedia · ${d.edition ?? 10}ª edición (actualizado ${d.wahapedia_last_update})`,
     abilities: d.faction_abilities.map((a: Any) => ({ name: a.name, text: text(a.description) })),
-    detachments: d.detachments.map((det: Any) => ({
+    // En 11ª solo entran los destacamentos con DP (los de modos como Boarding Actions
+    // no tienen y no se usan en listas normales). En 10ª no existen los DP: entran todos.
+    detachments: d.detachments
+      .filter((det: Any) => (d.edition ?? 10) < 11 || typeof det.dp === 'number')
+      .map((det: Any) => ({
       name: det.name,
+      dp: typeof det.dp === 'number' ? det.dp : undefined,
+      forceDisposition: String(det.force_disposition ?? '').split(/[,;]/).map((x) => x.trim()).filter(Boolean),
       rules: det.rules.map((r: Any) => ({ name: r.name, text: text(r.description) })),
       enhancements: det.enhancements.map((e: Any) => ({ name: e.name, cost: e.cost, text: text(e.description) })),
       stratagems: det.stratagems.map((s: Any) => ({

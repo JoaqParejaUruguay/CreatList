@@ -99,3 +99,23 @@ export function BackHeader({
     </header>
   )
 }
+
+// Force Disposition de un destacamento (11ª edición), como etiquetas.
+export function ForceDispositionTags({ values, dark = false }: { values?: string[]; dark?: boolean }) {
+  if (!values || values.length === 0) return null
+  return (
+    <span className="flex flex-wrap gap-1">
+      {values.map((v) => (
+        <span
+          key={v}
+          title={`Force Disposition: ${v}`}
+          className={`text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded ${
+            dark ? 'bg-white/15 text-white' : 'bg-slate-800 text-amber-200'
+          }`}
+        >
+          {v}
+        </span>
+      ))}
+    </span>
+  )
+}

@@ -1,6 +1,7 @@
 // fetch-wahapedia.ts
 //
-// Descarga la exportación oficial de datos de Wahapedia (Warhammer 40k 10ª edición)
+// Descarga la exportación oficial de datos de Wahapedia (Warhammer 40k, 11ª edición
+// por defecto; --edition=10 para la anterior)
 // y genera un JSON por facción con: fichas de datos (perfiles, armas, opciones,
 // habilidades, keywords, composición, puntos, a quién puede liderar),
 // destacamentos (reglas, potenciadores, estratagemas) y reglas de facción.
@@ -11,9 +12,13 @@
 //   npm run fetch-wahapedia -- --include-supplements     -> incluye Blood Angels, etc.
 //   npm run fetch-wahapedia -- --refresh                 -> vuelve a descargar los CSV
 //   npm run fetch-wahapedia -- --mongo                   -> además lo guarda en MongoDB
+//   npm run fetch-wahapedia -- --edition=10              -> datos de 10ª edición
+//
+// 11ª edición: cada destacamento trae `dp` (puntos de destacamento; una lista suma
+// hasta 3 DP) y `force_disposition`.
 //
 // Formato (según "Export Data Specs.xlsx" de Wahapedia): CSV separados por "|",
-// UTF-8, los campos de texto traen HTML. Los CSV se cachean en .cache/ y el
+// UTF-8, los campos de texto traen HTML. Los CSV se cachean en .cache/wh40k<N>ed/ y el
 // resultado queda en data/wh40k/.
 // Wahapedia pide mencionarlos al publicar: "powered by Wahapedia".
 
@@ -24,9 +29,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url))
-const CACHE_DIR = path.join(HERE, '..', '.cache')
 const OUT_DIR = path.join(HERE, '..', 'data', 'wh40k')
-const BASE_URL = 'https://wahapedia.ru/wh40k10ed/'
 
 const FILES = [
   'Last_update', 'Factions', 'Source', 'Datasheets', 'Datasheets_abilities',
@@ -49,6 +52,11 @@ const FACTION_SLUG = option('faction', 'space-marines')
 const INCLUDE_SUPPLEMENTS = flag('include-supplements')
 const REFRESH = flag('refresh')
 const SAVE_TO_MONGO = flag('mongo')
+const EDITION = option('edition', '11')
+if (!/^\d+$/.test(EDITION)) throw new Error(`--edition inválida: ${EDITION}`)
+const BASE_URL = `https://wahapedia.ru/wh40k${EDITION}ed/`
+// Caché separada por edición: los CSV de 10ª y 11ª no se mezclan.
+const CACHE_DIR = path.join(HERE, '..', '.cache', `wh40k${EDITION}ed`)
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
@@ -184,6 +192,8 @@ async function main() {
 
   const detachments = ofFaction(t.Detachments).map((det) => ({
     ...omit(det, 'faction_id'),
+    // 11ª: puntos de destacamento (vacío en modos como Boarding Actions y en 10ª).
+    ...(det.dp !== undefined && { dp: toNumber(det.dp) }),
     rules: (detAbilities.get(det.id) ?? []).map(clean),
     enhancements: (enhancements.get(det.id) ?? []).map((e) => ({ ...clean(e), cost: toNumber(e.cost) })),
     stratagems: (stratagems.get(det.id) ?? []).map(clean),
@@ -191,6 +201,7 @@ async function main() {
 
   const meta = {
     faction: { id: faction.id, name: faction.name, link: faction.link },
+    edition: Number(EDITION),
     wahapedia_last_update: t.Last_update[0]?.last_update ?? '',
     include_supplements: INCLUDE_SUPPLEMENTS,
     generated_at: new Date().toISOString(),
